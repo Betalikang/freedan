@@ -146,7 +146,16 @@ def parse_blocks(html):
             merged[-1]["text"] += b["text"]
         else:
             merged.append(b)
-    return merged
+
+    # 标题下没内容就删掉：署名块被过滤后，常留下一个只剩标题的「交流探讨与找到我」
+    cleaned = []
+    for i, b in enumerate(merged):
+        if b["t"] in ("h2", "h3"):
+            nxt = merged[i + 1] if i + 1 < len(merged) else None
+            if nxt is None or nxt["t"] in ("h2", "h3"):
+                continue
+        cleaned.append(b)
+    return cleaned
 
 
 def build_entry(slug, no):
