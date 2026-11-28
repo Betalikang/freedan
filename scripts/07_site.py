@@ -34,6 +34,7 @@ RUNS = ROOT / "runs"
 DATA = ROOT / "data"
 SITE = ROOT / "site"
 CONTENT = ROOT / "content"   # 08_import_site.py 从 saibodan.com 搬来的存量内容
+CFG = json.loads((ROOT / "pipeline.json").read_text(encoding="utf-8"))
 
 # 正式域名。RSS 的绝对链接、og 分享链接都靠它；
 # 留空则站内链接走相对路径，本地双击打开也能正常跳转。
@@ -533,7 +534,7 @@ def page(title, body, prefix="", nav=""):
 <header class="mast">
   <div class="brand"><span class="mark"></span>
     <div><div class="nm">羊毛日报</div><div class="en">free ai drop</div></div></div>
-  <div class="rt"><b>赛博鸡蛋</b>{datetime.now().strftime('%Y.%m.%d')} 刊</div>
+  <div class="rt"><b>{CFG['brand']['name']}</b>{datetime.now().strftime('%Y.%m.%d')} 刊</div>
 </header>
 <nav class="nav">{links}</nav>
 {body}
