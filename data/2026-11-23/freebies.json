@@ -1,0 +1,42 @@
+[
+ {
+  "name": "Google AI Plus/Pro 黑五五折",
+  "platform": "",
+  "benefit": "Google AI Plus 年费 5 折 24.99 美元/年；Google AI Pro 年费 5 折 99.99 美元/年",
+  "condition": "黑五首年优惠；次年按原价续费",
+  "deadline": null,
+  "heat": 4,
+  "confidence": "high",
+  "source_url": "https://www.appinn.com/google-ai-pro-black-friday-2026/"
+ },
+ {
+  "name": "Agnes AI 免费 API 访问（全模态模型，公平使用配额）",
+  "platform": "Agnes AI",
+  "benefit": "免费全模态API：Agnes AI 官方 FAQ 为开发者提供免费 API 访问：类 OpenAI 接口接入文本、图像、视频全模态模型，核心模型无限期免费、无时间限制",
+  "condition": "全球可用",
+  "deadline": "官方页未写截止日；免费访问长期开放但受公平使用配额限制，官方保留调整空间。",
+  "heat": 3,
+  "confidence": "high",
+  "source_url": "https://saibodan.com/deals/agnes-free-api-access"
+ },
+ {
+  "name": "Beyond Compare Cyber Monday 75折",
+  "platform": "",
+  "benefit": "任意 Beyond Compare 许可证 75 折（25% off）",
+  "condition": "11 月 30 日使用优惠码 26CYBER 购买",
+  "deadline": "2026-11-30",
+  "heat": 3,
+  "confidence": "high",
+  "source_url": "https://www.v2ex.com/t/1258673"
+ },
+ {
+  "name": "Parallels Desktop 27 黑五五折",
+  "platform": "",
+  "benefit": "标准版 5 折 249 元/年；专业版 5 折 339 元/年",
+  "condition": "官网黑五活动购买",
+  "deadline": "2026-11-30",
+  "heat": 3,
+  "confidence": "high",
+  "source_url": "https://www.appinn.com/parallels-desktop-27/"
+ }
+]

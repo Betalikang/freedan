@@ -354,29 +354,44 @@ def main():
 
     fresh, repeats, expired = [], [], []
     for it in items:
-        if use_history:
-            hits = history_hits(it["name"], it["source_url"], seen_url, seen_name)
-            if hits:
-                repeats.append((it, hits))
-                continue
         dl = parse_deadline(it.get("deadline"))
         if is_expired(dl, today_date):
             expired.append((it, dl))
             continue
-        fresh.append(it)
+        hits = (history_hits(it["name"], it["source_url"], seen_url, seen_name)
+                if use_history else [])
+        if hits:
+            repeats.append((it, hits))
+        else:
+            fresh.append(it)
+
+    # 往期报过的不直接丢弃——天天剔除会让期数越做越薄（11-28 只剩 7 条）。
+    # 但也不能平起平坐：降 1 分、排到全新的后面，只有全新条目不够 target 时才补上来。
+    # 这样既保证"今天有什么新羊毛"在前，又能凑满一期。
+    target = int(CFG["thresholds"].get("target_items", 10))
+    if len(fresh) < target and repeats:
+        pad = []
+        for it, hits in repeats:
+            it = dict(it)
+            it["heat"] = max(1, it["heat"] - 1)
+            it["repeat_of"] = hits
+            pad.append(it)
+        pad.sort(key=lambda x: (-x["heat"], x["name"]))
+        fresh.extend(pad[:target - len(fresh)])
+    fresh.sort(key=lambda x: (-x["heat"], x["name"]))
 
     items = fresh
     items = apply_exclusions(items, CFG.get("exclude_patterns"))
     path = run_dir / "freebies.json"
     path.write_text(json.dumps(items, ensure_ascii=False, indent=1), encoding="utf-8")
 
-    print(f"\n合格羊毛 {len(items)} 条（门槛 heat≥{drop}）")
+    n_new = sum(1 for x in items if not x.get("repeat_of"))
+    print(f"\n合格羊毛 {len(items)} 条（门槛 heat≥{drop}；全新 {n_new} / 回补 {len(items) - n_new}）")
     for it in items:
-        print(f"  [{it['heat']}] {it['name']}: {it['benefit'][:44]}")
-    if repeats:
-        print(f"\n  ↩ {len(repeats)} 条往期已报过，已跳过：")
-        for it, hits in repeats:
-            print(f"    - {it['name'][:26]}（{hits[0]} 起已报 {len(hits)} 次）")
+        tag = "↩" if it.get("repeat_of") else " "
+        print(f"  {tag}[{it['heat']}] {it['name']}: {it['benefit'][:42]}")
+    if len(items) < target:
+        print(f"\n  ⚠ 只有 {len(items)} 条，够不到目标 {target} 条")
     if expired:
         print(f"\n  ⏰ {len(expired)} 条已过期，已跳过：")
         for it, dl in expired:

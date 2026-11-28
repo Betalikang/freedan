@@ -189,6 +189,17 @@ def parse_feed_date(s):
     return None
 
 
+# 品类闸门：科技媒体（爱范儿/快科技）在车展、发布会期间会刷屏汽车／家电新闻，
+# 而它们刚好都带「限时权益价」「优惠」，AI_RE 里的"模型"也会误命中——
+# 于是「日产 NX7」「奔驰纯电 GLC」被当成 AI 羊毛。这类新闻对观众不是福利，
+# 进榜只会把真羊毛挤下去。命中即整条丢弃，不看 AI/FREE 是否命中。
+OFFTOPIC_RE = re.compile(
+    r"车展|新车|购车|试驾|车型|款车|续航|座舱|发动机|变速箱|混动|插混|纯电"
+    r"|SUV|MPV|轿车|万元起|指导价|权益价|预售|下定|交付|订单破|爆单"
+    r"|手机|手表|耳机|音箱|路由器|空调|冰箱|洗衣机|扫地机|门锁|吸尘器|电视"
+    r"|跑分|屏幕|充电宝|显示器|相机|无人机|笔记本|轻薄本|平板", re.I)
+
+
 def collect_rss():
     """通用 RSS/Atom 信源。只留「AI 相关」且「带免费/额度/折扣字眼」的条目——
     综合科技媒体的 RSS 每天几十条，不过滤的话 LLM 批次全被无关新闻占满。"""
@@ -234,6 +245,8 @@ def collect_rss():
                 continue
             desc = extract_desc(e)
             if not title or not AI_RE.search(title + " " + desc[:800]):
+                continue
+            if OFFTOPIC_RE.search(title):
                 continue
             if not FREE_RE.search(title + " " + desc[:1500]):
                 continue

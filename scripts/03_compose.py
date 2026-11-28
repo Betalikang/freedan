@@ -257,6 +257,18 @@ def _brief(text, n=58):
     return cut[:i].rstrip() if i >= 12 else cut
 
 
+def _title_brief(text, n=16):
+    """标题用截断：优先在第一句逗号处断，避免留下 "约 70" 这种没单位的残片。"""
+    t = " ".join(str(text or "").split())
+    if len(t) <= n:
+        return t
+    for sep in "，；。":
+        i = t.find(sep)
+        if 6 <= i <= n + 6:
+            return t[:i]
+    return _brief(t, n)
+
+
 def _clip_at(text, n):
     """截到 n 字做版面用，但绝不切出半个名字。
 
@@ -340,7 +352,7 @@ def build_publish(items, data, date):
 
     lead = cards[0] if cards else {}
     titles = [
-        f"今天的 AI 羊毛：{_brief(lead.get('headline', ''), 16)}",
+        f"今天的 AI 羊毛：{_title_brief(lead.get('headline', ''), 16)}",
         f"{len(items)} 个 AI 白嫖额度，今天都能领",
         hook or f"今天的 AI 羊毛，{len(items)} 条能领",
     ]

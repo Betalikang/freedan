@@ -1,9 +1,260 @@
 {
  "site": "AI 羊毛日报",
- "generated_at": "2026-11-20T22:26:15",
- "days": 9,
- "total": 68,
+ "generated_at": "2026-11-28T23:08:39",
+ "days": 12,
+ "total": 90,
  "freebies": [
+  {
+   "name": "华为云码道 个人版每日签到领积分（50/100/150）",
+   "platform": "华为云码道（CodeArts）",
+   "benefit": "每日签到＋新人 4000／学生 4000／升级 10000 积分",
+   "condition": "需学生验证",
+   "deadline": "2026-12-31 23:59:59",
+   "heat": 5,
+   "confidence": "high",
+   "source_url": "https://saibodan.com/deals/huawei-codearts-daily-checkin",
+   "date": "2026-11-28"
+  },
+  {
+   "name": "Kimi for Science",
+   "platform": "",
+   "benefit": "最高 20,000 美元 Kimi API 免费额度（约 70 亿 tokens）",
+   "condition": "自然科学、工程学及相关交叉学科研究人员申请入选",
+   "deadline": null,
+   "heat": 4,
+   "confidence": "high",
+   "source_url": "https://www.solidot.org/story?sid=86015",
+   "date": "2026-11-28"
+  },
+  {
+   "name": "智谱 ZCode 每日免费领 3 亿 GLM-5.3-Flash Tokens",
+   "platform": "智谱 ZCode",
+   "benefit": "每日3亿tokens",
+   "condition": "需中国账号",
+   "deadline": "官方帖未写结束日期，口径为每日发放…",
+   "heat": 4,
+   "confidence": "high",
+   "source_url": "https://saibodan.com/deals/zcode-daily-free-glm-flash-tokens",
+   "date": "2026-11-28"
+  },
+  {
+   "name": "Gemini 4 Carbon 首发价：输入 $2 / 输出 $10 每百万 token（12-01 起翻倍）",
+   "platform": "Google Gemini API",
+   "benefit": "$2/$10 每百万 token",
+   "condition": "全球可用",
+   "deadline": "2026-11-30…",
+   "heat": 2,
+   "confidence": "high",
+   "source_url": "https://saibodan.com/deals/gemini-4-carbon-launch-price",
+   "date": "2026-11-28"
+  },
+  {
+   "name": "OpenAI × 联想：预装 ChatGPT 的联想 Windows 电脑领 100 美元 Business 额度",
+   "platform": "OpenAI",
+   "benefit": "每席位 $100 额度",
+   "condition": "全球可用",
+   "deadline": "官方帮助中心未写活动截止日；促销额度在计入工作空间 60 天后到期…",
+   "heat": 2,
+   "confidence": "high",
+   "source_url": "https://saibodan.com/deals/openai-lenovo-chatgpt-business-credit",
+   "date": "2026-11-28"
+  },
+  {
+   "name": "OpenRouter 免费档：ERNIE-5.5-Flash-Preview、LFM3-1.7B",
+   "platform": "OpenRouter",
+   "benefit": "2 款模型 API 免费调用（输入输出均 $0），最高 1024K 上下文",
+   "condition": "注册 OpenRouter 即可，有每日请求次数限速",
+   "deadline": null,
+   "heat": 2,
+   "confidence": "high",
+   "source_url": "https://openrouter.ai/baidu/ernie-5.5-flash-preview:free",
+   "repeat_of": [
+    "2026-11-27"
+   ],
+   "date": "2026-11-28"
+  },
+  {
+   "name": "OpenRouter 免费模型与免费档限速",
+   "platform": "OpenRouter",
+   "benefit": "当天 10 个 :free 免费模型（零价共 13 个），免费档 20 次/分、50 次/天，充值满 10 credits 升至 1,000 次/天",
+   "condition": "全球可用",
+   "deadline": "免费模型名单动态变化",
+   "heat": 2,
+   "confidence": "high",
+   "source_url": "https://saibodan.com/deals/openrouter-free",
+   "repeat_of": [
+    "2026-11-18"
+   ],
+   "date": "2026-11-28"
+  },
+  {
+   "name": "PixVerse 黑五四模型优惠：Nano Banana 不限量、MiniMax H3 免费（至 12-07）",
+   "platform": "PixVerse",
+   "benefit": "黑五四模型优惠至 12-07",
+   "condition": "全球可用",
+   "deadline": "Black Friday 2026 模型优惠为会员专享、截至 2026-12-0…",
+   "heat": 2,
+   "confidence": "high",
+   "source_url": "https://saibodan.com/deals/pixverse-black-friday-4models",
+   "date": "2026-11-28"
+  },
+  {
+   "name": "WorkBuddy × CMHK 香港：新月费用户 HK$1 得 1,000 Credits（原价 HK$156，11-26 至 12-31）",
+   "platform": "WorkBuddy",
+   "benefit": "HK$1 得 1,000 Credits",
+   "condition": "需海外支付",
+   "deadline": "2026-12-31…",
+   "heat": 2,
+   "confidence": "high",
+   "source_url": "https://saibodan.com/deals/workbuddy-cmhk-hk-1hkd-1000-credits",
+   "date": "2026-11-28"
+  },
+  {
+   "name": "硅基流动 免费模型与分时段价格",
+   "platform": "硅基流动",
+   "benefit": "Embedding、OCR、语音、图像类一批免费模型，部分分时段降价：硅基流动价目页今日把 14 个模型标为免费：GLM-Z1-9B-0414 与 Hunyuan-MT-7B 翻译、Xing4.0-29B",
+   "condition": "需中国账号",
+   "deadline": "免费模型长期开放，官方会调整名单",
+   "heat": 2,
+   "confidence": "high",
+   "source_url": "https://saibodan.com/deals/siliconflow-free-models",
+   "repeat_of": [
+    "2026-11-18"
+   ],
+   "date": "2026-11-28"
+  },
+  {
+   "name": "Cloudflare 邮件发送",
+   "platform": "",
+   "benefit": "免费使用 Workers Free 套餐邮件发送，每账号最多可配置 200 个已验证白名单收件地址",
+   "condition": "白名单地址需预先验证；不能当普通邮箱使用",
+   "deadline": "长期",
+   "heat": 4,
+   "confidence": "high",
+   "source_url": "https://www.landian.news/archives/128876.html",
+   "date": "2026-11-27"
+  },
+  {
+   "name": "日产 NX7",
+   "platform": "",
+   "benefit": "12月31日前下定可享上市限时权益价 11.99 万—13.99 万元（指导价 12.99 万—14.99 万元）",
+   "condition": "12月31日前下定",
+   "deadline": "2026-12-31",
+   "heat": 4,
+   "confidence": "high",
+   "source_url": "https://www.ifanr.com/1695904?utm_source=rss&utm_medium=rss&utm_campaign",
+   "date": "2026-11-27"
+  },
+  {
+   "name": "OpenRouter 免费档：ERNIE-5.5-Flash-Preview、LFM3-1.7B、Particle-1",
+   "platform": "OpenRouter",
+   "benefit": "3 款模型 API 免费调用（输入输出均 $0），最高 1048K 上下文",
+   "condition": "注册 OpenRouter 即可，有每日请求次数限速",
+   "deadline": null,
+   "heat": 3,
+   "confidence": "high",
+   "source_url": "https://openrouter.ai/baidu/ernie-5.5-flash-preview:free",
+   "date": "2026-11-27"
+  },
+  {
+   "name": "上汽大众 ID.ERA 8X Ultra 新版",
+   "platform": "",
+   "benefit": "限时权益价 24.98 万元（指导价 26.98 万元）",
+   "condition": "未说明",
+   "deadline": null,
+   "heat": 3,
+   "confidence": "high",
+   "source_url": "https://news.mydrivers.com/1/1169/1169163.htm",
+   "date": "2026-11-27"
+  },
+  {
+   "name": "奔驰纯电 GLC 皓雅版",
+   "platform": "",
+   "benefit": "GLC 300 L 皓雅版限时专享价 25.49 万元",
+   "condition": "未说明",
+   "deadline": null,
+   "heat": 3,
+   "confidence": "high",
+   "source_url": "https://www.ifanr.com/1695815?utm_source=rss&utm_medium=rss&utm_campaign",
+   "date": "2026-11-27"
+  },
+  {
+   "name": "WorkBuddy 黑五：Pro 年付省 20% 并送首月 1,000 Credits（11-25 至 12-04）",
+   "platform": "WorkBuddy",
+   "benefit": "年付省20%+送1000 credits",
+   "condition": "全球可用",
+   "deadline": "2026-12-04 23:59:59…",
+   "heat": 2,
+   "confidence": "high",
+   "source_url": "https://saibodan.com/deals/workbuddy-black-friday-pro-annual",
+   "date": "2026-11-27"
+  },
+  {
+   "name": "fal Seedance 2.5：新账号免费领 5 条视频（登录 2 条 + 绑卡核验 3 条）",
+   "platform": "fal.ai",
+   "benefit": "注册后 7 天内的新账号在 fal web 登录得 2 条免费视频，登录后 7 天内绑定支付方式完成核验再得 3 条，共 5 条、每条 10 秒 480p、不补发…",
+   "condition": "需海外支付",
+   "deadline": "2026-12-01…",
+   "heat": 2,
+   "confidence": "high",
+   "source_url": "https://saibodan.com/deals/fal-flux-3-max-free-weekend",
+   "date": "2026-11-27"
+  },
+  {
+   "name": "小米智能门锁5 单摄版",
+   "platform": "",
+   "benefit": "到手价 1199 元，比建议零售价 1399 元便宜 200 元",
+   "condition": "预售/购买，具体渠道未说明",
+   "deadline": null,
+   "heat": 2,
+   "confidence": "high",
+   "source_url": "https://news.mydrivers.com/1/1169/1169224.htm",
+   "date": "2026-11-27"
+  },
+  {
+   "name": "Google AI Plus/Pro 黑五五折",
+   "platform": "",
+   "benefit": "Google AI Plus 年费 5 折 24.99 美元/年；Google AI Pro 年费 5 折 99.99 美元/年",
+   "condition": "黑五首年优惠；次年按原价续费",
+   "deadline": null,
+   "heat": 4,
+   "confidence": "high",
+   "source_url": "https://www.appinn.com/google-ai-pro-black-friday-2026/",
+   "date": "2026-11-23"
+  },
+  {
+   "name": "Agnes AI 免费 API 访问（全模态模型，公平使用配额）",
+   "platform": "Agnes AI",
+   "benefit": "免费全模态API：Agnes AI 官方 FAQ 为开发者提供免费 API 访问：类 OpenAI 接口接入文本、图像、视频全模态模型，核心模型无限期免费、无时间限制",
+   "condition": "全球可用",
+   "deadline": "官方页未写截止日；免费访问长期开放但受公平使用配额限制，官方保留调整空间。",
+   "heat": 3,
+   "confidence": "high",
+   "source_url": "https://saibodan.com/deals/agnes-free-api-access",
+   "date": "2026-11-23"
+  },
+  {
+   "name": "Beyond Compare Cyber Monday 75折",
+   "platform": "",
+   "benefit": "任意 Beyond Compare 许可证 75 折（25% off）",
+   "condition": "11 月 30 日使用优惠码 26CYBER 购买",
+   "deadline": "2026-11-30",
+   "heat": 3,
+   "confidence": "high",
+   "source_url": "https://www.v2ex.com/t/1258673",
+   "date": "2026-11-23"
+  },
+  {
+   "name": "Parallels Desktop 27 黑五五折",
+   "platform": "",
+   "benefit": "标准版 5 折 249 元/年；专业版 5 折 339 元/年",
+   "condition": "官网黑五活动购买",
+   "deadline": "2026-11-30",
+   "heat": 3,
+   "confidence": "high",
+   "source_url": "https://www.appinn.com/parallels-desktop-27/",
+   "date": "2026-11-23"
+  },
   {
    "name": "扣子 Coze 个人免费版每日登录领 1,500 积分",
    "platform": "扣子 Coze",

@@ -68,6 +68,7 @@
     "min_items_for_video": 2,
     "max_detail_cards": 3,
     "min_heat": 2,
+    "target_items": 10,
     "history_dedup": true
   },
   "publish": {

@@ -1,0 +1,285 @@
+{
+ "meta": {
+  "brand": "每日人工智能精选内参",
+  "brand_en": "DISPATCH · 2026",
+  "volume": "2026 · 11月27日",
+  "badge": "8 条可用福利 · 今日核验",
+  "date": "2026.11.27",
+  "title": "羊毛速递",
+  "title_en": "DAILY FREEBIES",
+  "edition": "11月27日 速递",
+  "domestic": 8,
+  "foreign": null,
+  "total": 8
+ },
+ "timeline": {
+  "total_duration": 55.58,
+  "cover": {
+   "start": 0.0,
+   "end": 1.0
+  },
+  "overview": {
+   "start": 1.0,
+   "end": 4.0
+  },
+  "detail": {
+   "start": 4.0,
+   "end": 50.581
+  },
+  "list_start": 50.581,
+  "list_page_dur": 5.0,
+  "audio_offset": 0.5,
+  "speech": {
+   "start": 0.098,
+   "end": 49.381
+  }
+ },
+ "cover": {
+  "eyebrow": "今日羊毛",
+  "picks": [
+   {
+    "tag": "本期重点",
+    "name": "OpenRouter 免费模型",
+    "note": "3 款模型 API 全免费",
+    "accent": "gold"
+   },
+   {
+    "tag": "本期重点",
+    "name": "Cloudflare 邮件发送",
+    "note": "免费发送邮件，最多 200 个白名单地址",
+    "accent": "blue"
+   }
+  ]
+ },
+ "overview": {
+  "title_prefix": "今天值得拿的",
+  "count": 3,
+  "title_suffix": "条",
+  "big_stat": {
+   "label": "三款模型 API 零成本调用，今天就能上手"
+  },
+  "count_line": {
+   "label": "本期清单",
+   "value": 8,
+   "note": "条 · 挑出 3 条最值得先薅"
+  },
+  "verified": "数据核验 2026-11-27",
+  "right_list": [
+   {
+    "idx": "01",
+    "name": "OpenRouter 免费模型",
+    "sub": "3 款模型 API 全免费",
+    "note": "3 款模型 API 全免费"
+   },
+   {
+    "idx": "02",
+    "name": "Cloudflare 邮件发送",
+    "sub": "免费发送邮件，最多 200",
+    "note": "免费发送邮件，最多 200"
+   },
+   {
+    "idx": "03",
+    "name": "fal Seedance 2.5",
+    "sub": "新账号免费领取 5 条 10 秒视频",
+    "note": "新账号免费领取 5 条"
+   }
+  ]
+ },
+ "detail": {
+  "section": {
+   "prefix": "今天值得拿的",
+   "count": 3,
+   "suffix": "条",
+   "en": "TODAY'S FINDS"
+  },
+  "cards": [
+   {
+    "idx": "01",
+    "accent": "gold",
+    "title": "OpenRouter 免费模型",
+    "body": "**3 款模型 API 全免费，最高 1048K 上下文**，OpenRouter 上线三款免费模型：ERNIE-5.5-Flash-Preview、LFM3-1.7B、Particle-1，输入输出都是 $0。注册账号即可调用，最高 1048K 上下文，只有每日请求次数限速，不用绑卡，长期有效。",
+    "tags": [
+     {
+      "text": "API 免费",
+      "style": "on"
+     },
+     {
+      "text": "1048K 上下文",
+      "style": ""
+     },
+     {
+      "text": "无需绑卡",
+      "style": ""
+     }
+    ],
+    "side": {
+     "label": "输入输出同价",
+     "num": "$0",
+     "unit": "",
+     "note": "3 款模型 API 全免费，最高 1048K 上下文",
+     "num_style": ""
+    }
+   },
+   {
+    "idx": "02",
+    "accent": "blue",
+    "title": "Cloudflare 邮件发送",
+    "body": "**免费发送邮件，最多 200 个白名单地址**，Cloudflare Workers Free 套餐开放邮件发送能力，不额外收费。每个账号最多可配置 200 个已验证白名单收件地址，长期有效。注意它不能当普通邮箱用，收件地址必须提前验证通过才能发。",
+    "tags": [
+     {
+      "text": "Workers 免费",
+      "style": "on"
+     },
+     {
+      "text": "200 地址",
+      "style": ""
+     },
+     {
+      "text": "长期有效",
+      "style": ""
+     }
+    ],
+    "side": {
+     "label": "白名单收件地址",
+     "num": "200",
+     "unit": "",
+     "note": "免费发送邮件，最多 200 个白名单地址",
+     "num_style": "blue"
+    }
+   },
+   {
+    "idx": "03",
+    "accent": "gold",
+    "title": "fal Seedance 2.5",
+    "body": "**新账号免费领取 5 条 10 秒视频**，fal.ai 新账号注册后 7 天内在网页登录，送 2 条免费视频；登录后 7 天内绑定支付方式完成核验，再送 3 条。一共 5 条，每条 10 秒 480p，不补发，12 月 1 日前有效，需要海外支付方式。",
+    "tags": [
+     {
+      "text": "5 条免费",
+      "style": "on"
+     },
+     {
+      "text": "10 秒 480p",
+      "style": ""
+     },
+     {
+      "text": "需海外卡",
+      "style": ""
+     }
+    ],
+    "side": {
+     "label": "免费视频，不补发",
+     "num": "5 条",
+     "unit": "",
+     "note": "新账号免费领取 5 条 10 秒视频",
+     "num_style": ""
+    }
+   }
+  ],
+  "cues": [
+   {
+    "start": 0.5,
+    "end": 3.952,
+    "text": "三款模型API全免费，不注册就亏。"
+   },
+   {
+    "start": 4.485,
+    "end": 7.057,
+    "text": "OpenRouter 上线三款免费模型"
+   },
+   {
+    "start": 7.295,
+    "end": 8.985,
+    "text": "输入输出都是零美元。"
+   },
+   {
+    "start": 9.533,
+    "end": 11.652,
+    "text": "ERNIE-5.5-Flash-Preview"
+   },
+   {
+    "start": 11.664,
+    "end": 15.164,
+    "text": "上下文最高 1048K，长文档随便塞。"
+   },
+   {
+    "start": 15.7,
+    "end": 19.092,
+    "text": "注册就能调用，只有每日请求次数限速"
+   },
+   {
+    "start": 19.283,
+    "end": 20.021,
+    "text": "不用绑卡。"
+   },
+   {
+    "start": 20.569,
+    "end": 22.926,
+    "text": "Cloudflare 邮件发送也能白嫖"
+   },
+   {
+    "start": 23.152,
+    "end": 25.128,
+    "text": "Workers 免费套餐直接开。"
+   },
+   {
+    "start": 25.664,
+    "end": 29.164,
+    "text": "每个账号最多配置 200 个已验证收件地址"
+   },
+   {
+    "start": 29.366,
+    "end": 30.235,
+    "text": "长期有效。"
+   },
+   {
+    "start": 30.783,
+    "end": 35.104,
+    "text": "但它不能当普通邮箱用，收件人得先验证进白名单。"
+   },
+   {
+    "start": 35.64,
+    "end": 40.104,
+    "text": "fal.ai 新号七天内网页登录，送 2 条 10 秒视频。"
+   },
+   {
+    "start": 40.652,
+    "end": 45.259,
+    "text": "再绑卡核验加送 3 条，一共 5 条，12 月 1 日前有效。"
+   },
+   {
+    "start": 45.807,
+    "end": 49.783,
+    "text": "三条今天就能上手，链接放评论区，手慢无。"
+   }
+  ]
+ },
+ "lists": [
+  {
+   "section": "还能领的",
+   "total": 5,
+   "page": "1/1",
+   "items": [
+    {
+     "name": "日产 NX7",
+     "desc": "12月31日前下定可享上市限时权益价 11.99 万—13.99"
+    },
+    {
+     "name": "上汽大众 ID.ERA 8X",
+     "desc": "限时权益价 24.98 万元（指导价 26.98 万元）"
+    },
+    {
+     "name": "奔驰纯电 GLC 皓雅版",
+     "desc": "GLC 300 L 皓雅版限时专享价 25.49 万元"
+    },
+    {
+     "name": "WorkBuddy 黑五",
+     "desc": "年付省20%+送1000 credits"
+    },
+    {
+     "name": "小米智能门锁5 单摄版",
+     "desc": "到手价 1199 元，比建议零售价 1399 元便宜 200 元"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,274 @@
+{
+ "meta": {
+  "brand": "每日人工智能精选内参",
+  "brand_en": "DISPATCH · 2026",
+  "volume": "2026 · 11月23日",
+  "badge": "4 条可用福利 · 今日核验",
+  "date": "2026.11.23",
+  "title": "羊毛速递",
+  "title_en": "AI DEALS DROP",
+  "edition": "11月23日 速递",
+  "domestic": 4,
+  "foreign": null,
+  "total": 4
+ },
+ "timeline": {
+  "total_duration": 63.86,
+  "cover": {
+   "start": 0.0,
+   "end": 1.0
+  },
+  "overview": {
+   "start": 1.0,
+   "end": 4.0
+  },
+  "detail": {
+   "start": 4.0,
+   "end": 58.855
+  },
+  "list_start": 58.855,
+  "list_page_dur": 5.0,
+  "audio_offset": 0.5,
+  "speech": {
+   "start": 0.098,
+   "end": 57.655
+  }
+ },
+ "cover": {
+  "eyebrow": "今日羊毛",
+  "picks": [
+   {
+    "tag": "本期重点",
+    "name": "Google AI Plus /",
+    "note": "年费直接五折，Pro 99.99 美元",
+    "accent": "gold"
+   },
+   {
+    "tag": "本期重点",
+    "name": "Agnes AI",
+    "note": "全模态 API 0 元，文本图像视频",
+    "accent": "blue"
+   }
+  ]
+ },
+ "overview": {
+  "title_prefix": "今天值得拿的",
+  "count": 3,
+  "title_suffix": "条",
+  "big_stat": {
+   "label": "谷歌 AI Pro 年费五折，99.99 美元"
+  },
+  "count_line": {
+   "label": "本期清单",
+   "value": 4,
+   "note": "条 · 最值钱 3 条已挑出"
+  },
+  "verified": "数据核验 2026-11-23",
+  "right_list": [
+   {
+    "idx": "01",
+    "name": "Google AI Plus /",
+    "sub": "年费直接五折，Pro 99.99",
+    "note": "年费直接五折，Pro 99."
+   },
+   {
+    "idx": "02",
+    "name": "Agnes AI",
+    "sub": "全模态 API 0 元，文本图像视频",
+    "note": "全模态 API 0 元"
+   },
+   {
+    "idx": "03",
+    "name": "Parallels Desktop",
+    "sub": "标准版五折 249 元一年",
+    "note": "标准版五折 249 元一年"
+   }
+  ]
+ },
+ "detail": {
+  "section": {
+   "prefix": "今天值得拿的",
+   "count": 3,
+   "suffix": "条",
+   "en": "TODAY'S FINDS"
+  },
+  "cards": [
+   {
+    "idx": "01",
+    "accent": "gold",
+    "title": "Google AI Plus / Pro",
+    "body": "**年费直接五折，Pro 99.99 美元**，黑五首年优惠：Google AI Plus 年费五折 24.99 美元，Pro 年费五折 99.99 美元。只便宜第一年，次年按原价续费，趁现在下单，续费前记得回来检查一遍。",
+    "tags": [
+     {
+      "text": "首年五折",
+      "style": "on"
+     },
+     {
+      "text": "年付",
+      "style": ""
+     },
+     {
+      "text": "黑五",
+      "style": ""
+     }
+    ],
+    "side": {
+     "label": "首年年费",
+     "num": "5折",
+     "unit": "",
+     "note": "年费直接五折，Pro 99.99 美元",
+     "num_style": ""
+    }
+   },
+   {
+    "idx": "02",
+    "accent": "blue",
+    "title": "Agnes AI",
+    "body": "**全模态 API 0 元，文本图像视频**，官方 FAQ 给开发者免费 API 访问，类 OpenAI 接口，文本、图像、视频全模态都能调。核心模型无限期免费、无时间限制，全球可用，但受公平使用配额限制，官方保留调整权。",
+    "tags": [
+     {
+      "text": "免费API",
+      "style": "on"
+     },
+     {
+      "text": "全模态",
+      "style": ""
+     },
+     {
+      "text": "全球可用",
+      "style": ""
+     }
+    ],
+    "side": {
+     "label": "核心模型无限期免费",
+     "num": "0元",
+     "unit": "",
+     "note": "全模态 API 0 元，文本图像视频",
+     "num_style": "blue"
+    }
+   },
+   {
+    "idx": "03",
+    "accent": "gold",
+    "title": "Parallels Desktop 27",
+    "body": "**标准版五折 249 元一年**，官网黑五活动，标准版五折 249 元一年，专业版五折 339 元一年。11 月 30 日截止，必须在官网活动页下单才算数，Mac 上跑 Windows 的可以冲。",
+    "tags": [
+     {
+      "text": "黑五五折",
+      "style": "on"
+     },
+     {
+      "text": "Mac",
+      "style": ""
+     },
+     {
+      "text": "11月30日截止",
+      "style": ""
+     }
+    ],
+    "side": {
+     "label": "标准版年费",
+     "num": "249元",
+     "unit": "",
+     "note": "标准版五折 249 元一年",
+     "num_style": ""
+    }
+   }
+  ],
+  "cues": [
+   {
+    "start": 0.5,
+    "end": 3.631,
+    "text": "谷歌 AI 年费五折，错过再等一年。"
+   },
+   {
+    "start": 4.164,
+    "end": 7.592,
+    "text": "Google AI Plus 年费砍到 24.99 美元"
+   },
+   {
+    "start": 7.866,
+    "end": 11.378,
+    "text": "Pro 砍到 99.99 美元，都是首年五折。"
+   },
+   {
+    "start": 11.914,
+    "end": 16.914,
+    "text": "注意只便宜第一年，次年按原价续费，续费前记得回来检查"
+   },
+   {
+    "start": 17.033,
+    "end": 17.433,
+    "text": "一遍。"
+   },
+   {
+    "start": 17.962,
+    "end": 22.033,
+    "text": "Agnes AI 放出免费 API，类 OpenAI 接口"
+   },
+   {
+    "start": 22.271,
+    "end": 25.223,
+    "text": "文本、图像、视频全模态都能调。"
+   },
+   {
+    "start": 25.759,
+    "end": 29.628,
+    "text": "核心模型无限期免费、不限时间，全球可用"
+   },
+   {
+    "start": 29.914,
+    "end": 31.914,
+    "text": "只受公平使用配额约束。"
+   },
+   {
+    "start": 32.45,
+    "end": 35.307,
+    "text": "Parallels Desktop 27 黑五五折"
+   },
+   {
+    "start": 35.557,
+    "end": 39.831,
+    "text": "标准版 249 元一年，专业版 339 元一年。"
+   },
+   {
+    "start": 40.378,
+    "end": 43.866,
+    "text": "11 月 30 日截止，必须在官网活动页下单"
+   },
+   {
+    "start": 44.128,
+    "end": 45.973,
+    "text": "Mac 跑 Windows 的别错过。"
+   },
+   {
+    "start": 46.521,
+    "end": 49.39,
+    "text": "顺带一条：Beyond Compare 任意许可证"
+   },
+   {
+    "start": 49.414,
+    "end": 53.366,
+    "text": "75 折，11 月 30 日前用优惠码 26CYBER。"
+   },
+   {
+    "start": 53.914,
+    "end": 58.057,
+    "text": "羊毛都在这，先去把谷歌五折锁了，剩下的按需拿。"
+   }
+  ]
+ },
+ "lists": [
+  {
+   "section": "还能领的",
+   "total": 1,
+   "page": "1/1",
+   "items": [
+    {
+     "name": "Beyond Compare",
+     "desc": "任意 Beyond Compare 许可证 75 折（25%"
+    }
+   ]
+  }
+ ]
+}

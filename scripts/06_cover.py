@@ -30,11 +30,32 @@ TEMPLATES = [
 
 
 def _short(t, n=16):
-    """截断到 n 字；若开括号没闭合则从开括号前断开，避免留下半个括号"""
-    t = str(t).strip()
-    if len(t) <= n:
+    """截断到 n 字，但不切坏产品名。
+
+    略超几个字就整串保留交给 CSS 兜——硬切会把 "Business" 切成 "Busin"。
+    必须切时优先在中文标点断；落在英文单词中间则退到上一个空格，
+    退不出像样的断点也整串保留。
+    """
+    t = " ".join(str(t).strip().split())
+    if len(t) <= n + 6:
         return t
     cut = t[:n]
+    for sep in "，；;、：:）)":
+        i = cut.rfind(sep)
+        if i >= n * 0.45:
+            return cut[:i].rstrip("，；;、：: （(")
+    if re.match(r"[A-Za-z0-9]", cut[-1]) and re.match(r"[A-Za-z0-9]", t[n]):
+        i = cut.rfind(" ")
+        if i < n * 0.6:
+            return t
+        head = cut[:i]
+        # 别留 "ChatGPT for" 这种以功能词结尾的半句
+        while True:
+            word = head.rsplit(" ", 1)[-1].lower() if " " in head else ""
+            if word not in {"for", "of", "the", "and", "&", "with", "at", "in", "to", "on"}:
+                break
+            head = head.rsplit(" ", 1)[0]
+        return head if len(head) >= n * 0.45 else t
     for o, c in (("（", "）"), ("(", ")")):
         if cut.count(o) > cut.count(c):
             i = cut.rfind(o)

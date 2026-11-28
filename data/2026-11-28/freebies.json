@@ -1,0 +1,111 @@
+[
+ {
+  "name": "华为云码道 个人版每日签到领积分（50/100/150）",
+  "platform": "华为云码道（CodeArts）",
+  "benefit": "每日签到＋新人 4000／学生 4000／升级 10000 积分",
+  "condition": "需学生验证",
+  "deadline": "2026-12-31 23:59:59",
+  "heat": 5,
+  "confidence": "high",
+  "source_url": "https://saibodan.com/deals/huawei-codearts-daily-checkin"
+ },
+ {
+  "name": "Kimi for Science",
+  "platform": "",
+  "benefit": "最高 20,000 美元 Kimi API 免费额度（约 70 亿 tokens）",
+  "condition": "自然科学、工程学及相关交叉学科研究人员申请入选",
+  "deadline": null,
+  "heat": 4,
+  "confidence": "high",
+  "source_url": "https://www.solidot.org/story?sid=86015"
+ },
+ {
+  "name": "智谱 ZCode 每日免费领 3 亿 GLM-5.3-Flash Tokens",
+  "platform": "智谱 ZCode",
+  "benefit": "每日3亿tokens",
+  "condition": "需中国账号",
+  "deadline": "官方帖未写结束日期，口径为每日发放…",
+  "heat": 4,
+  "confidence": "high",
+  "source_url": "https://saibodan.com/deals/zcode-daily-free-glm-flash-tokens"
+ },
+ {
+  "name": "Gemini 4 Carbon 首发价：输入 $2 / 输出 $10 每百万 token（12-01 起翻倍）",
+  "platform": "Google Gemini API",
+  "benefit": "$2/$10 每百万 token",
+  "condition": "全球可用",
+  "deadline": "2026-11-30…",
+  "heat": 2,
+  "confidence": "high",
+  "source_url": "https://saibodan.com/deals/gemini-4-carbon-launch-price"
+ },
+ {
+  "name": "OpenAI × 联想：预装 ChatGPT 的联想 Windows 电脑领 100 美元 Business 额度",
+  "platform": "OpenAI",
+  "benefit": "每席位 $100 额度",
+  "condition": "全球可用",
+  "deadline": "官方帮助中心未写活动截止日；促销额度在计入工作空间 60 天后到期…",
+  "heat": 2,
+  "confidence": "high",
+  "source_url": "https://saibodan.com/deals/openai-lenovo-chatgpt-business-credit"
+ },
+ {
+  "name": "OpenRouter 免费档：ERNIE-5.5-Flash-Preview、LFM3-1.7B",
+  "platform": "OpenRouter",
+  "benefit": "2 款模型 API 免费调用（输入输出均 $0），最高 1024K 上下文",
+  "condition": "注册 OpenRouter 即可，有每日请求次数限速",
+  "deadline": null,
+  "heat": 2,
+  "confidence": "high",
+  "source_url": "https://openrouter.ai/baidu/ernie-5.5-flash-preview:free",
+  "repeat_of": [
+   "2026-11-27"
+  ]
+ },
+ {
+  "name": "OpenRouter 免费模型与免费档限速",
+  "platform": "OpenRouter",
+  "benefit": "当天 10 个 :free 免费模型（零价共 13 个），免费档 20 次/分、50 次/天，充值满 10 credits 升至 1,000 次/天",
+  "condition": "全球可用",
+  "deadline": "免费模型名单动态变化",
+  "heat": 2,
+  "confidence": "high",
+  "source_url": "https://saibodan.com/deals/openrouter-free",
+  "repeat_of": [
+   "2026-11-18"
+  ]
+ },
+ {
+  "name": "PixVerse 黑五四模型优惠：Nano Banana 不限量、MiniMax H3 免费（至 12-07）",
+  "platform": "PixVerse",
+  "benefit": "黑五四模型优惠至 12-07",
+  "condition": "全球可用",
+  "deadline": "Black Friday 2026 模型优惠为会员专享、截至 2026-12-0…",
+  "heat": 2,
+  "confidence": "high",
+  "source_url": "https://saibodan.com/deals/pixverse-black-friday-4models"
+ },
+ {
+  "name": "WorkBuddy × CMHK 香港：新月费用户 HK$1 得 1,000 Credits（原价 HK$156，11-26 至 12-31）",
+  "platform": "WorkBuddy",
+  "benefit": "HK$1 得 1,000 Credits",
+  "condition": "需海外支付",
+  "deadline": "2026-12-31…",
+  "heat": 2,
+  "confidence": "high",
+  "source_url": "https://saibodan.com/deals/workbuddy-cmhk-hk-1hkd-1000-credits"
+ },
+ {
+  "name": "硅基流动 免费模型与分时段价格",
+  "platform": "硅基流动",
+  "benefit": "Embedding、OCR、语音、图像类一批免费模型，部分分时段降价：硅基流动价目页今日把 14 个模型标为免费：GLM-Z1-9B-0414 与 Hunyuan-MT-7B 翻译、Xing4.0-29B",
+  "condition": "需中国账号",
+  "deadline": "免费模型长期开放，官方会调整名单",
+  "heat": 2,
+  "confidence": "high",
+  "source_url": "https://saibodan.com/deals/siliconflow-free-models",
+  "repeat_of": [
+   "2026-11-18"
+  ]
+ }
+]

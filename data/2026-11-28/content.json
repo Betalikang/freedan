@@ -1,0 +1,299 @@
+{
+ "meta": {
+  "brand": "每日人工智能精选内参",
+  "brand_en": "DISPATCH · 2026",
+  "volume": "2026 · 11月28日",
+  "badge": "9 条可用福利 · 今日核验",
+  "date": "2026.11.28",
+  "title": "羊毛速递",
+  "title_en": "AI FREEBIE DROP",
+  "edition": "11月28日 速递",
+  "domestic": 9,
+  "foreign": null,
+  "total": 9
+ },
+ "timeline": {
+  "total_duration": 58.32,
+  "cover": {
+   "start": 0.0,
+   "end": 1.0
+  },
+  "overview": {
+   "start": 1.0,
+   "end": 4.0
+  },
+  "detail": {
+   "start": 4.0,
+   "end": 53.319
+  },
+  "list_start": 53.319,
+  "list_page_dur": 5.0,
+  "audio_offset": 0.5,
+  "speech": {
+   "start": 0.098,
+   "end": 52.119
+  }
+ },
+ "cover": {
+  "eyebrow": "今日羊毛",
+  "picks": [
+   {
+    "tag": "本期重点",
+    "name": "Kimi for Science",
+    "note": "最高2万美元API额度",
+    "accent": "gold"
+   },
+   {
+    "tag": "本期重点",
+    "name": "智谱 ZCode",
+    "note": "每日免费3亿Tokens",
+    "accent": "blue"
+   }
+  ]
+ },
+ "overview": {
+  "title_prefix": "今天值得拿的",
+  "count": 3,
+  "title_suffix": "条",
+  "big_stat": {
+   "label": "最高2万美元API额度，手慢无"
+  },
+  "count_line": {
+   "label": "本期清单",
+   "value": 9,
+   "note": "条 · 羊毛，精选3条"
+  },
+  "verified": "数据核验 2026-11-28",
+  "right_list": [
+   {
+    "idx": "01",
+    "name": "Kimi for Science",
+    "sub": "最高2万美元API额度",
+    "note": "最高2万美元API额度"
+   },
+   {
+    "idx": "02",
+    "name": "智谱 ZCode",
+    "sub": "每日免费3亿Tokens",
+    "note": "每日免费3亿Tokens"
+   },
+   {
+    "idx": "03",
+    "name": "华为云码道",
+    "sub": "签到领积分，最高1万",
+    "note": "签到领积分，最高1万"
+   }
+  ]
+ },
+ "detail": {
+  "section": {
+   "prefix": "今天值得拿的",
+   "count": 3,
+   "suffix": "条",
+   "en": "TODAY'S FINDS"
+  },
+  "cards": [
+   {
+    "idx": "01",
+    "accent": "gold",
+    "title": "Kimi for Science",
+    "body": "**最高2万美元API额度**，面向自然科学、工程学及相关交叉学科研究人员，申请入选可拿最高 20,000 美元 Kimi API 免费额度，约 70 亿 tokens。官方未写截止，需提交申请并通过筛选。",
+    "tags": [
+     {
+      "text": "研究人员",
+      "style": "on"
+     },
+     {
+      "text": "API额度",
+      "style": ""
+     },
+     {
+      "text": "最高2万美元",
+      "style": ""
+     }
+    ],
+    "side": {
+     "label": "最高API额度",
+     "num": "2万美元",
+     "unit": "",
+     "note": "最高2万美元API额度",
+     "num_style": ""
+    }
+   },
+   {
+    "idx": "02",
+    "accent": "blue",
+    "title": "智谱 ZCode",
+    "body": "**每日免费3亿Tokens**，用中国账号登录智谱 ZCode，每天可免费领 3 亿 GLM-5.3-Flash Tokens。官方帖未写结束日期，口径是每日发放，适合高频跑轻量任务。",
+    "tags": [
+     {
+      "text": "每日发放",
+      "style": "on"
+     },
+     {
+      "text": "中国账号",
+      "style": ""
+     },
+     {
+      "text": "GLM-5.3",
+      "style": ""
+     }
+    ],
+    "side": {
+     "label": "每日免费Tokens",
+     "num": "3亿",
+     "unit": "",
+     "note": "每日免费3亿Tokens",
+     "num_style": "blue"
+    }
+   },
+   {
+    "idx": "03",
+    "accent": "gold",
+    "title": "华为云码道",
+    "body": "**签到领积分，最高1万**，华为云码道个人版每日签到领 50/100/150 积分，新人 4000、学生 4000、升级最高 10000 积分。需学生验证，截止 2026-12-31 23:59:59。",
+    "tags": [
+     {
+      "text": "每日签到",
+      "style": "on"
+     },
+     {
+      "text": "学生验证",
+      "style": ""
+     },
+     {
+      "text": "积分",
+      "style": ""
+     }
+    ],
+    "side": {
+     "label": "升级最高积分",
+     "num": "1万",
+     "unit": "",
+     "note": "签到领积分，最高1万",
+     "num_style": ""
+    }
+   }
+  ],
+  "cues": [
+   {
+    "start": 0.5,
+    "end": 2.773,
+    "text": "两万美元额度，不申就没了。"
+   },
+   {
+    "start": 3.307,
+    "end": 6.664,
+    "text": "Kimi 给科研人最高 2 万美元 API 额度"
+   },
+   {
+    "start": 6.926,
+    "end": 8.14,
+    "text": "约 70 亿 tokens。"
+   },
+   {
+    "start": 8.688,
+    "end": 12.259,
+    "text": "面向自然科学、工程学及相关交叉学科"
+   },
+   {
+    "start": 12.545,
+    "end": 14.152,
+    "text": "申请入选才拿得到。"
+   },
+   {
+    "start": 14.688,
+    "end": 18.914,
+    "text": "智谱 ZCode 更直接，中国账号每天免费领 3 亿"
+   },
+   {
+    "start": 19.009,
+    "end": 21.533,
+    "text": "GLM-5.3-Flash Tokens。"
+   },
+   {
+    "start": 22.081,
+    "end": 25.473,
+    "text": "官方没写结束日期，口径就是每日发放"
+   },
+   {
+    "start": 25.759,
+    "end": 27.711,
+    "text": "高频跑轻量任务很划算。"
+   },
+   {
+    "start": 28.247,
+    "end": 32.426,
+    "text": "华为云码道这条要学生验证，每天签到领 50"
+   },
+   {
+    "start": 32.628,
+    "end": 34.39,
+    "text": "100 或 150 积分。"
+   },
+   {
+    "start": 34.938,
+    "end": 37.997,
+    "text": "新人给 4000 积分，学生给 4000 积分"
+   },
+   {
+    "start": 38.283,
+    "end": 40.033,
+    "text": "升级最高给 10000 积分。"
+   },
+   {
+    "start": 40.569,
+    "end": 45.461,
+    "text": "截止到 2026 年 12 月 31 日 23:59:59"
+   },
+   {
+    "start": 45.723,
+    "end": 46.854,
+    "text": "先把能领的领了。"
+   },
+   {
+    "start": 47.39,
+    "end": 51.116,
+    "text": "先申两万美元额度，再每天把 3 亿 Tokens"
+   },
+   {
+    "start": 51.212,
+    "end": 52.521,
+    "text": "和签到积分领走。"
+   }
+  ]
+ },
+ "lists": [
+  {
+   "section": "还能领的",
+   "total": 6,
+   "page": "1/1",
+   "items": [
+    {
+     "name": "Gemini 4 Carbon",
+     "desc": "$2/$10 每百万 token"
+    },
+    {
+     "name": "OpenAI × 联想",
+     "desc": "每席位 $100 额度"
+    },
+    {
+     "name": "OpenRouter 免费档",
+     "desc": "2 款模型 API 免费调用（输入输出均 $0）"
+    },
+    {
+     "name": "PixVerse",
+     "desc": "黑五四模型优惠至 12-07"
+    },
+    {
+     "name": "WorkBuddy × CMHK 香港：新月费用户 HK$1 得 1,000 Credits（原价 HK$156，11-26 至 12-31）",
+     "desc": "HK$1 得 1,000 Credits"
+    },
+    {
+     "name": "硅基流动 免费模型与分时段价格",
+     "desc": "Embedding、OCR、语音、图像类一批免费模型"
+    }
+   ]
+  }
+ ]
+}

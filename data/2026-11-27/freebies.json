@@ -1,0 +1,82 @@
+[
+ {
+  "name": "Cloudflare 邮件发送",
+  "platform": "",
+  "benefit": "免费使用 Workers Free 套餐邮件发送，每账号最多可配置 200 个已验证白名单收件地址",
+  "condition": "白名单地址需预先验证；不能当普通邮箱使用",
+  "deadline": "长期",
+  "heat": 4,
+  "confidence": "high",
+  "source_url": "https://www.landian.news/archives/128876.html"
+ },
+ {
+  "name": "日产 NX7",
+  "platform": "",
+  "benefit": "12月31日前下定可享上市限时权益价 11.99 万—13.99 万元（指导价 12.99 万—14.99 万元）",
+  "condition": "12月31日前下定",
+  "deadline": "2026-12-31",
+  "heat": 4,
+  "confidence": "high",
+  "source_url": "https://www.ifanr.com/1695904?utm_source=rss&utm_medium=rss&utm_campaign"
+ },
+ {
+  "name": "OpenRouter 免费档：ERNIE-5.5-Flash-Preview、LFM3-1.7B、Particle-1",
+  "platform": "OpenRouter",
+  "benefit": "3 款模型 API 免费调用（输入输出均 $0），最高 1048K 上下文",
+  "condition": "注册 OpenRouter 即可，有每日请求次数限速",
+  "deadline": null,
+  "heat": 3,
+  "confidence": "high",
+  "source_url": "https://openrouter.ai/baidu/ernie-5.5-flash-preview:free"
+ },
+ {
+  "name": "上汽大众 ID.ERA 8X Ultra 新版",
+  "platform": "",
+  "benefit": "限时权益价 24.98 万元（指导价 26.98 万元）",
+  "condition": "未说明",
+  "deadline": null,
+  "heat": 3,
+  "confidence": "high",
+  "source_url": "https://news.mydrivers.com/1/1169/1169163.htm"
+ },
+ {
+  "name": "奔驰纯电 GLC 皓雅版",
+  "platform": "",
+  "benefit": "GLC 300 L 皓雅版限时专享价 25.49 万元",
+  "condition": "未说明",
+  "deadline": null,
+  "heat": 3,
+  "confidence": "high",
+  "source_url": "https://www.ifanr.com/1695815?utm_source=rss&utm_medium=rss&utm_campaign"
+ },
+ {
+  "name": "WorkBuddy 黑五：Pro 年付省 20% 并送首月 1,000 Credits（11-25 至 12-04）",
+  "platform": "WorkBuddy",
+  "benefit": "年付省20%+送1000 credits",
+  "condition": "全球可用",
+  "deadline": "2026-12-04 23:59:59…",
+  "heat": 2,
+  "confidence": "high",
+  "source_url": "https://saibodan.com/deals/workbuddy-black-friday-pro-annual"
+ },
+ {
+  "name": "fal Seedance 2.5：新账号免费领 5 条视频（登录 2 条 + 绑卡核验 3 条）",
+  "platform": "fal.ai",
+  "benefit": "注册后 7 天内的新账号在 fal web 登录得 2 条免费视频，登录后 7 天内绑定支付方式完成核验再得 3 条，共 5 条、每条 10 秒 480p、不补发…",
+  "condition": "需海外支付",
+  "deadline": "2026-12-01…",
+  "heat": 2,
+  "confidence": "high",
+  "source_url": "https://saibodan.com/deals/fal-flux-3-max-free-weekend"
+ },
+ {
+  "name": "小米智能门锁5 单摄版",
+  "platform": "",
+  "benefit": "到手价 1199 元，比建议零售价 1399 元便宜 200 元",
+  "condition": "预售/购买，具体渠道未说明",
+  "deadline": null,
+  "heat": 2,
+  "confidence": "high",
+  "source_url": "https://news.mydrivers.com/1/1169/1169224.htm"
+ }
+]
