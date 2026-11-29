@@ -3,17 +3,17 @@
   "brand": "每日人工智能精选内参",
   "brand_en": "DISPATCH · 2026",
   "volume": "2026 · 11月29日",
-  "badge": "9 条可用福利 · 今日核验",
+  "badge": "11 条可用福利 · 今日核验",
   "date": "2026.11.29",
-  "title": "羊毛速递",
-  "title_en": "AI DEALS",
+  "title": "AI羊毛速递",
+  "title_en": "DAILY FREE DROP",
   "edition": "11月29日 速递",
-  "domestic": 9,
+  "domestic": 11,
   "foreign": null,
-  "total": 9
+  "total": 11
  },
  "timeline": {
-  "total_duration": 59.15,
+  "total_duration": 65.33,
   "cover": {
    "start": 0.0,
    "end": 1.0
@@ -24,14 +24,14 @@
   },
   "detail": {
    "start": 4.0,
-   "end": 54.152
+   "end": 60.331
   },
-  "list_start": 54.152,
+  "list_start": 60.331,
   "list_page_dur": 5.0,
   "audio_offset": 0.5,
   "speech": {
    "start": 0.098,
-   "end": 52.952
+   "end": 59.131
   }
  },
  "cover": {
@@ -39,14 +39,14 @@
   "picks": [
    {
     "tag": "本期重点",
-    "name": "阿里云 OPC 创新助力",
-    "note": "最高 100 万元 Token 补贴",
+    "name": "Kimi for Science",
+    "note": "最高 2 万美元额度",
     "accent": "gold"
    },
    {
     "tag": "本期重点",
-    "name": "Kimi for Science",
-    "note": "最高 2 万美元 API 额度",
+    "name": "七牛云 Conatus Free",
+    "note": "每日 1 亿 Token，实名即用",
     "accent": "blue"
    }
   ]
@@ -56,32 +56,32 @@
   "count": 3,
   "title_suffix": "条",
   "big_stat": {
-   "label": "阿里云最高补 100 万 Token"
+   "label": "Kimi 最高 2 万美元额度开申"
   },
   "count_line": {
    "label": "本期清单",
-   "value": 9,
-   "note": "条 · 速览，重点看前 3 条"
+   "value": 11,
+   "note": "条 · 羊毛，3 条重点讲透"
   },
   "verified": "数据核验 2026-11-29",
   "right_list": [
    {
     "idx": "01",
-    "name": "阿里云 OPC 创新助力",
-    "sub": "最高 100 万元 Token 补贴",
-    "note": "最高 100 万元 Token 补贴"
+    "name": "Kimi for Science",
+    "sub": "最高 2 万美元额度",
+    "note": "最高 2 万美元额度"
    },
    {
     "idx": "02",
-    "name": "Kimi for Science",
-    "sub": "最高 2 万美元 API 额度",
-    "note": "最高 2 万美元 API"
+    "name": "七牛云 Conatus Free",
+    "sub": "每日 1 亿 Token，实名即用",
+    "note": "每日 1 亿 Token"
    },
    {
     "idx": "03",
     "name": "智谱 AutoClaw",
-    "sub": "新用户领 2 亿 Tokens",
-    "note": "新用户领 2 亿 Tokens"
+    "sub": "注册领 2 亿 Tokens",
+    "note": "注册领 2 亿 Tokens，再送 5000 积分"
    }
   ]
  },
@@ -96,54 +96,54 @@
    {
     "idx": "01",
     "accent": "gold",
-    "title": "阿里云 OPC 创新助力",
-    "body": "**最高 100 万元 Token 补贴**，阿里云 OPC 创新助力宣称最高 100 万元 Token 补贴，需中国账号，官方公开页未写截止日。先确认申请资格和补贴口径，最高额不等于人人可拿，再决定是否投入。",
+    "title": "Kimi for Science",
+    "body": "**最高 2 万美元额度，约 70 亿 token**，面向自然科学、工程学及交叉学科研究人员，最高给 20000 美元 Kimi API 免费额度，约合 70 亿 token。需提交申请，按研究需求和评估结果定额度，官方本页没写截止日，越早交越稳。",
     "tags": [
      {
-      "text": "中国账号",
+      "text": "限研究人员",
       "style": "on"
      },
      {
-      "text": "最高100万",
+      "text": "需申请",
       "style": ""
      },
      {
-      "text": "无截止日",
+      "text": "按需定额",
       "style": ""
      }
     ],
     "side": {
-     "label": "最高Token补贴",
-     "num": "100万",
+     "label": "最高 API 额度",
+     "num": "2万美元",
      "unit": "",
-     "note": "最高 100 万元 Token 补贴",
+     "note": "最高 2 万美元额度，约 70 亿 token",
      "num_style": ""
     }
    },
    {
     "idx": "02",
     "accent": "blue",
-    "title": "Kimi for Science",
-    "body": "**最高 2 万美元 API 额度**，面向自然科学、工程学及交叉学科研究人员，最高送 2 万美元 Kimi API，约 70 亿 token。需申请并通过评估，官方页未写截止日，符合条件先递材料。",
+    "title": "七牛云 Conatus Free",
+    "body": "**每日 1 亿 Token，实名即用**，七牛云 Conatus Free 每天送 1 亿 Token，实名认证就能用，活动到 12 月 31 日 23:59 北京时间。充值超过 100 元，当日额度直接升到 10 亿 Token。",
     "tags": [
      {
-      "text": "科研人员",
+      "text": "每日刷新",
       "style": "on"
      },
      {
-      "text": "API额度",
+      "text": "需实名",
       "style": ""
      },
      {
-      "text": "需申请",
+      "text": "12-31 截止",
       "style": ""
      }
     ],
     "side": {
-     "label": "最高免费额度",
-     "num": "$20K",
+     "label": "免费 Token 额度",
+     "num": "1亿/天",
      "unit": "",
-     "note": "最高 2 万美元 API 额度",
+     "note": "每日 1 亿 Token，实名即用",
      "num_style": "blue"
     }
    },
@@ -151,26 +151,22 @@
     "idx": "03",
     "accent": "gold",
     "title": "智谱 AutoClaw",
-    "body": "**新用户领 2 亿 Tokens**，智谱 AutoClaw 新用户注册领 2 亿 Tokens；升级 2.2.0 并登录再领 5000 积分，约 5000 万 tokens。需中国账号，官方未给活动截止日，积分到账后 7 天内有效。",
+    "body": "**注册领 2 亿 Tokens，再送 5000 积分**，新用户注册就领 2 亿 Tokens，升级到 2.2.0 并登录再拿 5000 积分，约合 5000 万 tokens。需中国账号，官方没写活动截止日，但积分发放后 7 天内有效，别攒着。",
     "tags": [
      {
-      "text": "中国账号",
+      "text": "需中国账号",
       "style": "on"
      },
      {
-      "text": "注册即领",
-      "style": ""
-     },
-     {
-      "text": "积分7天",
+      "text": "积分 7 天有效",
       "style": ""
      }
     ],
     "side": {
-     "label": "新用户Tokens",
+     "label": "注册即领 Tokens",
      "num": "2亿",
      "unit": "",
-     "note": "新用户领 2 亿 Tokens",
+     "note": "注册领 2 亿 Tokens，再送 5000 积分",
      "num_style": ""
     }
    }
@@ -178,95 +174,105 @@
   "cues": [
    {
     "start": 0.5,
-    "end": 3.392,
-    "text": "最高两万美元API，不申就亏。"
+    "end": 3.75,
+    "text": "两万美元 API 额度，不申就归别人。"
    },
    {
-    "start": 3.926,
-    "end": 6.319,
-    "text": "Kimi for Science 面向自然科学"
+    "start": 4.295,
+    "end": 6.914,
+    "text": "Kimi for Science 给研究人员最高 2"
    },
    {
-    "start": 6.497,
-    "end": 11.283,
-    "text": "工程学和交叉学科研究人员，最高送两万美元 API。"
+    "start": 6.914,
+    "end": 9.735,
+    "text": "万美元 API 额度，约 70 亿 token。"
    },
    {
-    "start": 11.831,
-    "end": 15.295,
-    "text": "额度约七十亿 token，需申请并通过评估"
+    "start": 10.283,
+    "end": 15.188,
+    "text": "要提交申请，按研究需求评估定额度，官方没写截止日"
    },
    {
-    "start": 15.545,
-    "end": 17.14,
-    "text": "官方页没写截止日。"
+    "start": 15.414,
+    "end": 16.616,
+    "text": "越早交越有利。"
    },
    {
-    "start": 17.688,
-    "end": 21.878,
-    "text": "阿里云 OPC 创新助力挂出最高一百万元 Token"
+    "start": 17.152,
+    "end": 20.342,
+    "text": "七牛云 Conatus Free 每天 1 亿 Token"
    },
    {
-    "start": 21.89,
-    "end": 24.461,
-    "text": "补贴，中国账号可先查资格。"
+    "start": 20.569,
+    "end": 23.616,
+    "text": "实名就能用，一直给到 12 月 31 日。"
    },
    {
-    "start": 25.009,
-    "end": 28.759,
-    "text": "公开页没写截止日，最高额不等于人人能拿"
+    "start": 24.164,
+    "end": 27.592,
+    "text": "充值超过 100 元，当日额度直接升到 10 亿"
    },
    {
-    "start": 29.021,
-    "end": 30.831,
-    "text": "别把它当成无条件到账。"
+    "start": 27.688,
+    "end": 28.128,
+    "text": "Token。"
    },
    {
-    "start": 31.378,
-    "end": 34.402,
-    "text": "智谱 AutoClaw 新用户注册直接领两亿"
+    "start": 28.676,
+    "end": 31.259,
+    "text": "智谱 AutoClaw 新用户注册领 2 亿"
    },
    {
-    "start": 34.497,
-    "end": 35.093,
-    "text": "Tokens。"
+    "start": 31.366,
+    "end": 34.926,
+    "text": "Tokens，升级 2.2.0 再拿 5000 积分。"
    },
    {
-    "start": 35.64,
-    "end": 40.342,
-    "text": "升级 2.2.0 并登录再领五千积分，约五千万 token"
+    "start": 35.473,
+    "end": 38.914,
+    "text": "积分约合 5000 万 tokens，但发放后 7"
    },
    {
-    "start": 40.592,
-    "end": 41.89,
-    "text": "积分七天内有效。"
+    "start": 38.914,
+    "end": 40.7,
+    "text": "天内有效，别放着过期。"
    },
    {
-    "start": 42.438,
-    "end": 45.842,
-    "text": "这一条需中国账号，官方没给活动截止日"
+    "start": 41.247,
+    "end": 44.009,
+    "text": "GitHub Copilot 免费档每月 2000"
    },
    {
-    "start": 46.057,
-    "end": 47.247,
-    "text": "能领就尽快领。"
+    "start": 44.009,
+    "end": 47.7,
+    "text": "次补全，OpenRouter 两款模型输入输出全零。"
    },
    {
-    "start": 47.783,
-    "end": 51.747,
-    "text": "今天先申 Kimi，再查阿里云资格，最后薅智谱"
+    "start": 48.235,
+    "end": 50.783,
+    "text": "ElevenLabs Creator 首月 11 美元"
    },
    {
-    "start": 51.973,
+    "start": 51.045,
     "end": 53.354,
-    "text": "别等页面改规则。"
+    "text": "Beyond Compare 用码 26CYBER"
+   },
+   {
+    "start": 53.366,
+    "end": 54.235,
+    "text": "打七五折。"
+   },
+   {
+    "start": 54.771,
+    "end": 59.533,
+    "text": "链接都在简介，能领的今天领完，别等额度凉了才想起来。"
    }
   ]
  },
  "lists": [
   {
    "section": "还能领的",
-   "total": 6,
+   "total": 8,
    "page": "1/1",
    "items": [
     {
@@ -274,8 +280,16 @@
      "desc": "Copilot 免费档每月 2000 次补全"
     },
     {
+     "name": "LinkAGI",
+     "desc": "新用户送 5 元站内 API 额度"
+    },
+    {
      "name": "AWS SageMaker",
      "desc": "AWS：用 Google/GitHub/Apple"
+    },
+    {
+     "name": "Beyond Compare",
+     "desc": "任意授权 25% off（75 折）"
     },
     {
      "name": "ElevenLabs Creator 首月 5 折（$11/月）",
@@ -286,8 +300,8 @@
      "desc": "2 款模型 API 免费调用（输入输出均 $0）"
     },
     {
-     "name": "七牛云 Conatus Free：每日 1 亿 Token 免费模型（10-24 至 12-31）",
-     "desc": "七牛云 Conatus Free"
+     "name": "阿里云 OPC 创新助力",
+     "desc": "最高 100 万元 Token 补贴"
     },
     {
      "name": "阿里云开发者专属 Token",

@@ -13,7 +13,7 @@
   "name": "Kimi for Science",
   "platform": "",
   "benefit": "最高 20,000 美元 Kimi API 免费额度（约 70 亿 token）",
-  "condition": "面向自然科学、工程学及相关交叉学科研究人员，需申请并通过评估",
+  "condition": "面向自然科学、工程学及相关交叉学科研究人员，需申请并根据研究需求与评估结果确定额度",
   "deadline": null,
   "heat": 3,
   "confidence": "high",
@@ -21,6 +21,16 @@
   "repeat_of": [
    "2026-11-28"
   ]
+ },
+ {
+  "name": "LinkAGI",
+  "platform": "",
+  "benefit": "新用户送 5 元站内 API 额度",
+  "condition": "注册后进 QQ 群 342205412，在本帖留言，客服核对后发放",
+  "deadline": null,
+  "heat": 3,
+  "confidence": "high",
+  "source_url": "https://www.v2ex.com/t/1260660"
  },
  {
   "name": "智谱 AutoClaw 新用户注册领 2 亿 Tokens",
@@ -44,6 +54,19 @@
   "heat": 2,
   "confidence": "high",
   "source_url": "https://saibodan.com/deals/aws-sagemaker-social-signin"
+ },
+ {
+  "name": "Beyond Compare",
+  "platform": "",
+  "benefit": "任意授权 25% off（75 折）",
+  "condition": "11 月 30 日使用优惠码 26CYBER",
+  "deadline": "2026-11-30",
+  "heat": 2,
+  "confidence": "high",
+  "source_url": "https://www.v2ex.com/t/1258673",
+  "repeat_of": [
+   "2026-11-23"
+  ]
  },
  {
   "name": "ElevenLabs Creator 首月 5 折（$11/月）",

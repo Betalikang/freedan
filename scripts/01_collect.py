@@ -200,6 +200,14 @@ OFFTOPIC_RE = re.compile(
     r"|跑分|屏幕|充电宝|显示器|相机|无人机|笔记本|轻薄本|平板", re.I)
 
 
+# 账号灰产：代充、代解封、成品号、号池、批量货源。V2EX /promotions 里这类帖子
+# 占一半以上，它们的"福利"是卖你一个迟早被封的号——不能当羊毛推荐给观众。
+GREY_RE = re.compile(
+    r"代充|代解封|代注册|免账密|号商|号池|成品号|机器号|批量|货源|包过"
+    r"|质保|拼团|出租|共享账号|收号|卖号|账号出售|降智|满血中转|中转站"
+    r"|充值方案对比|避坑|横评|哪家靠谱", re.I)
+
+
 def collect_rss():
     """通用 RSS/Atom 信源。只留「AI 相关」且「带免费/额度/折扣字眼」的条目——
     综合科技媒体的 RSS 每天几十条，不过滤的话 LLM 批次全被无关新闻占满。"""
@@ -247,6 +255,8 @@ def collect_rss():
             if not title or not AI_RE.search(title + " " + desc[:800]):
                 continue
             if OFFTOPIC_RE.search(title):
+                continue
+            if GREY_RE.search(title):
                 continue
             if not FREE_RE.search(title + " " + desc[:1500]):
                 continue
@@ -383,6 +393,9 @@ def collect_v2ex():
             if not FREE_RE.search(title):
                 continue
             if not AI_RE.search(title + " " + body[:400]):
+                continue
+            # 灰产（代充/成品号/号池）一律不进，见 GREY_RE 注释
+            if GREY_RE.search(title):
                 continue
             ts = t.get("created") or 0
             out.append({

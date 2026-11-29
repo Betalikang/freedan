@@ -1,107 +1,237 @@
 {
-  "_note": "文件名必须是 pipeline.json，不要改回 config.json：Hugo 的配置文件名就叫 config.json，Cloudflare Pages / Netlify / Vercel 的框架检测看到它会把本站误判成 Hugo，跑去执行 npx hugo，部署直接失败。",
-  "brand": {
-    "name": "每日人工智能精选内参",
-    "en": "DISPATCH · 2026"
+ "_note": "文件名必须是 pipeline.json，不要改回 config.json：Hugo 的配置文件名就叫 config.json，Cloudflare Pages / Netlify / Vercel 的框架检测看到它会把本站误判成 Hugo，跑去执行 npx hugo，部署直接失败。",
+ "brand": {
+  "name": "每日人工智能精选内参",
+  "en": "DISPATCH · 2026"
+ },
+ "aihot": {
+  "base": "https://aihot.news",
+  "ua": "aihot-skill/2.0.0 (+https://aihot.news/aihot-skill/) aihot-actor/d83e0553-2b0e-4193-9c9e-f7632156bb69"
+ },
+ "sources": {
+  "aihot_latest": true,
+  "aihot_search": true,
+  "github": true,
+  "hackernews": true,
+  "saibodan": true,
+  "rss": true,
+  "openrouter": true,
+  "v2ex": true
+ },
+ "network": {
+  "proxy": "http://127.0.0.1:7897"
+ },
+ "rss_feeds": [
+  {
+   "name": "IT之家",
+   "url": "https://www.ithome.com/rss/"
   },
-  "aihot": {
-    "base": "https://aihot.news",
-    "ua": "aihot-skill/2.0.0 (+https://aihot.news/aihot-skill/) aihot-actor/d83e0553-2b0e-4193-9c9e-f7632156bb69"
+  {
+   "name": "开源中国",
+   "url": "https://www.oschina.net/news/rss"
   },
-  "sources": {
-    "aihot_latest": true,
-    "aihot_search": true,
-    "github": true,
-    "hackernews": true,
-    "saibodan": true,
-    "rss": true,
-    "openrouter": true,
-    "v2ex": true
+  {
+   "name": "Solidot",
+   "url": "https://www.solidot.org/index.rss"
   },
-  "network": {
-    "proxy": "http://127.0.0.1:7897"
+  {
+   "name": "小众软件",
+   "url": "https://www.appinn.com/feed/"
   },
-  "rss_feeds": [
-    {"name": "IT之家", "url": "https://www.ithome.com/rss/"},
-    {"name": "开源中国", "url": "https://www.oschina.net/news/rss"},
-    {"name": "Solidot", "url": "https://www.solidot.org/index.rss"},
-    {"name": "小众软件", "url": "https://www.appinn.com/feed/"},
-    {"name": "少数派", "url": "https://sspai.com/feed"},
-    {"name": "蓝点网", "url": "https://www.landiannews.com/feed"},
-    {"name": "爱范儿", "url": "https://www.ifanr.com/feed"},
-    {"name": "TechCrunch", "url": "https://techcrunch.com/feed/"},
-    {"name": "The Verge", "url": "https://www.theverge.com/rss/index.xml"},
-    {"name": "快科技", "url": "https://rss.mydrivers.com/rss.aspx?Tid=1"},
-    {"name": "cnBeta", "url": "https://www.cnbeta.com.tw/backend.php"},
-    {"name": "钛媒体", "url": "https://www.tmtpost.com/rss"},
-    {"name": "掘金", "url": "https://juejin.cn/rss"},
-    {"name": "HuggingFace", "url": "https://huggingface.co/blog/feed.xml"},
-    {"name": "OpenAI Blog", "url": "https://openai.com/blog/rss.xml"},
-    {"name": "VentureBeat AI", "url": "https://venturebeat.com/category/ai/feed/"},
-    {"name": "The Decoder", "url": "https://the-decoder.com/feed/"},
-    {"name": "Tech Review AI", "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed"},
-    {"name": "AI Business", "url": "https://aibusiness.com/rss.xml"},
-    {"name": "Product Hunt", "url": "https://www.producthunt.com/feed"}
-  ],
-  "rss_max_per_feed": 8,
-  "rss_days": 7,
-  "openrouter": {
-    "url": "https://openrouter.ai/api/v1/models",
-    "days": 30
+  {
+   "name": "少数派",
+   "url": "https://sspai.com/feed"
   },
-  "v2ex_nodes": ["deals", "share"],
-  "saibodan": {
-    "url": "https://saibodan.com/data/deals.json",
-    "origin": "https://saibodan.com",
-    "min_fresh": 3,
-    "max_items": 20,
-    "skip_fallback_if_at_least": 6
+  {
+   "name": "蓝点网",
+   "url": "https://www.landiannews.com/feed"
   },
-  "github_min_stars": 50,
-  "hn_days": 30,
-  "search_queries": ["免费", "免费额度", "限时免费", "优惠", "赠送", "试用", "开源"],
-  "exclude_patterns": [
-    "华为\\s*OSTA", "OSTA\\s*星芒", "星芒\\s*O1",
-    "荣威", "家越\\s*07"
-  ],
-  "thresholds": {
-    "min_items_for_video": 2,
-    "max_detail_cards": 3,
-    "min_heat": 2,
-    "target_items": 10,
-    "history_dedup": true
+  {
+   "name": "爱范儿",
+   "url": "https://www.ifanr.com/feed"
   },
-  "publish": {
-    "hashtags": ["AI工具", "人工智能", "白嫖", "羊毛", "AI教程", "效率工具",
-                 "程序员", "视频生成", "每日AI资讯", "干货分享"],
-    "cta": "领取链接和步骤我放在评论区置顶，看不懂的评论问我，看到会回。"
+  {
+   "name": "TechCrunch",
+   "url": "https://techcrunch.com/feed/"
   },
-  "video": {
-    "voice": "zh-CN-XiaoxiaoNeural",
-    "rate": "+5%",
-    "pitch": "+0Hz",
-    "width": 1920,
-    "height": 1080,
-    "fps": 30,
-    "bgm": {
-      "file": "assets/bgm.wav",
-      "source_video": "D:/浏览器下载位置/dl.mp4",
-      "source_start": 101.4,
-      "source_end": 146.0,
-      "volume_db": -6,
-      "fade_in": 0.8,
-      "fade_out": 2.5,
-      "crossfade": 2.0,
-      "duck": {
-        "threshold": 0.03,
-        "ratio": 10,
-        "attack": 25,
-        "release": 400
-      }
-    }
+  {
+   "name": "The Verge",
+   "url": "https://www.theverge.com/rss/index.xml"
   },
-  "paths": {
-    "redesign": "E:/saibodan/redesign",
-    "skill_scripts": "C:/Users/浮舟/.agents/skills/video-style-analysis/scripts"
+  {
+   "name": "快科技",
+   "url": "https://rss.mydrivers.com/rss.aspx?Tid=1"
+  },
+  {
+   "name": "cnBeta",
+   "url": "https://www.cnbeta.com.tw/backend.php"
+  },
+  {
+   "name": "钛媒体",
+   "url": "https://www.tmtpost.com/rss"
+  },
+  {
+   "name": "掘金",
+   "url": "https://juejin.cn/rss"
+  },
+  {
+   "name": "HuggingFace",
+   "url": "https://huggingface.co/blog/feed.xml"
+  },
+  {
+   "name": "OpenAI Blog",
+   "url": "https://openai.com/blog/rss.xml"
+  },
+  {
+   "name": "VentureBeat AI",
+   "url": "https://venturebeat.com/category/ai/feed/"
+  },
+  {
+   "name": "The Decoder",
+   "url": "https://the-decoder.com/feed/"
+  },
+  {
+   "name": "Tech Review AI",
+   "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed"
+  },
+  {
+   "name": "AI Business",
+   "url": "https://aibusiness.com/rss.xml"
+  },
+  {
+   "name": "Product Hunt",
+   "url": "https://www.producthunt.com/feed"
+  },
+  {
+   "name": "Hacker News 免费额度",
+   "url": "https://hnrss.org/newest?q=free%20credits"
+  },
+  {
+   "name": "Hacker News Show",
+   "url": "https://hnrss.org/show"
+  },
+  {
+   "name": "Together AI",
+   "url": "https://www.together.ai/blog/rss.xml"
+  },
+  {
+   "name": "InfoQ AI",
+   "url": "https://www.infoq.cn/feed/ai"
+  },
+  {
+   "name": "量子位",
+   "url": "https://www.qbitai.com/feed"
+  },
+  {
+   "name": "雷锋网",
+   "url": "https://www.leiphone.com/feed"
+  },
+  {
+   "name": "Ars Technica",
+   "url": "https://feeds.arstechnica.com/arstechnica/index"
+  },
+  {
+   "name": "Hacker Noon AI",
+   "url": "https://hackernoon.com/tagged/ai/feed"
+  },
+  {
+   "name": "Simon Willison",
+   "url": "https://simonwillison.net/atom/everything/"
+  },
+  {
+   "name": "GitHub Blog",
+   "url": "https://github.blog/feed/"
+  },
+  {
+   "name": "Cloudflare Blog",
+   "url": "https://blog.cloudflare.com/rss/"
   }
+ ],
+ "rss_max_per_feed": 8,
+ "rss_days": 7,
+ "openrouter": {
+  "url": "https://openrouter.ai/api/v1/models",
+  "days": 30
+ },
+ "v2ex_nodes": [
+  "deals",
+  "share",
+  "promotions",
+  "programmer"
+ ],
+ "saibodan": {
+  "url": "https://saibodan.com/data/deals.json",
+  "origin": "https://saibodan.com",
+  "min_fresh": 3,
+  "max_items": 20,
+  "skip_fallback_if_at_least": 6
+ },
+ "github_min_stars": 50,
+ "hn_days": 30,
+ "search_queries": [
+  "免费",
+  "免费额度",
+  "限时免费",
+  "优惠",
+  "赠送",
+  "试用",
+  "开源"
+ ],
+ "exclude_patterns": [
+  "华为\\s*OSTA",
+  "OSTA\\s*星芒",
+  "星芒\\s*O1",
+  "荣威",
+  "家越\\s*07"
+ ],
+ "thresholds": {
+  "min_items_for_video": 2,
+  "max_detail_cards": 3,
+  "min_heat": 2,
+  "target_items": 12,
+  "history_dedup": true
+ },
+ "publish": {
+  "hashtags": [
+   "AI工具",
+   "人工智能",
+   "白嫖",
+   "羊毛",
+   "AI教程",
+   "效率工具",
+   "程序员",
+   "视频生成",
+   "每日AI资讯",
+   "干货分享"
+  ],
+  "cta": "领取链接和步骤我放在评论区置顶，看不懂的评论问我，看到会回。"
+ },
+ "video": {
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "rate": "+5%",
+  "pitch": "+0Hz",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "bgm": {
+   "file": "assets/bgm.wav",
+   "source_video": "D:/浏览器下载位置/dl.mp4",
+   "source_start": 101.4,
+   "source_end": 146.0,
+   "volume_db": -6,
+   "fade_in": 0.8,
+   "fade_out": 2.5,
+   "crossfade": 2.0,
+   "duck": {
+    "threshold": 0.03,
+    "ratio": 10,
+    "attack": 25,
+    "release": 400
+   }
+  }
+ },
+ "paths": {
+  "redesign": "E:/saibodan/redesign",
+  "skill_scripts": "C:/Users/浮舟/.agents/skills/video-style-analysis/scripts"
+ }
 }
