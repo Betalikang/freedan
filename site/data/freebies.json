@@ -1,9 +1,132 @@
 {
  "site": "AI 羊毛日报",
- "generated_at": "2026-11-28T23:54:23",
- "days": 12,
- "total": 90,
+ "generated_at": "2026-11-29T13:49:13",
+ "days": 13,
+ "total": 100,
  "freebies": [
+  {
+   "name": "GitHub Copilot 免费档",
+   "platform": "GitHub",
+   "benefit": "Copilot 免费档每月 2000 次补全，模型自动选择",
+   "condition": "全球可用",
+   "deadline": "官方本页未写截止日",
+   "heat": 3,
+   "confidence": "high",
+   "source_url": "https://saibodan.com/deals/github-copilot-free",
+   "date": "2026-11-29"
+  },
+  {
+   "name": "Kimi for Science",
+   "platform": "",
+   "benefit": "最高 20,000 美元 Kimi API 免费额度（约 70 亿 token）",
+   "condition": "面向自然科学、工程学及相关交叉学科研究人员，需申请并通过评估",
+   "deadline": null,
+   "heat": 3,
+   "confidence": "high",
+   "source_url": "https://www.solidot.org/story?sid=86015",
+   "repeat_of": [
+    "2026-11-28"
+   ],
+   "date": "2026-11-29"
+  },
+  {
+   "name": "智谱 AutoClaw 新用户注册领 2 亿 Tokens",
+   "platform": "智谱 AutoClaw",
+   "benefit": "新用户注册领 2 亿 Tokens；升级 2.2.0 并登录领 5000 积分（约 5000 万 tokens）…",
+   "condition": "需中国账号",
+   "deadline": "官方未给活动截止日；积分发放后 7 天内有效",
+   "heat": 3,
+   "confidence": "high",
+   "source_url": "https://saibodan.com/deals/zhipu-autoclaw",
+   "repeat_of": [
+    "2026-11-16"
+   ],
+   "date": "2026-11-29"
+  },
+  {
+   "name": "AWS SageMaker Studio 社交登录免注册送免费额度",
+   "platform": "AWS",
+   "benefit": "AWS：用 Google/GitHub/Apple 登录即可免注册开 SageMaker Studio，含 Free Tier 免费额度：AWS 官方 2026-10 公告：新客户可用 Google、GitHub 或 Apple 账号注册 Amazon SageMaker Studio",
+   "condition": "需海外支付",
+   "deadline": "官方公告未写领取截止日与免费额度有效期",
+   "heat": 2,
+   "confidence": "high",
+   "source_url": "https://saibodan.com/deals/aws-sagemaker-social-signin",
+   "date": "2026-11-29"
+  },
+  {
+   "name": "ElevenLabs Creator 首月 5 折（$11/月）",
+   "platform": "ElevenLabs",
+   "benefit": "Creator 首月 $11（原 $22），黑五年付首年 $99（之后 $220/年，至 12-01），含 12.1 万 credits 与专业声音克隆；Starter 首月 $1 档仍在售",
+   "condition": "全球可用",
+   "deadline": "首月 $11 促销官方页未写截止时间…",
+   "heat": 2,
+   "confidence": "high",
+   "source_url": "https://saibodan.com/deals/elevenlabs",
+   "date": "2026-11-29"
+  },
+  {
+   "name": "GitHub Advanced Security 自助试用（GitHub 企业账号 owner，免费 30 天）",
+   "platform": "GitHub",
+   "benefit": "30 天免费评估私有仓库代码与密钥安全",
+   "condition": "需海外支付",
+   "deadline": "试用 30 天，官方未给固定截止日；到期未购买则自动到期…",
+   "heat": 2,
+   "confidence": "high",
+   "source_url": "https://saibodan.com/deals/github-ghas-team-trial",
+   "date": "2026-11-29"
+  },
+  {
+   "name": "OpenRouter 免费档：ERNIE-5.5-Flash-Preview、LFM3-1.7B",
+   "platform": "OpenRouter",
+   "benefit": "2 款模型 API 免费调用（输入输出均 $0），最高 1024K 上下文",
+   "condition": "注册 OpenRouter 即可，有每日请求次数限速",
+   "deadline": null,
+   "heat": 2,
+   "confidence": "high",
+   "source_url": "https://openrouter.ai/baidu/ernie-5.5-flash-preview:free",
+   "repeat_of": [
+    "2026-11-27",
+    "2026-11-28"
+   ],
+   "date": "2026-11-29"
+  },
+  {
+   "name": "七牛云 Conatus Free：每日 1 亿 Token 免费模型（10-24 至 12-31）",
+   "platform": "七牛云",
+   "benefit": "七牛云 Conatus Free：10-24 至 12-31 每日 1 亿 Token，实名即用，充值超 100 元升至 10 亿",
+   "condition": "需中国实名",
+   "deadline": "2026-12-31 23:59（北京时间）",
+   "heat": 2,
+   "confidence": "high",
+   "source_url": "https://saibodan.com/deals/qiniu-conatus-free",
+   "date": "2026-11-29"
+  },
+  {
+   "name": "阿里云 OPC 创新助力 Token 补贴",
+   "platform": "阿里云权益中心",
+   "benefit": "最高 100 万元 Token 补贴",
+   "condition": "需中国账号",
+   "deadline": "官方公开页未写截止日",
+   "heat": 2,
+   "confidence": "high",
+   "source_url": "https://saibodan.com/deals/aliyun-opc-token-subsidy",
+   "date": "2026-11-29"
+  },
+  {
+   "name": "阿里云开发者专属 Token Plan（低至 5 折）",
+   "platform": "阿里云",
+   "benefit": "阿里云 Token Plan：个人版 2 万 / 4.5 万 / 8 万 Credits 三档（8 万档含 Harness 12 项），团队版 2.5 万 / 10 万 / 25 万…",
+   "condition": "需中国账号",
+   "deadline": "页面为「智享 AI · 特惠活动」版本…",
+   "heat": 2,
+   "confidence": "high",
+   "source_url": "https://saibodan.com/deals/aliyun-token-plan",
+   "repeat_of": [
+    "2026-11-18"
+   ],
+   "date": "2026-11-29"
+  },
   {
    "name": "华为云码道 个人版每日签到领积分（50/100/150）",
    "platform": "华为云码道（CodeArts）",
