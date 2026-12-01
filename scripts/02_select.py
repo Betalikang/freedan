@@ -110,9 +110,13 @@ def normalize(items):
             continue
         name = (it.get("name") or "").strip()
         benefit = (it.get("benefit") or "").strip()
-        if not name or not has_concrete(benefit):
+        # 人工线索由用户提供、已核过链接与页面标题，不受“必须有数字”和
+        # “官网根 URL 不可核验”两条自动规则限制——像 WorkBuddy 国际版
+        # “开放免费 DeepSeek”这种官方没写额度的真实福利， otherwise 会被误杀。
+        manual = bool(it.get("manual"))
+        if not name or (not manual and not has_concrete(benefit)):
             continue
-        if is_homepage_or_listing(it.get("source_url") or "", name, benefit):
+        if not manual and is_homepage_or_listing(it.get("source_url") or "", name, benefit):
             print(f"    ✗ 剔除（首页/清单）: {name[:24]}")
             continue
         try:
@@ -128,6 +132,7 @@ def normalize(items):
             "heat": max(1, min(5, heat)),
             "confidence": (it.get("confidence") or "medium").strip(),
             "source_url": (it.get("source_url") or "").strip(),
+            "manual": manual,
         })
     return out
 
@@ -234,28 +239,34 @@ def history_hits(name, url, seen_url, seen_name):
 _DEADLINE_PATTERNS = (
     re.compile(r"(20\d{2})[-/年](\d{1,2})[-/月](\d{1,2})"),
     re.compile(r"(\d{1,2})\s*月\s*(\d{1,2})\s*[日号]"),
+    # 没写年份的 11-30 / 12/01：源站 expires 里很常见，旧版不认，
+    # 导致「至 11-30 限时免费」过期一天了还在榜上。
+    re.compile(r"(?<!\d)(\d{1,2})[-/](\d{1,2})(?!\d)"),
 )
 
 
 def parse_deadline(text):
-    """『2026-12-01』『1月7日』『11月13日24点』→ date；解析不出返回 None"""
+    """取文本里最后一个合法日期。
+
+    『2026-12-01』『1月7日』『11-30』都认；区间「10-24 至 12-31」取结束日，
+    不能取到开始日就把整个活动误判为已过期。
+    """
     if not text:
         return None
     t = str(text)
+    found = []
     for pat in _DEADLINE_PATTERNS:
-        m = pat.search(t)
-        if not m:
-            continue
-        g = m.groups()
-        if len(g) == 3:
-            year, month, day = int(g[0]), int(g[1]), int(g[2])
-        else:
-            year, month, day = datetime.date.today().year, int(g[0]), int(g[1])
-        try:
-            return datetime.date(year, month, day)
-        except ValueError:
-            return None
-    return None
+        for m in pat.finditer(t):
+            g = m.groups()
+            if len(g) == 3:
+                year, month, day = int(g[0]), int(g[1]), int(g[2])
+            else:
+                year, month, day = datetime.date.today().year, int(g[0]), int(g[1])
+            try:
+                found.append(datetime.date(year, month, day))
+            except ValueError:
+                continue
+    return max(found) if found else None
 
 
 # 只认「最近刚过期」的。像「1月7日」这种没写年份的，默认填当前年份会算成去年 1 月，
@@ -354,12 +365,15 @@ def main():
 
     fresh, repeats, expired = [], [], []
     for it in items:
-        dl = parse_deadline(it.get("deadline"))
+        # 有的源把日期写在 benefit 里（“免费用到 11-30”），deadline 字段反而写
+        # “官方未写截止”。两边都解析，取不到 deadline 才看 benefit。
+        dl = parse_deadline(it.get("deadline")) or parse_deadline(it.get("benefit"))
         if is_expired(dl, today_date):
             expired.append((it, dl))
             continue
+        # 人工线索是用户当天特意提供的，永远保留，不吃历史去重
         hits = (history_hits(it["name"], it["source_url"], seen_url, seen_name)
-                if use_history else [])
+                if use_history and not it.get("manual") else [])
         if hits:
             repeats.append((it, hits))
         else:

@@ -1,0 +1,144 @@
+[
+ {
+  "name": "千问办公电商人会员",
+  "platform": "",
+  "benefit": "免费领取原价 98 元的个人标准版月度会员，含 2000 基础积分（约 8000 万 Token），Qwen3.8 Flash 不限量",
+  "condition": "淘宝、拼多多、京东、抖音、小红书店主/运营/美工/客服/主播等电商从业者领取",
+  "deadline": null,
+  "heat": 5,
+  "confidence": "high",
+  "source_url": "https://www.ithome.com/1/034/433.htm"
+ },
+ {
+  "name": "腾讯 WorkBuddy 混元 Hy4 flash",
+  "platform": "",
+  "benefit": "混元 Hy4 flash 限时免费使用至 12 月 31 日，每日提供免费额度",
+  "condition": "在 WorkBuddy 客户端使用；订阅用户享更高额度，超出后消耗积分或排队",
+  "deadline": "2026-12-31",
+  "heat": 4,
+  "confidence": "high",
+  "source_url": "https://www.ithome.com/1/034/565.htm"
+ },
+ {
+  "name": "Google AI Plus 学生免费一年（18 岁以上在校大学生，按地区开放）",
+  "platform": "Google",
+  "benefit": "AI Plus 学生免费一年：Google 官方学生页今日（按访问地区本地化，本次抓到日文版）写明：符合资格的 18 岁以上大学生可免费用 Google AI Plus 一整年…",
+  "condition": "限阿拉伯地区、需海外支付",
+  "deadline": "2026-12-31 前兑换；免费期一年…",
+  "heat": 3,
+  "confidence": "high",
+  "source_url": "https://saibodan.com/deals/google-ai-plus-arab-students"
+ },
+ {
+  "name": "Kimi for Science",
+  "platform": "",
+  "benefit": "最高 2 万美元 Kimi API 免费额度（约 70 亿 token）",
+  "condition": "自然科学、工程学及相关交叉学科研究者申请，入选后按需求评估金额",
+  "deadline": "2026-12-08（首批）",
+  "heat": 3,
+  "confidence": "high",
+  "source_url": "https://www.oschina.net/news/503921/kimi-for-science-program",
+  "repeat_of": [
+   "2026-11-28",
+   "2026-11-29"
+  ]
+ },
+ {
+  "name": "华为云码道积分福利：注册 300、学生认证 4000、Token 套餐升级 1 万（至 12-31）",
+  "platform": "华为云码道",
+  "benefit": "注册300/学生4000积分",
+  "condition": "需学生验证",
+  "deadline": "2026-12-31…",
+  "heat": 3,
+  "confidence": "high",
+  "source_url": "https://saibodan.com/deals/huawei-codearts-invite-points"
+ },
+ {
+  "name": "Beyond Compare",
+  "platform": "",
+  "benefit": "任意许可证 75 折（25% off）",
+  "condition": "11 月 30 日使用优惠码 26CYBER",
+  "deadline": "2026-11-30",
+  "heat": 2,
+  "confidence": "high",
+  "source_url": "https://www.v2ex.com/t/1258673",
+  "repeat_of": [
+   "2026-11-23",
+   "2026-11-29"
+  ]
+ },
+ {
+  "name": "OpenRouter 免费档：ERNIE-5.5-Flash-Preview、LFM3-1.7B",
+  "platform": "OpenRouter",
+  "benefit": "2 款模型 API 免费调用（输入输出均 $0），最高 1024K 上下文",
+  "condition": "注册 OpenRouter 即可，有每日请求次数限速",
+  "deadline": null,
+  "heat": 2,
+  "confidence": "high",
+  "source_url": "https://openrouter.ai/baidu/ernie-5.5-flash-preview:free",
+  "repeat_of": [
+   "2026-11-27",
+   "2026-11-28",
+   "2026-11-29"
+  ]
+ },
+ {
+  "name": "Tomosu AI Community 档：免费永久（开源引擎，前 200 名送 Free Credits）",
+  "platform": "Tomosu AI",
+  "benefit": "免费永久，前200名送Free Credits",
+  "condition": "全球可用",
+  "deadline": "官方页标注 Free 档「$0 Forever」长期有效，未写截止日期…",
+  "heat": 2,
+  "confidence": "high",
+  "source_url": "https://saibodan.com/deals/tomosu-free-plan"
+ },
+ {
+  "name": "可灵 AI 黄金会员新客 3 折试用：7 天 ¥5.99，试用后首月 ¥46",
+  "platform": "快手可灵",
+  "benefit": "7天¥5.99试用，首月¥46",
+  "condition": "需中国账号",
+  "deadline": "官方未写活动截止日；首购优惠仅 1 次，试用 7 天后自动续费",
+  "heat": 2,
+  "confidence": "high",
+  "source_url": "https://saibodan.com/deals/kling-membership-new-user-3off-trial"
+ },
+ {
+  "name": "Krea Cyber Monday 生成式 AI 模型价格优惠（Seedance 2.5 最高省 75%）",
+  "platform": "Krea",
+  "benefit": "模型价最高省75%",
+  "condition": "全球可用",
+  "deadline": "官方页未写固定截止日；倒计时显示 03 天 07 小时…",
+  "heat": 1,
+  "confidence": "high",
+  "source_url": "https://saibodan.com/deals/krea-black-friday-sale",
+  "repeat_of": [
+   "2026-11-19"
+  ]
+ },
+ {
+  "name": "Powerdrill Bloom 限时 8 折（至 12-05）",
+  "platform": "Powerdrill",
+  "benefit": "Powerdrill Bloom 限时 8 折，12/05 截止（Pro 年付首年 $159.20）",
+  "condition": "全球可用",
+  "deadline": "2026-12-05 截止…",
+  "heat": 1,
+  "confidence": "high",
+  "source_url": "https://saibodan.com/deals/powerdrill-super-sale-20off",
+  "repeat_of": [
+   "2026-11-17"
+  ]
+ },
+ {
+  "name": "学生 12 个月 Google AI Plus（400 GB）免费试用 + AI Pro 学生折扣与学生套装",
+  "platform": "Google",
+  "benefit": "12个月 AI Plus 试用（美国除外）",
+  "condition": "需海外支付、需学生验证",
+  "deadline": "官方帮助页未写统一截止日；12 个月 AI Plus 试用一次性发放…",
+  "heat": 1,
+  "confidence": "high",
+  "source_url": "https://saibodan.com/deals/google-student-ai-pro",
+  "repeat_of": [
+   "2026-11-18"
+  ]
+ }
+]

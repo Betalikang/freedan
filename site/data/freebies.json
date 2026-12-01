@@ -1,9 +1,382 @@
 {
  "site": "AI 羊毛日报",
- "generated_at": "2026-11-29T23:48:08",
- "days": 13,
- "total": 102,
+ "generated_at": "2026-12-01T22:47:39",
+ "days": 15,
+ "total": 132,
  "freebies": [
+  {
+   "name": "Dia 浏览器 14 天高级订阅",
+   "platform": "Dia",
+   "benefit": "邮箱登录送 14 天高级订阅，可免费使用 Claude Opus 5.5",
+   "condition": "Windows / Mac 客户端，邮箱登录；Magpie 插件开发中；是否需绑卡以页面为准",
+   "deadline": null,
+   "heat": 5,
+   "confidence": "high",
+   "source_url": "https://diabrowser.com",
+   "manual": true,
+   "date": "2026-12-01"
+  },
+  {
+   "name": "中国电信 TeleAgent 免费云电脑",
+   "platform": "中国电信",
+   "benefit": "新号注册送 3000 积分，每日登录再领 100；4 核 CPU / 8G 内存 / Windows，积分可抵云电脑使用",
+   "condition": "手机号注册，无需绑卡；积分消耗与云电脑计费以页面为准",
+   "deadline": null,
+   "heat": 5,
+   "confidence": "high",
+   "source_url": "https://radar.zichuanlan.top",
+   "manual": true,
+   "date": "2026-12-01"
+  },
+  {
+   "name": "阿里云秒悟（Meoo）新注册积分与每日登录积分",
+   "platform": "阿里云权益中心",
+   "benefit": "秒悟（Meoo）：注册送 5,000 积分起、每日登录再送 500 积分起，定位网页应用与小程序极速生成",
+   "condition": "需中国账号",
+   "deadline": "官方卡片未写截止日",
+   "heat": 5,
+   "confidence": "high",
+   "source_url": "https://saibodan.com/deals/aliyun-meoo-free-credits",
+   "manual": false,
+   "date": "2026-12-01"
+  },
+  {
+   "name": "华为云码道 个人版每日签到领积分（50/100/150）",
+   "platform": "华为云码道（CodeArts）",
+   "benefit": "每日签到＋新人 4000／学生 4000／升级 10000 积分",
+   "condition": "需学生验证",
+   "deadline": "2026-12-31 23:59:59",
+   "heat": 4,
+   "confidence": "high",
+   "source_url": "https://saibodan.com/deals/huawei-codearts-daily-checkin",
+   "manual": false,
+   "repeat_of": [
+    "2026-11-28"
+   ],
+   "date": "2026-12-01"
+  },
+  {
+   "name": "微信小程序成长计划 AI 资源包",
+   "platform": "腾讯云开发 CloudBase",
+   "benefit": "微信小程序成长计划：报名得混元 Token + 生图 AI 资源包（6 个月有效）…",
+   "condition": "需中国账号",
+   "deadline": "AI 资源包自申请成功之日起 6 个月有效…",
+   "heat": 4,
+   "confidence": "high",
+   "source_url": "https://saibodan.com/deals/cloudbase-miniapp-ai-plan",
+   "manual": false,
+   "date": "2026-12-01"
+  },
+  {
+   "name": "智谱 GLM Coding Plan 7 天体验卡",
+   "platform": "智谱 BigModel",
+   "benefit": "从未订阅过 GLM Coding Plan 的用户可领 7 天体验卡，含 2000 积分",
+   "condition": "仅限从未订阅用户；领取后创建 API Key，可接入 ZCode、Codex、Claude Code、Cursor 等",
+   "deadline": null,
+   "heat": 4,
+   "confidence": "high",
+   "source_url": "https://bigmodel.cn/activity/trial-card/PU9MTWG0PM",
+   "manual": true,
+   "date": "2026-12-01"
+  },
+  {
+   "name": "豆包工作 1000 积分",
+   "platform": "豆包",
+   "benefit": "输入口令「瑞幸豆包工作入职礼」领 1000 积分",
+   "condition": "豆包客户端参与，具体到账时间以页面为准",
+   "deadline": null,
+   "heat": 4,
+   "confidence": "high",
+   "source_url": "https://doubao.com/pc/luckin-campaign",
+   "manual": true,
+   "date": "2026-12-01"
+  },
+  {
+   "name": "超算互联网 SCNet：新用户免费 1000 万 Tokens 及 0.1 元首单模型包",
+   "platform": "超算互联网 SCNet MaaS",
+   "benefit": "新客免费1000万Token；部分指定模型包首单0.1元",
+   "condition": "需中国账号",
+   "deadline": "2026-12-31 23:59…",
+   "heat": 4,
+   "confidence": "high",
+   "source_url": "https://saibodan.com/deals/scnet-maas-new-user-token-offer",
+   "manual": false,
+   "date": "2026-12-01"
+  },
+  {
+   "name": "CloudCone",
+   "platform": "",
+   "benefit": "洛杉矶 VPS 年付 11.99 美元起，续费同价",
+   "condition": "黑五网一活动，购买指定 VPS 套餐，先到先得",
+   "deadline": null,
+   "heat": 3,
+   "confidence": "high",
+   "source_url": "https://www.appinn.com/cloudcone-cyber-monday-2026/",
+   "manual": false,
+   "date": "2026-12-01"
+  },
+  {
+   "name": "RelayRouter",
+   "platform": "",
+   "benefit": "送人民币 3.5 元额度",
+   "condition": "在帖子留 ID",
+   "deadline": null,
+   "heat": 3,
+   "confidence": "high",
+   "source_url": "https://www.v2ex.com/t/1261301",
+   "manual": false,
+   "date": "2026-12-01"
+  },
+  {
+   "name": "WorkBuddy 国际版免费 DeepSeek",
+   "platform": "WorkBuddy 国际版",
+   "benefit": "WorkBuddy 国际版开放免费 DeepSeek 模型，额度与截止官方未写",
+   "condition": "需国际版账号；与国内版 WorkBuddy 为不同活动",
+   "deadline": null,
+   "heat": 3,
+   "confidence": "medium",
+   "source_url": "https://workbuddy.ai",
+   "manual": true,
+   "date": "2026-12-01"
+  },
+  {
+   "name": "商汤小浣熊 免费版每日 300 积分（¥0 永久）",
+   "platform": "商汤小浣熊",
+   "benefit": "每日300积分",
+   "condition": "需中国账号",
+   "deadline": "官方定价页标「¥ 0 /永久」，未写截止日期",
+   "heat": 3,
+   "confidence": "high",
+   "source_url": "https://saibodan.com/deals/sensetime-xiaohuanxiong-free-plan",
+   "manual": false,
+   "date": "2026-12-01"
+  },
+  {
+   "name": "天翼 AI Xing4.1-Preview 10 亿 Token",
+   "platform": "天翼 AI",
+   "benefit": "实名后领 10 亿 Token，有效期 30 天",
+   "condition": "需实名；模型能力一般，建议要用时再领",
+   "deadline": "2026-12-15",
+   "heat": 3,
+   "confidence": "high",
+   "source_url": "https://teleai.com.cn",
+   "manual": true,
+   "date": "2026-12-01"
+  },
+  {
+   "name": "智谱 Flash 系列免费模型与 Batch 折扣",
+   "platform": "智谱 BigModel",
+   "benefit": "GLM-4.7-Flash、GLM-4.6V-Flash 等文本与视觉 Flash 模型免费，CogView-3-Flash / CogVideoX-Flash 也标免费，Batch 约五折",
+   "condition": "需中国账号",
+   "deadline": "免费模型清单随官方调整",
+   "heat": 3,
+   "confidence": "high",
+   "source_url": "https://saibodan.com/deals/zhipu-free-models",
+   "manual": false,
+   "date": "2026-12-01"
+  },
+  {
+   "name": "百度秒哒免费版：每日登录送 100 秒点（每月最多 700）",
+   "platform": "百度秒哒",
+   "benefit": "注册300+每日100秒点",
+   "condition": "需中国账号",
+   "deadline": "官方页未写截止日；免费秒点有效期 15 天，逾期失效…",
+   "heat": 3,
+   "confidence": "high",
+   "source_url": "https://saibodan.com/deals/miaoda-free-daily-credits",
+   "manual": false,
+   "date": "2026-12-01"
+  },
+  {
+   "name": "WorkBuddy 节日加赠：DeepSeek V4.1 Flash 免费两周（12-01 至 12-14）",
+   "platform": "WorkBuddy",
+   "benefit": "DeepSeek V4.1 Flash 免费两周",
+   "condition": "全球可用",
+   "deadline": "2026-12-14（官方帖原文「from Dec 1 to Dec 14」）",
+   "heat": 2,
+   "confidence": "high",
+   "source_url": "https://saibodan.com/deals/workbuddy-deepseek-v41-flash-holiday-free",
+   "manual": false,
+   "date": "2026-12-01"
+  },
+  {
+   "name": "腾讯云 AI 套餐与免费试用活动",
+   "platform": "腾讯云",
+   "benefit": "Token Plan 低至 28 元/月；60+ 云产品免费试用，另有云 AI 智启校园活动",
+   "condition": "需中国账号",
+   "deadline": "热门活动主卡（activityId 16611）今日 HTTP 原文明文 end…",
+   "heat": 2,
+   "confidence": "high",
+   "source_url": "https://saibodan.com/deals/tencent-cloud-act",
+   "manual": false,
+   "date": "2026-12-01"
+  },
+  {
+   "name": "阿里云 AI 用量加速计划（百炼达量返券）",
+   "platform": "阿里云",
+   "benefit": "阿里云 AI 用量加速计划：新老同享达量后返，月度实付 ≥10 元起分档返百炼券+AI 新品券，最高 50 元+50 元，活动到 11-30",
+   "condition": "需中国账号",
+   "deadline": "2027-03-31…",
+   "heat": 2,
+   "confidence": "high",
+   "source_url": "https://saibodan.com/deals/aliyun-usage-acceleration",
+   "manual": false,
+   "date": "2026-12-01"
+  },
+  {
+   "name": "千问办公电商人会员",
+   "platform": "",
+   "benefit": "免费领取原价 98 元的个人标准版月度会员，含 2000 基础积分（约 8000 万 Token），Qwen3.8 Flash 不限量",
+   "condition": "淘宝、拼多多、京东、抖音、小红书店主/运营/美工/客服/主播等电商从业者领取",
+   "deadline": null,
+   "heat": 5,
+   "confidence": "high",
+   "source_url": "https://www.ithome.com/1/034/433.htm",
+   "date": "2026-11-30"
+  },
+  {
+   "name": "腾讯 WorkBuddy 混元 Hy4 flash",
+   "platform": "",
+   "benefit": "混元 Hy4 flash 限时免费使用至 12 月 31 日，每日提供免费额度",
+   "condition": "在 WorkBuddy 客户端使用；订阅用户享更高额度，超出后消耗积分或排队",
+   "deadline": "2026-12-31",
+   "heat": 4,
+   "confidence": "high",
+   "source_url": "https://www.ithome.com/1/034/565.htm",
+   "date": "2026-11-30"
+  },
+  {
+   "name": "Google AI Plus 学生免费一年（18 岁以上在校大学生，按地区开放）",
+   "platform": "Google",
+   "benefit": "AI Plus 学生免费一年：Google 官方学生页今日（按访问地区本地化，本次抓到日文版）写明：符合资格的 18 岁以上大学生可免费用 Google AI Plus 一整年…",
+   "condition": "限阿拉伯地区、需海外支付",
+   "deadline": "2026-12-31 前兑换；免费期一年…",
+   "heat": 3,
+   "confidence": "high",
+   "source_url": "https://saibodan.com/deals/google-ai-plus-arab-students",
+   "date": "2026-11-30"
+  },
+  {
+   "name": "Kimi for Science",
+   "platform": "",
+   "benefit": "最高 2 万美元 Kimi API 免费额度（约 70 亿 token）",
+   "condition": "自然科学、工程学及相关交叉学科研究者申请，入选后按需求评估金额",
+   "deadline": "2026-12-08（首批）",
+   "heat": 3,
+   "confidence": "high",
+   "source_url": "https://www.oschina.net/news/503921/kimi-for-science-program",
+   "repeat_of": [
+    "2026-11-28",
+    "2026-11-29"
+   ],
+   "date": "2026-11-30"
+  },
+  {
+   "name": "华为云码道积分福利：注册 300、学生认证 4000、Token 套餐升级 1 万（至 12-31）",
+   "platform": "华为云码道",
+   "benefit": "注册300/学生4000积分",
+   "condition": "需学生验证",
+   "deadline": "2026-12-31…",
+   "heat": 3,
+   "confidence": "high",
+   "source_url": "https://saibodan.com/deals/huawei-codearts-invite-points",
+   "date": "2026-11-30"
+  },
+  {
+   "name": "Beyond Compare",
+   "platform": "",
+   "benefit": "任意许可证 75 折（25% off）",
+   "condition": "11 月 30 日使用优惠码 26CYBER",
+   "deadline": "2026-11-30",
+   "heat": 2,
+   "confidence": "high",
+   "source_url": "https://www.v2ex.com/t/1258673",
+   "repeat_of": [
+    "2026-11-23",
+    "2026-11-29"
+   ],
+   "date": "2026-11-30"
+  },
+  {
+   "name": "OpenRouter 免费档：ERNIE-5.5-Flash-Preview、LFM3-1.7B",
+   "platform": "OpenRouter",
+   "benefit": "2 款模型 API 免费调用（输入输出均 $0），最高 1024K 上下文",
+   "condition": "注册 OpenRouter 即可，有每日请求次数限速",
+   "deadline": null,
+   "heat": 2,
+   "confidence": "high",
+   "source_url": "https://openrouter.ai/baidu/ernie-5.5-flash-preview:free",
+   "repeat_of": [
+    "2026-11-27",
+    "2026-11-28",
+    "2026-11-29"
+   ],
+   "date": "2026-11-30"
+  },
+  {
+   "name": "Tomosu AI Community 档：免费永久（开源引擎，前 200 名送 Free Credits）",
+   "platform": "Tomosu AI",
+   "benefit": "免费永久，前200名送Free Credits",
+   "condition": "全球可用",
+   "deadline": "官方页标注 Free 档「$0 Forever」长期有效，未写截止日期…",
+   "heat": 2,
+   "confidence": "high",
+   "source_url": "https://saibodan.com/deals/tomosu-free-plan",
+   "date": "2026-11-30"
+  },
+  {
+   "name": "可灵 AI 黄金会员新客 3 折试用：7 天 ¥5.99，试用后首月 ¥46",
+   "platform": "快手可灵",
+   "benefit": "7天¥5.99试用，首月¥46",
+   "condition": "需中国账号",
+   "deadline": "官方未写活动截止日；首购优惠仅 1 次，试用 7 天后自动续费",
+   "heat": 2,
+   "confidence": "high",
+   "source_url": "https://saibodan.com/deals/kling-membership-new-user-3off-trial",
+   "date": "2026-11-30"
+  },
+  {
+   "name": "Krea Cyber Monday 生成式 AI 模型价格优惠（Seedance 2.5 最高省 75%）",
+   "platform": "Krea",
+   "benefit": "模型价最高省75%",
+   "condition": "全球可用",
+   "deadline": "官方页未写固定截止日；倒计时显示 03 天 07 小时…",
+   "heat": 1,
+   "confidence": "high",
+   "source_url": "https://saibodan.com/deals/krea-black-friday-sale",
+   "repeat_of": [
+    "2026-11-19"
+   ],
+   "date": "2026-11-30"
+  },
+  {
+   "name": "Powerdrill Bloom 限时 8 折（至 12-05）",
+   "platform": "Powerdrill",
+   "benefit": "Powerdrill Bloom 限时 8 折，12/05 截止（Pro 年付首年 $159.20）",
+   "condition": "全球可用",
+   "deadline": "2026-12-05 截止…",
+   "heat": 1,
+   "confidence": "high",
+   "source_url": "https://saibodan.com/deals/powerdrill-super-sale-20off",
+   "repeat_of": [
+    "2026-11-17"
+   ],
+   "date": "2026-11-30"
+  },
+  {
+   "name": "学生 12 个月 Google AI Plus（400 GB）免费试用 + AI Pro 学生折扣与学生套装",
+   "platform": "Google",
+   "benefit": "12个月 AI Plus 试用（美国除外）",
+   "condition": "需海外支付、需学生验证",
+   "deadline": "官方帮助页未写统一截止日；12 个月 AI Plus 试用一次性发放…",
+   "heat": 1,
+   "confidence": "high",
+   "source_url": "https://saibodan.com/deals/google-student-ai-pro",
+   "repeat_of": [
+    "2026-11-18"
+   ],
+   "date": "2026-11-30"
+  },
   {
    "name": "GitHub Copilot 免费档",
    "platform": "GitHub",
