@@ -1,0 +1,132 @@
+[
+ {
+  "name": "Daytona + E2B",
+  "platform": "",
+  "benefit": "共 300 美元沙箱额度，免绑卡",
+  "condition": "免绑卡",
+  "deadline": null,
+  "heat": 5,
+  "confidence": "medium",
+  "source_url": "https://www.v2ex.com/t/1261740"
+ },
+ {
+  "name": "MUSE",
+  "platform": "",
+  "benefit": "免费领取合计约 150 亿（30 亿+30 亿+10 亿+30 亿+50 亿）",
+  "condition": "通过指定 Telegram 机器人邀请链接领取，需互助",
+  "deadline": null,
+  "heat": 4,
+  "confidence": "low",
+  "source_url": "https://www.v2ex.com/t/1262766"
+ },
+ {
+  "name": "天翼",
+  "platform": "",
+  "benefit": "10 亿 token 的 Xing4.1 券",
+  "condition": "未说明",
+  "deadline": "2026-12-15",
+  "heat": 4,
+  "confidence": "medium",
+  "source_url": "https://www.v2ex.com/t/1261740"
+ },
+ {
+  "name": "德国电信 Magenta AI Assistant",
+  "platform": "",
+  "benefit": "通话实时 AI 翻译，支持 17 种语言，免费开放至 2027 年 6 月",
+  "condition": "需拥有有效的德国电信移动通信套餐",
+  "deadline": "2027年6月",
+  "heat": 4,
+  "confidence": "high",
+  "source_url": "https://www.ithome.com/1/041/751.htm"
+ },
+ {
+  "name": "腾讯云双12秒杀",
+  "platform": "",
+  "benefit": ".xyz 域名首年免费，轻量应用服务器 58 元/年起",
+  "condition": "活动期间购买，部分产品需蹲点抢购",
+  "deadline": "2026年12月31日 23:59:59",
+  "heat": 4,
+  "confidence": "high",
+  "source_url": "https://www.appinn.com/tencent-cloud-261212/"
+ },
+ {
+  "name": "OpenRouter 免费档：Muse Ember 1.1、Flint Latest、Flint 1.1等 4 款",
+  "platform": "OpenRouter",
+  "benefit": "4 款模型 API 免费调用（输入输出均 $0），最高 1048K 上下文",
+  "condition": "注册 OpenRouter 即可，有每日请求次数限速",
+  "deadline": null,
+  "heat": 3,
+  "confidence": "high",
+  "source_url": "https://openrouter.ai/meta/muse-ember-1.1:free"
+ },
+ {
+  "name": "Packet Token Factory",
+  "platform": "",
+  "benefit": "限时免费调用 DeepSeek V4.1 Flash（截至 12 月 16 日）",
+  "condition": "未说明",
+  "deadline": "2026-12-16",
+  "heat": 3,
+  "confidence": "medium",
+  "source_url": "https://www.v2ex.com/t/1261740"
+ },
+ {
+  "name": "Google 学生 12 个月 AI Pro / AI Plus 优惠（按地区开放）",
+  "platform": "Google 学生",
+  "benefit": "12 个月 AI Pro 试用（美国）+ AI Pro＋YouTube 套装",
+  "condition": "仅限美国、需海外支付、需学生验证",
+  "deadline": "2026-12-31 前兑换；免费期一年，资格每年重新验证",
+  "heat": 2,
+  "confidence": "high",
+  "source_url": "https://saibodan.com/deals/google-student-ai-pro"
+ },
+ {
+  "name": "MiniMax M Plan 个人订阅（原 Token Plan）",
+  "platform": "MiniMax",
+  "benefit": "M Plan 承接个人订阅：Go/Explore/Build/Scale 四档，Token Plan 老用户按原价原权益续费：M Plan 承接个人订阅，分 Go、Explore、Build、Scale 四档（Scale 额度为 Go 的 33 倍，所有模型仅受周额度限制）…",
+  "condition": "需中国账号",
+  "deadline": "M Plan 官方未写截止日；原 Token Plan 老用户开启自动续费可按原…",
+  "heat": 2,
+  "confidence": "high",
+  "source_url": "https://saibodan.com/deals/minimax-token-plan"
+ },
+ {
+  "name": "Mistral 学生 Vibe Education（验证学生 $0，最长 12 个月）",
+  "platform": "Mistral",
+  "benefit": "Mistral 学生方案 Vibe Education：验证学生 $0，最长 12 个月（原 $5.99/月 已不在定价页）",
+  "condition": "需学生验证",
+  "deadline": "最长 12 个月有效期（官方页「valid up to 12 months」）…",
+  "heat": 2,
+  "confidence": "high",
+  "source_url": "https://saibodan.com/deals/mistral-student"
+ },
+ {
+  "name": "Orshot Free Plan 每月 100 免费多媒体渲染 Credits",
+  "platform": "Orshot",
+  "benefit": "Orshot 免费档 7 天试用后 $0/月：每月 100 模版渲染 credits，需绑卡，视频最长 1 分钟",
+  "condition": "需海外支付",
+  "deadline": "7 天试用后按 $0/月长期有效（需绑卡，试用期内不扣费）",
+  "heat": 2,
+  "confidence": "high",
+  "source_url": "https://saibodan.com/deals/orshot-free-plan"
+ },
+ {
+  "name": "豆包工作 Seed 2.2 Preview",
+  "platform": "",
+  "benefit": "限时优惠：按 0.05x 倍率消耗豆包订阅额度",
+  "condition": "在豆包工作内使用，消耗豆包订阅额度",
+  "deadline": null,
+  "heat": 2,
+  "confidence": "high",
+  "source_url": "https://www.ithome.com/1/041/678.htm"
+ },
+ {
+  "name": "硅基流动 免费模型与分时段价格",
+  "platform": "硅基流动",
+  "benefit": "Embedding、OCR、语音、图像类 11 个免费模型，部分模型分时段降价（台账原列的 Xing4.0-29B 已不在价目页，XingChenASR 三款已改为 ¥0.000168/秒）",
+  "condition": "需中国账号",
+  "deadline": "免费模型长期开放，官方会调整名单",
+  "heat": 1,
+  "confidence": "high",
+  "source_url": "https://saibodan.com/deals/siliconflow-free-models"
+ }
+]
