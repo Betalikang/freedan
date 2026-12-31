@@ -1,0 +1,12 @@
+[
+ {
+  "name": "Google Gemini Live 1 上线 Gemini 应用移动端（免费档含 Gemini Live）与 Gemini Live Duplex 1 全双工模型",
+  "platform": "Google",
+  "benefit": "Gemini Live 1 新模型上线 Gemini 应用移动端的 Gemini Live（Gemini 应用免费档含 Gemini Live）；Gemini Live Duplex 1 全双工模型在 Google AI Studio 与 Live Interactions API 开放",
+  "condition": "在手机端 Gemini 应用的 Gemini Live 中体验更新后的 Gemini Live 1（官方称 rolling out now，分批推送）；Gemini Live 1 与 Gemini Live Duplex 1 可在 Google AI Studio 试用；开发者经 Gemini API / Live Interactions API（gemini-live-1、gemini-live-duplex-1）接入并按 API 计费。官方免责声明：Compatibility and availability vary. Some features require setup or subscription. 18+。Gemini 应用免费档已列 Gemini Live 可用（官方订阅页免费档，需 Google 账户）。",
+  "deadline": "官方未公布截止日期；2026-12-16 起 Gemini Live 1 在 Gemini 应用移动端分批推送",
+  "heat": 3,
+  "confidence": "high",
+  "source_url": "https://gemini.google/"
+ }
+]

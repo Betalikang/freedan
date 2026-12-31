@@ -1,0 +1,12 @@
+[
+ {
+  "name": "蚂蚁数科 DTMaaS Token Plan for Agent 冬促免费体验包：2000 Credits（开通后 1 个月有效）",
+  "platform": "蚂蚁数科 DTMaaS",
+  "benefit": "免费 2000 Credits（冬促专属试用 token 包，通用 GLM、Kimi、MiniMax 等主流模型；页面估算约 4,000 次对话 / 96 张高清图 / 20 秒视频，共享积分）",
+  "condition": "免费体验包面向符合活动条件的新客，每人限领 1 份；两档额度包均仅限通过支付宝冬促领取或购买，具体资格以页面核验结果为准；需使用领取时对应的平台账号登录蚂蚁数科大模型服务平台（DTMaaS）官网，在控制台创建或使用 Token Plan for Agent 类型的 API Key，按接入指引配置到支持的应用或工具中；免费包领取成功当日生效，限领 1 次、开通后 1 个月有效，到期未使用积分失效不顺延。",
+  "deadline": "限领 1 次，开通后 1 个月有效；免费包领取成功当日生效，到期未使用积分失效不顺延（页面标注为冬促专属活动，未显示具体截止日）",
+  "heat": 5,
+  "confidence": "high",
+  "source_url": "https://maas.antdigital.com/console/token-plan-agent"
+ }
+]

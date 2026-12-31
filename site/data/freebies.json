@@ -1,9 +1,262 @@
 {
  "site": "AI 羊毛日报",
- "generated_at": "2026-12-31T00:37:56",
- "days": 18,
- "total": 178,
+ "generated_at": "2026-12-31T13:06:06",
+ "days": 49,
+ "total": 220,
  "freebies": [
+  {
+   "name": "七牛云 Conatus Free：每日 1 亿 Token 免费模型（10-24 至 2027-01-31）",
+   "platform": "七牛云",
+   "benefit": "实名用户每日 1 亿 Token；单笔充值大于 100 元且到账后每日 10 亿",
+   "condition": "需登录七牛云并完成实名认证，未认证不发放额度也不可调用，受风控限制的账号同样不行；无需额外申请活动资格；已认证每日 1 亿 Token，任意一笔大于 100 元且已到账的充值（历史充值同样计入，多笔不累计）后提升到每日 10 亿；额度按输入与输出 Token 计量、缓存输入也计入，同一账号下所有 API Key 共享，每日 00:00（北京时间）重置、未使用不结转；模型 ID qiniu/conatus-free，只消耗活动免费额度，额度不足直接拒绝，不扣余额、资源包、订阅或积分，也不自动切换模型；兼容 Completions 与 Messages 协议，可接 OpenAI SDK、Codex、Claude Code；活动结束后停止调用，不转为付费模型。",
+   "deadline": "2027-01-31 23:59（北京时间）",
+   "heat": 3,
+   "confidence": "high",
+   "source_url": "https://www.qiniu.com/ai/free-models/conatus-2026",
+   "date": "2026-12-31"
+  },
+  {
+   "name": "商汤小浣熊 免费版每日 300 积分（¥0 永久）",
+   "platform": "商汤小浣熊",
+   "benefit": "每日 300 积分（仅标准模型）+ PPT 标准模式全部模板 + 500 MB 存储；个人升级版 ¥29.9/月起",
+   "condition": "注册账号即可使用免费版，无需付费；日积分领取后 7 天有效（原「每日 0 点重置、不累计」表述已不在页面），仅限标准模型；升级模型、PPT 创意模式、10 GB 存储与知识库需个人升级版（¥29.9/月起）。",
+   "deadline": "官方定价页标「¥ 0 /永久」，未写截止日期；日积分领取后 7 天有效",
+   "heat": 4,
+   "confidence": "high",
+   "source_url": "https://xiaohuanxiong.com/pricing",
+   "date": "2026-12-30"
+  },
+  {
+   "name": "Acestes Cloud：Pro 套餐 7 天免费试用（每月 $50 AI 额度 + 2 核 4G 云电脑）",
+   "platform": "Acestes",
+   "benefit": "Pro 套餐 7 天免费试用：每月 $50 AI 额度（GPT 6.3 Astra、Opus 5.6、Sonnet 5.6、Gemini Neon、Gemini Helium）+ 2 核 4 GB 云电脑 + 8 个消息渠道；试用后 20 美元/月（年付 200 美元），Max 100 美元/月含 $250 额度",
+   "condition": "需注册 Acestes Cloud 账号并选择 Pro 套餐开始 7 天免费试用；官方中文定价页写「免费开始，无需绑卡」，问答写 Pro 提供 7 天免费试用、随时取消，但未写明试用是否必须绑定支付方式；试用结束按 20 美元/月（或 200 美元/年）计费，Max 100 美元/月（或 1,000 美元/年）；Pro 每月含 $50 AI 额度与 2 核 4 GB 云电脑，Max 每月 $250 额度；桌面端开源版免费、无需账号或银行卡。",
+   "deadline": "Pro 套餐 7 天免费试用；试用后按 20 美元/月或 200 美元/年续费，随时可取消",
+   "heat": 3,
+   "confidence": "high",
+   "source_url": "https://tryacestes.com/zh/pricing",
+   "date": "2026-12-30"
+  },
+  {
+   "name": "LibTV 限时活动：SD2.6 / 2.6 Flash 每秒最低 5 分钱与年卡优惠",
+   "platform": "LibTV",
+   "benefit": "SD2.6 ¥0.16/秒起、2.6 Flash ¥0.05/秒起；HappyWan 0.09 元/秒起且年卡送 60 条（模型入口标仅 18 积分/秒）；Kling 4.5 0.09 元/秒起（动漫 SOTA Kling 4.5 Preview）；模型入口另列 SD 2.6 Flash（480P 仅 7 积分/秒）、SD 2.6（模型上新），分类入口另列 Seedaudio 1.5、MAGI-2",
+   "condition": "活动期内登录 LibTV；当日横幅为「SD2.6 & 2.6Flash王者上线：2.6 ¥0.16/秒起，2.6 Flash ¥0.05/秒起；HappyWan 年卡送60 条，¥ 0.09/秒起；Kling 4.5 ¥0.09/秒起 限时抢购」；页面另标「动漫SOTA Kling 4.5 Preview」；模型入口现列 SD 2.6 Flash（480P 仅 7 积分/秒）、SD 2.6（模型上新）、HappyWan（仅 18 积分/秒）、Kling 4.5 Preview，分类入口另列 Seedaudio 1.5 音频生成、MAGI-2 剧本生成；页面内嵌活动数据 id 为 extension-1230-20261229-tv，countdownEndTime 为 2026-12-30T23:59:59+08:00（北京时间），以页面倒计时为准。",
+   "deadline": "2026-12-30 23:59:59（北京时间，页面内嵌活动数据 extension-1230-20261229-tv 的 countdownEndTime；2026-12-29 抓取时倒计时读数 0 1 : 1 3 : 5 4 : 4 5）",
+   "heat": 4,
+   "confidence": "high",
+   "source_url": "https://libtv.cgref.cn/aibot",
+   "date": "2026-12-29"
+  },
+  {
+   "name": "Claude 节日 2026 用量加息：Pro / Max / Ultra / Team / 按席位 Enterprise 用量按半计入（相当于 2 倍，至 1-3）",
+   "platform": "Anthropic",
+   "benefit": "Pro / Max / Ultra / Team / 按席位 Enterprise 计划在活动期内用量按一半计入五小时与每周限额（相当于用量翻倍），且旧计划另获一次限额重置",
+   "condition": "需为 Pro、Max 或 Ultra 个人账号且账号创建于 2026-12-21 10am PT 之前（活动期间新订阅也适用）；或为 Team / 按席位 Enterprise 席位且组织创建于该时间之前；App Store 与 Google Play 订阅同样包含；免费计划、按用量计费 Enterprise、HIPAA 组织、政府与公立学校及公立大学企业计划不包含；不适用于 API、用量积分与第三方云通道；重置仅限 12-21 10am PT 前开始的计划与席位，需在 12-24 11:59pm PT 前手动使用；在 Pro/Max/Ultra 之间切换可保留资格，转入 Team 计划可能失去。",
+   "deadline": "2027-01-03 4pm PT（官方原文 From December 21, 2026 at 11am PT to January 3, 2027 at 4pm PT）；一次性限额重置需在 2026-12-24 11:59pm PT 前使用",
+   "heat": 2,
+   "confidence": "high",
+   "source_url": "https://claude.com/pricing",
+   "date": "2026-12-29"
+  },
+  {
+   "name": "Google Antigravity Apps：AI Pro / Ultra 个人账号最多 10 个免费在线应用托管（免绑卡）",
+   "platform": "Google",
+   "benefit": "Google AI Pro / Ultra 个人账号最多 10 个免费在线应用（免绑卡，含 Cloud Run、Firestore、Google 登录与 HTTPS 链接）",
+   "condition": "需为 Google AI Pro 或 Google AI Ultra 个人 Google 账号（Free、Google AI Plus、工作或学校账号不可用）；需用同一 Google 账号连接 Google Cloud：Antigravity Apps（在 Antigravity App / Web 聊天卡片点 Add 或 Sign in，CLI 运行 /plugin）；最多 10 个免费在线应用、免绑卡取决于账号与地区是否符合 Google Cloud Starter Tier 资格，若不符合仍可用已启用结算的自有标准 Google Cloud 项目部署；仅在 Remote Agents 可用（本地会话不可用）。",
+   "deadline": "官方文档未写截止日（Starter Tier 免费资格视账号与地区资格而定）",
+   "heat": 2,
+   "confidence": "high",
+   "source_url": "https://antigravity.google/docs/apps/",
+   "date": "2026-12-28"
+  },
+  {
+   "name": "Perplexity 付费订阅用户免费使用 DeepSeek V4.1 Flash 与 Amazon Ergo 1.0 编码（至 1-31）",
+   "platform": "Perplexity",
+   "benefit": "Perplexity Pro / Max / Enterprise 付费订阅用户在 Mac 应用、Windows 应用与 Perplexity CLI 中免费使用 DeepSeek V4.1 Flash 与 Amazon Ergo 1.0 编码（至 2027-01-31）",
+   "condition": "官方帖写明付费 Pro、Max、Enterprise 订阅用户可在 Mac 应用、Windows 应用模型选择器或 Perplexity CLI 用 /model 选择 DeepSeek V4.1 Flash 或 Amazon Ergo 1.0；在 Mac 应用、Windows 应用与 Perplexity CLI 免费使用至 1 月 31 日；免费适用于将二者选为 orchestrator model 时。",
+   "deadline": "2027-01-31（官方帖原文「through January 31st」）",
+   "heat": 4,
+   "confidence": "high",
+   "source_url": "https://www.perplexity.ai/",
+   "date": "2026-12-28"
+  },
+  {
+   "name": "豆包工作 教师专属会员：全国教师认证免费领 6 个月（累计价值超 1000 元）",
+   "platform": "字节豆包",
+   "benefit": "教师专属会员 6 个月：每月 68 元标准套餐等价额度 + 每月价值超百元创作额度包（Seedance/Seedream），累计价值超 1000 元，含高峰期优先通道与定时任务不限量",
+   "condition": "面向全国教师：在官方活动页 www.doubao.com/education 登录豆包或飞书账号，填写姓名、身份证号、学校等信息并上传教师资质证明（教师资格证等）；审核通过后收到短信通知，需下载豆包电脑版并登录认证账号，在「工作台-教师工作台」领取；每个认证账号以及每个身份证号、教师资格证号在活动期内可领取一次 6 个月会员权益，任一条件命中即不可重复领取；当月通用、视频和图片额度按开通日起算、每满一个月刷新，用完后可按需付费加购。",
+   "deadline": "活动时间：2026.12.10 - 2027.1.31",
+   "heat": 4,
+   "confidence": "high",
+   "source_url": "https://www.doubao.com/education",
+   "date": "2026-12-27"
+  },
+  {
+   "name": "Upstage for Startups（Pilot）：获批送 1,000 美元 Solar API credits（90 天有效）",
+   "platform": "Upstage",
+   "benefit": "$1,000 Solar API credits（Solar Pro 4 / Solar Mini 4.5，获批起 90 天）+ 每月 office hours、上线曝光与社区权益",
+   "condition": "公司成立不超过 7 年、有在 Solar 上构建的产品和负责集成的开发者；提交申请（约 10 分钟），官方 2 个工作日内初次回复，按用例、90 天内上线计划、团队进展与容量滚动审核；首期 pilot cohort 名额少，满员后公布下一期；获批后 1,000 美元 credits 自获批日起 90 天内用于 Solar Pro 4 / Solar Mini 4.5，不含 Studio 或其他 Upstage 产品；credits 用完后自动转标准计费。",
+   "deadline": "官方未写申请截止日；首期 pilot 名额有限、滚动审核（满员后开下一期）；获批 credits 自获批日起 90 天有效",
+   "heat": 4,
+   "confidence": "high",
+   "source_url": "https://www.upstage.ai/startups",
+   "date": "2026-12-27"
+  },
+  {
+   "name": "AMD Token Factory 共享模型 API 免费（不消耗 credits）",
+   "platform": "AMD Radeon Cloud",
+   "benefit": "共享模型 API 免费、不扣 credits：一把 rc- 开头 API Key 覆盖全部模型，每日用量上限按账户以点数（pts）计、北京时间 0 点重置；官方模型目录（Last updated 2026-12-25）含 DeepSeek-V4-Flash、DeepSeek-V4.1-Flash、Qwen3.8-Flash-Next、Qwen3.8-27B、ROCm-Handbook-27B、Qwen4-35B-A3B、GLM-5.3-Flash、MiMo-V2.6-Flash、Hy4.1-flash（旧名 Hy4-flash 仍可用）、Muse-Glimmer-1.5-30B、MiniCPM5-2B、MiniCPM-V-4.7-1B / 35B-A3B、Gemma-4-31B-IT、Qwen3-Embedding-8B、MinerU2.5-Pro、OmniVoice，以及 Clef / d3 / d3-flash 专用端点（d3 与 d3-flash 将于 2026-12-31 16:00 UTC / 北京时间 2027-01-01 00:00 退役；DeepSeek-V4-Flash-Vision-Exp 与 Inkling-2-Mini 已标 Retired）",
+   "condition": "登录 AMD Radeon Cloud 控制台的 Token Factory，创建 API Key（rc- 开头，一把 key 覆盖列表内全部模型）即可调用，无需启动实例；官方今日只写「Token Factory is free, but usage is capped」：每分钟请求数按 key 30、按账户 20，并发按 key 8，另按账户设每日用量上限，以 Token Factory 点数（pts）计，按北京时间自然日、0 点（UTC+8）重置，超限返回 429 并带 Retry-After；文档本次未再出现「Every API key gets a free daily base allowance」与「开启 credit 兑换当日 2 倍额度」的说明。官方 Terms 写明 Token Factory 为免费试用与开发用途、不适用于生产、不得转售；仅在中国站提供，平台会不时调整模型清单",
+   "deadline": "官方未写整体截止日；d3 与 d3-flash 将于 2026-12-31 16:00 UTC（北京时间 2027-01-01 00:00）退役；以 GET /v1/models 实时清单为准",
+   "heat": 3,
+   "confidence": "high",
+   "source_url": "https://developer.amd.com.cn/radeon/tokenfactory",
+   "date": "2026-12-26"
+  },
+  {
+   "name": "腾讯混元大模型 腾讯云 TokenHub 新用户免费 100 万 tokens（语言模型与多模态理解模型，1 年有效）",
+   "platform": "腾讯混元大模型",
+   "benefit": "语言模型与多模态理解模型各 100 万 Tokens 免费体验额度，有效期 1 年；生视频 YT-Video-HumanActor 50 积分；混元生3D 免费包中 Hy3D 3.6、3.6 flash、Texture 3.6、Texture 3.6 flash、UV 3.0、UV 4.0、Polygen Image 3.0、Polygen Mesh 3.0、Polygen Image 3.0 flash、Polygen Mesh 3.0 flash 为 500 积分，其余 Hy3D 3.1/3.0/Express/Component/Format/Motion/Retopology/Rigging/Texture/UV/Polygen Image/Polygen Mesh 为 100 积分，均 1 年有效",
+   "condition": "需注册并登录腾讯云账号；开通大模型服务平台 TokenHub 后，在模型广场右上角「新用户福利免费体验」勾选模型领取，或在开通管理页点「领取免费资源」，支持免费体验的模型首次调用时自动领取；每个主账号仅一次免费体验额度，同一主账号领取多个模型时按各模型分别计算；免费额度在主账号维度生效、同一账号下所有模型共享，调用时优先消耗免费额度，用尽后未开启后付费则服务停止，额度不可转让、不可叠加、不可兑换现金；领取后需在有效期内使用，过期未用自动失效。",
+   "deadline": "本期活动时间截至 2026-12-31（TokenHub 新人免费体验包文档，2026-12-07 更新）；单项额度有效期 1 年，自领取（或首次调用自动领取）起算，到期未用自动失效",
+   "heat": 3,
+   "confidence": "high",
+   "source_url": "https://cloud.tencent.com/product/hunyuan",
+   "date": "2026-12-25"
+  },
+  {
+   "name": "ElevenLabs Starter 首月 1 美元（次月 $6/月）",
+   "platform": "",
+   "benefit": "Starter 首月 1 美元、次月起 $6/月；Starter 档 3 万 credits/月；Free 档 1 万 credits/月长期免费",
+   "condition": "1 美元只是首月价，次月起按标价 $6/月续订（页面 FAQ 原文「Starter $6 (30,000 credits)」）；官方页 FAQ 今日写「First-month offers (Starter $1, Creator $11) can be used once.」，即首月优惠每人限用一次；年付折算等效月价为 $5（官方口径「annual price = monthly price × 10」，即付 10 个月用 12 个月）；Starter 档为 20 个 Studio 项目、3 万 credits/月；credits 按订阅当日起的计费周期重置，未用完最多 rollover 两个月（余额上限 3 倍月度额度），降级或取消会在周期末作废，rollover 不适用于 Free 档；接受 Credit Card、Apple Pay、Google Pay，可按月或按年订阅；官方页未写地区或账户资格限制",
+   "deadline": "2027-01-12（官方定价页横幅「First month for $1 … Ends January 12」，页面内嵌 deadline lastDay 2027-01-12）；次月起按标价 $6/月续订",
+   "heat": 5,
+   "confidence": "high",
+   "source_url": "https://elevenlabs.io/sign-up",
+   "date": "2026-12-24"
+  },
+  {
+   "name": "Google Vids：任意 Google 账号每月免费生成 25 条 AI 视频（Gemini Omni 1.2 Flash，至 2027-01-31）",
+   "platform": "Google",
+   "benefit": "Google 账号每月可免费生成 25 条 AI 视频（由 4 条提高 6 倍，Gemini Omni 1.2 Flash，支持更长片段、精确编辑与 1080p 上采样）",
+   "condition": "拥有 Google 账号即可；登录 Google Vids（内置 Gemini Omni 1.2 Flash）使用；免费 AI 视频生成额度为每月 25 条（由 4 条提高 6 倍），优惠期至 2027-01-31。",
+   "deadline": "2027-01-31",
+   "heat": 2,
+   "confidence": "high",
+   "source_url": "https://docs.google.com/videos/create",
+   "date": "2026-12-23"
+  },
+  {
+   "name": "DeepAI Code：免费桌面端 AI 编程助手（14 款模型不限量 + 每日 250 Theos）",
+   "platform": "",
+   "benefit": "14 款模型不计费免费使用 + 免费账号每日最高 250 Theos 用于其余 22 款前沿模型（Claude Fable 5.2 约 20 Theos/次、Claude Opus 5.6 约 15、Claude Sonnet 5.6 约 10、GPT-6.3 Astra 约 40 Theos/次）",
+   "condition": "需下载桌面端并登录免费 DeepAI 账号（支持 Google / Apple / 邮箱），无需银行卡、API Key 或学生证明；免费版由广告支持，且每日 250 Theos 为常规单次参考值，Agent 读写项目文件与长任务消耗更快；官方 FAQ 注明免费模型与每日 Theos 因国家/地区而异（部分地区免费模型更少）；提示词与相关本地文件内容会传至云端模型，开启 Sync chats 时聊天记录同步至账号，请勿放入敏感或涉密代码仓库；可选 Pro 订阅（官网订阅弹窗标 from $7.50 per month、年付 Save 25%，官网写 DeepAI Pro 每日 265 Theos、比免费多 15，去广告并打开所有模型），Pro 超额按量计费、自动续费且不可退款；购买的 Theos 可解锁其他模型。",
+   "deadline": "长期有效（官方未给截止日）；每日 250 Theos 自上次发放起 24 小时刷新，未使用不结转",
+   "heat": 4,
+   "confidence": "high",
+   "source_url": "https://deepai.org/chat/ai-code",
+   "date": "2026-12-23"
+  },
+  {
+   "name": "Devin for Startups：获批送 1.5 万美元额度，充值再 1:1 配捐最高 5 万美元",
+   "platform": "Cognition Devin",
+   "benefit": "15,000 美元 Devin 额度 + 最高 50,000 美元配捐；另页面新增 Holiday Bots for Startups（Through Jan 3）：members get $1,000 in Bot credits + a free month of personal Devin Max，正文另写 at home another $1,000 in Bot credits",
+   "condition": "在 devin.ai/startups 提交申请（用之后建 Devin 团队的那个邮箱，额度只能由该邮箱登录的账号领取）；官方滚动评审、邮件回复；获批当天 15,000 美元额度入账；配捐只对 Teams 套餐的充值/自动充值 1:1 匹配，累计上限 50,000 美元；credits 与配捐不过期；DoorDash 1,000 美元额度需获批后参加旧金山或纽约的 office hours 才能领取；页面 2026-12-22 新增 Holiday Bots for Startups：横幅写 members get $1,000 in Bot credits and a free month of personal Devin Max through Jan 3，正文写 at work $1,000 Bot credits + free month personal Devin Max + another $1,000 Bot credits at home（Through Jan 3），未写是否另行申请或地区限制；原申请条件不变。",
+   "deadline": "官方未写截止日期，按滚动申请处理；Holiday Bots for Startups 限时权益至 2027-01-03（官方横幅写 Through Jan 3，members get $1,000 in Bot credits and a free month of personal Devin Max）",
+   "heat": 4,
+   "confidence": "high",
+   "source_url": "https://devin.ai/startups",
+   "date": "2026-12-22"
+  },
+  {
+   "name": "Google Gemini Live 1 上线 Gemini 应用移动端（免费档含 Gemini Live）与 Gemini Live Duplex 1 全双工模型",
+   "platform": "Google",
+   "benefit": "Gemini Live 1 新模型上线 Gemini 应用移动端的 Gemini Live（Gemini 应用免费档含 Gemini Live）；Gemini Live Duplex 1 全双工模型在 Google AI Studio 与 Live Interactions API 开放",
+   "condition": "在手机端 Gemini 应用的 Gemini Live 中体验更新后的 Gemini Live 1（官方称 rolling out now，分批推送）；Gemini Live 1 与 Gemini Live Duplex 1 可在 Google AI Studio 试用；开发者经 Gemini API / Live Interactions API（gemini-live-1、gemini-live-duplex-1）接入并按 API 计费。官方免责声明：Compatibility and availability vary. Some features require setup or subscription. 18+。Gemini 应用免费档已列 Gemini Live 可用（官方订阅页免费档，需 Google 账户）。",
+   "deadline": "官方未公布截止日期；2026-12-16 起 Gemini Live 1 在 Gemini 应用移动端分批推送",
+   "heat": 3,
+   "confidence": "high",
+   "source_url": "https://gemini.google/",
+   "date": "2026-12-21"
+  },
+  {
+   "name": "OpenRouter 免费模型与免费档限速",
+   "platform": "OpenRouter",
+   "benefit": "零成本调用当天现查的 14 个 :free 变体（零价条目共 18 个；新增 prime-intellect/intellect-4:free）",
+   "condition": "注册账号；提额需要历史充值：表格阈值为累计购买 10 credits（FREE_MODEL_CREDITS_THRESHOLD），达到后每天 1000 次免费模型请求，低于阈值每天 50 次；官方文档另写明为吸收充值取整与手续费，更高额度从低于阈值一个 credit 起即生效，当前为 9 credits",
+   "deadline": "免费模型名单动态变化",
+   "heat": 4,
+   "confidence": "high",
+   "source_url": "https://openrouter.ai/models?max_price=0",
+   "date": "2026-12-20"
+  },
+  {
+   "name": "商汤小浣熊 新人任务：受邀注册最高领 12,000 积分（注册＋双端登录＋活跃）",
+   "platform": "",
+   "benefit": "新用户最高 12,000 积分（新人注册礼包 3,000 + 桌面端首次登录 3,000 + 移动端首次登录 3,000 + 7 日内活跃 3 天 1,000 + 30 日内首次付费 2,000；不付费最高 10,000 积分）",
+   "condition": "仅限从未注册过小浣熊的新用户，须通过已有用户的专属邀请链接或邀请二维码完成首次注册并与邀请人绑定（同一新用户仅可绑定 1 位邀请人，仅可参与一次邀请活动）；通过邀请链接完成注册得新人礼包 3,000 积分，首次成功登录桌面端得 3,000 积分、首次成功登录移动端得 3,000 积分（两端独立、可叠加），7 日内累计活跃 3 天得 1,000 积分（从注册当日起按自然日统计、无需连续，单纯登录/刷新/访问本页不计有效活跃），30 日内完成首次有效个人升级支付得 2,000 积分（免费、赠送、退款及企业代付订单不计）；同一任务奖励不可重复领取，积分经系统核验后自动发放，异常行为平台可取消奖励资格；邀请人每位最多获 20 位好友的邀请奖励。入口为官方积分任务页 xiaohuanxiong.com/events/tasks。",
+   "deadline": "官方未公布新人任务截止日期；通过邀请获得的奖励积分自到账起 1 年内有效（7 日内活跃 3 天、30 日内首次付费均自注册当日起算）",
+   "heat": 4,
+   "confidence": "high",
+   "source_url": "https://xiaohuanxiong.com/events/tasks",
+   "date": "2026-12-20"
+  },
+  {
+   "name": "蚂蚁数科 DTMaaS Token Plan for Agent 冬促免费体验包：2000 Credits（开通后 1 个月有效）",
+   "platform": "蚂蚁数科 DTMaaS",
+   "benefit": "免费 2000 Credits（冬促专属试用 token 包，通用 GLM、Kimi、MiniMax 等主流模型；页面估算约 4,000 次对话 / 96 张高清图 / 20 秒视频，共享积分）",
+   "condition": "免费体验包面向符合活动条件的新客，每人限领 1 份；两档额度包均仅限通过支付宝冬促领取或购买，具体资格以页面核验结果为准；需使用领取时对应的平台账号登录蚂蚁数科大模型服务平台（DTMaaS）官网，在控制台创建或使用 Token Plan for Agent 类型的 API Key，按接入指引配置到支持的应用或工具中；免费包领取成功当日生效，限领 1 次、开通后 1 个月有效，到期未使用积分失效不顺延。",
+   "deadline": "限领 1 次，开通后 1 个月有效；免费包领取成功当日生效，到期未使用积分失效不顺延（页面标注为冬促专属活动，未显示具体截止日）",
+   "heat": 5,
+   "confidence": "high",
+   "source_url": "https://maas.antdigital.com/console/token-plan-agent",
+   "date": "2026-12-19"
+  },
+  {
+   "name": "Command Code GOAT 套餐（$10/月含 $100 额度）",
+   "platform": "Command Code",
+   "benefit": "GOAT 10 美元/月 + 处理费含最高 100 美元额度、约 256K 次请求、带 API 访问（按模型额度：DeepSeek V4.1 Flash $100、GLM-5.3 Flash $100、Ling 3.1 Flash $100、Tencent Hy3 $70，另列 40 个模型）；Go 1 美元/月 + 处理费含最高 10 美元额度（约 15 美元等效）、约 26K 次请求、$10 DeepSeek V4.1 Flash 与 $10 GLM-5.3 & GLM-5.3 Flash、共 24 个模型，API access only via Moat、不含云主机访问；Glyph Cluster、Crux Alpha、Flint 1.1、Beam 1.0 Contributor 各档免费（Crux Alpha 至 2026-12-22 00:00 UTC；SubQ Savant 1.4 已到期移除）；另有 Pro 20 美元/月（最高 110 美元额度）、Max 10× 100 美元/月（150 美元额度）、Max 20× 200 美元/月（300 美元额度）、MOAT 10 美元/月或 60 美元/年档",
+   "condition": "价格另加处理费，官方页未写处理费金额；按月订阅、可随时切换/升级或取消，Taste 学习数据仅存本机；API 访问官方现写「OpenAI and Anthropic compatible endpoints from GOAT up; on Go, only with Moat」，云主机访问（Cloud access）标注 all plans except Go（$0.10/hr）；Glyph Cluster 免费仅限 stealth preview 存续期间，Crux Alpha 免费至 2026-12-22 00:00 UTC，Flint 1.1 与 Beam 1.0 Contributor 免费仅限 free tier 存续期间；额度按模型分配；未注册、未实测",
+   "deadline": "官方定价页未写套餐促销截止日；Crux Alpha 免费至 2026-12-22 00:00 UTC；Glyph Cluster 免费仅限 stealth preview 存续期间，Flint 1.1、Beam 1.0 Contributor 免费仅限 free tier 存续期间（SubQ Savant 1.4 免费期已于 12-17 00:00 PST 到期并从页面移除，Muse Ember 1.1 亦不在页面）",
+   "heat": 5,
+   "confidence": "high",
+   "source_url": "https://commandcode.ai/",
+   "date": "2026-12-18"
+  },
+  {
+   "name": "超算互联网 SCNet：新用户免费 1000 万 Tokens 及 0.1 元首单模型包",
+   "platform": "超算互联网 SCNet MaaS",
+   "benefit": "免费1000万Tokens（模型 GLM-5.3-Flash，1024K 上下文，30 天有效）；新客首单 6 款 0.10 元量包：DeepSeek-V4.1-Flash-1017 1亿 Tokens、DeepSeek-V4.1-Flash-261214 1亿 Tokens、GLM-5.4 1000万 Tokens、MiniMax-M4 1000万 Tokens、GLM-5.3-Flash 5000万 Tokens、DeepSeek-V4.1-Flash 2000万 Tokens",
+   "condition": "仅限活动期间首次在超算互联网平台注册的新用户；免费1000万Token每账号限领一次，到账后30天有效，赠送Token用尽后继续调用会自动扣现金余额；领取资源总量有限、先到先得。0.1元首单包仅限新用户，六款活动商品每账号合计限购一次，每日10:00开放且库存有限、售完即止，商品生效后30天有效；购买后不支持无理由退款。实际商品和库存以活动页显示为准。",
+   "deadline": "2026-12-31 23:59（今日页面原文「2026年8月13日 00:00 – 2026年12月31日 23:59」）；免费 1000 万 Token 到账后 30 天有效；新客首单 0.1 元商品每日 10:00 开放、商品生效后 30 天有效",
+   "heat": 4,
+   "confidence": "high",
+   "source_url": "https://www.scnet.cn/home/subject/maas/index.html",
+   "date": "2026-12-17"
+  },
+  {
+   "name": "Google Gemini Live 升级为可后台执行任务的智能体（Android/iOS 全球免费）",
+   "platform": "Google",
+   "benefit": "Gemini Live 免费升级为可执行任务的后台智能体：并行委派多任务、摄像头/屏幕共享联动 Gmail/Calendar/Drive/Docs/Sheets、挂断后继续执行并通知",
+   "condition": "在 Android 或 iOS 的 Gemini 应用中打开 Live 语音会话即可使用（点按 Live 图标）；免费，支持 70+ 语言和方言；功能可用性受设备兼容性与设置影响（官方脚注 Compatibility and availability vary. Some features require setup or subscription. 18+）；发送邮件、编辑共享文档或修改日历前会先征求用户许可，需授权连接的应用。",
+   "deadline": "官方未写截止日；2026-12-14 起在 Android 与 iOS 全球推送，免费提供",
+   "heat": 3,
+   "confidence": "high",
+   "source_url": "https://gemini.google/",
+   "date": "2026-12-16"
+  },
+  {
+   "name": "Freebuff 免费 AI：广告支持的编程 Agent、聊天与建站工具（无需订阅/绑卡/API Key）",
+   "platform": "Freebuff",
+   "benefit": "免费使用 AI 编程 Agent、Buffy 个人助理、聊天与建站工具（广告支持，官方称不限量，无需订阅、信用卡或 API Key）",
+   "condition": "在 freebuff.com 网页、桌面端（macOS 13+/Windows/Linux）、手机端（iPhone/Android）或终端（npm install -g freebuff）使用；需用 Google、GitHub 或邮箱登录同一账号；免费方案由广告支持（输入框上方 Ad 横幅与赞助卡片），不需要订阅、信用卡或 API Key；更大每日池与月度奖励需另购付费计划（Starter $8/月、Plus $25/月、Pro $60/月）。",
+   "deadline": "官方未写截止日；常设免费方案，官方主页称「Free and unlimited」",
+   "heat": 3,
+   "confidence": "high",
+   "source_url": "https://freebuff.com/",
+   "date": "2026-12-15"
+  },
   {
    "name": "Daytona + E2B",
    "platform": "",
@@ -146,6 +399,116 @@
    "confidence": "high",
    "source_url": "https://saibodan.com/deals/siliconflow-free-models",
    "date": "2026-12-14"
+  },
+  {
+   "name": "fal Seedance 2.5：付费订阅最多赠 1250 条视频",
+   "platform": "",
+   "benefit": "订阅后最多 1250 条免费 Seedance 2.5 视频",
+   "condition": "需付费订阅 fal。CREDIT_20、CREDIT_50、CREDIT_200、CREDIT_1000 四档分别赠 20、50、300、1250 条视频。后两档的页面规则包含起订时间字段（北京时间 2026 年 12 月 1 日 01:00），也列有未注明时间的规则，已有订阅的实际资格以账户显示为准。API 与 Workflows 照常计费。",
+   "deadline": "官方页未写截止日；本次为订阅赠送最多 1250 条免费视频的口径",
+   "heat": 5,
+   "confidence": "high",
+   "source_url": "https://fal.ai/seedance-2.5",
+   "date": "2026-12-13"
+  },
+  {
+   "name": "GitHub Copilot Fusion 模型费 7 折（付费套餐，至 12-31）",
+   "platform": "GitHub",
+   "benefit": "使用 Copilot Fusion 时模型费用省 30%（7 折），Fusion 不另收费",
+   "condition": "仅限付费 Copilot 套餐用户（官方原文 users on paid Copilot plans）；按 Copilot Fusion 实际调用模型的标准价计费后享 30% 折扣，Fusion 本体不另收费。",
+   "deadline": "2026-12-31（官方原文 Through December 31, 2026）",
+   "heat": 4,
+   "confidence": "high",
+   "source_url": "https://docs.github.com/copilot/concepts/models/copilot-fusion",
+   "date": "2026-12-12"
+  },
+  {
+   "name": "fal Nano Banana 3：免费 5 图 + 2 视频",
+   "platform": "",
+   "benefit": "免费账号 5 张 Nano Banana 3 图片 + 2 条 HappyWan 视频；付费订阅用户另有加赠额度",
+   "condition": "需注册并登录免费 fal 账号（页面原文「Sign in with a free fal account」）；免费额度在 fal Create 内使用；订阅用户加赠部分要求 12 月 14 日前已在 fal 付费计划中，加赠额度使用至 2027 年 1 月 31 日。",
+   "deadline": "免费账号 5 图 + 2 视频未写截止日；订阅用户加赠需 12-14 前在计划内，额度用到 2027-01-31",
+   "heat": 5,
+   "confidence": "high",
+   "source_url": "https://fal.ai/nano-banana-3",
+   "date": "2026-12-11"
+  },
+  {
+   "name": "Midjourney 老订阅用户回归送 25 张 V9 免费图",
+   "platform": "Midjourney",
+   "benefit": "25 张 V9 模型免费图（一次性发放给已流失的付费老用户）",
+   "condition": "需曾经订阅过 Midjourney 且当前没有有效付费订阅，用原账号直接登录 midjourney.com 即可拿到这 25 张免费图；官方帖未写是否需要绑卡、未写额度有效期与地区限制。",
+   "deadline": "官方帖未写截止日（2026-12-09 随 V9 上线发放）",
+   "heat": 4,
+   "confidence": "high",
+   "source_url": "https://www.midjourney.com/",
+   "date": "2026-12-10"
+  },
+  {
+   "name": "Google AI Ultra 订阅在 7 款编码 Agent 内试用 Gemini 4（独立月度额度，至 2027-01-09）",
+   "platform": "Google",
+   "benefit": "Google AI Ultra 订阅附带的独立月度 Gemini 4 额度，可在 7 款第三方编码 Agent 内使用 Neon / Carbon / Hydrogen / 3.5 Flash-Lite 四款模型，且不占用 Antigravity、Gemini 应用与 AI Studio 的用量上限",
+   "condition": "仅限个人 Google AI Ultra 订阅者与家庭计划管理员，需用与订阅绑定的 @gmail.com 个人账号；试点期内家庭组成员、Google AI Pro/Plus、Workspace/Education/Ultra for Business 账号不参与。在编码 Agent 的模型提供商设置里选 Google AI Ultra plan，经系统浏览器用同一 Google 账号授权连接，返回应用后选 Gemini 4 模型。连接只授予推理权限，不涉及 Gmail、Drive、Chat、Gemini 应用对话、Cloud Billing 或 Gemini API key。仅限同时支持 Google AI Ultra 与 Gemini API 的国家和地区；官方称连接本身不额外收费，但应用自己的托管或功能可能另行收费。",
+   "deadline": "2027-01-09（官方原文「through January 9, 2027」）",
+   "heat": 4,
+   "confidence": "high",
+   "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+   "date": "2026-12-10"
+  },
+  {
+   "name": "LG AI Research：K-EXAONE API 免费开放（托管 API，申请 Key 即用）",
+   "platform": "LG AI Research",
+   "benefit": "K-EXAONE（原 K-EXAONE 2.5，750B）托管 API 免费调用，按每日速率限制",
+   "condition": "需在 EXAONE API Platform（docs.exaone.ai）注册并申请 API Key；官方限定用途为服务开发与研究，属托管 API、不开放模型权重；平台 Models 页标明的模型规格为纯文本、语言仅韩语/英语、上下文 1M、750B（激活 31B）；免费调用按每日速率限制，超限返回 429，自愿同意将数据用于模型训练与服务改进可提高每日额度；官方未写免费结束日期，也未写单账号每日具体次数。",
+   "deadline": "官方发布稿与平台文档均未写免费截止日，文档口径为「This service is currently available free of charge」",
+   "heat": 3,
+   "confidence": "high",
+   "source_url": "https://docs.exaone.ai",
+   "date": "2026-12-09"
+  },
+  {
+   "name": "Pika 上线 HappyWan：12-20 前每天最多 10 次免费生成（45 秒 · 70 参考）",
+   "platform": "",
+   "benefit": "HappyWan 视频生成免费额度至 2026-12-20：官方横幅口径每天最多 10 次，定价页 Free 档 1 次、Starter/Creator 5 次、Fancy 每天 10 次；单条 45 秒、最多 70 个参考",
+   "condition": "需注册并登录 Pika 账号（pika.art），在站内视频生成入口选用 HappyWan；免费次数按订阅档位不同：Free 档 1 次（至 12-20）、Starter/Creator 5 次（至 12-20）、Fancy 每天 10 次（至 12-20）；官方未写需绑卡、未写地区限制，实际扣减以登录后账号内为准。",
+   "deadline": "2026-12-20（官方首页原文「through 12.20」，定价页各档均标「until Dec 20」）",
+   "heat": 5,
+   "confidence": "high",
+   "source_url": "https://pika.art/",
+   "date": "2026-12-08"
+  },
+  {
+   "name": "扣子 Coze 个人免费版每日登录领 60 积分（2026-12-11 起更名 TRAE 轻量版）",
+   "platform": "扣子 Coze",
+   "benefit": "每日登录领 60 积分（新积分单位，折合 1,500 旧积分），有效期 1 天；2026-12-04 14:00–12-15 24:00 限时翻倍为每天 120 积分；个人免费版 0 元",
+   "condition": "注册扣子账号并登录即可领取；积分当日发放、有效期 1 天；插件、实时音视频、智能语音的免费额度已取消。",
+   "deadline": "长期有效（每日登录发放）",
+   "heat": 5,
+   "confidence": "high",
+   "source_url": "https://docs.coze.cn/guides_20260119_coze_premium_upgraded",
+   "date": "2026-12-07"
+  },
+  {
+   "name": "OpenCode Go 低价订阅",
+   "platform": "OpenCode",
+   "benefit": "Go $10/月、Go Plus $40/月，页面共 32 个模型（新增 SubQ Savant 1.4 Free 限时免费等）；Gemini 4 Argon $15/$60；DeepSeek V4.1 Flash 1017 $100/$200（5 小时估算 43,300 次）；Kimi K3.1 Pro $60/$120；Claude Haiku 5.5 $15/$60；MiniMax M3.1 Flash $20/$80；Hy4 flash $100/$200；LongCat-2.5 $60/$240；限时免费 Beam Contributor（limited regions）、Iceman Contributor Free 与 SubQ Savant 1.4 Free",
+   "condition": "需登录 OpenCode Console 订阅 Go 或 Go Plus、填账单信息并复制 API key；官方 FAQ 写 owner/admin 可随时在 Go 页取消，已付周期内继续可用，达到额度后可加购 credit 开启 Extra Usage；默认屏蔽对请求数据用于训练的付费端点，owner/admin 可在 Settings › Privacy 调整；Beam Contributor 标注 Limited regions（本页未列具体国家/地区）；Iceman Contributor Free 与 Beam Contributor 均为限时免费。",
+   "deadline": "Beam Contributor、Iceman Contributor Free 均标 limited time 限时免费但未给具体日期；页面已不再出现 Gemini 4 Argon 五折（台账原记截止 2026-11-30 已过）",
+   "heat": 5,
+   "confidence": "high",
+   "source_url": "https://opencode.ai/go",
+   "date": "2026-12-06"
+  },
+  {
+   "name": "OpenCode Console 按量付费与限时免费模型",
+   "platform": "OpenCode",
+   "benefit": "按成本价转售，13 款模型 $0 免费调用（Big Pickle、Tinsel Alpha Free、Tidepool Alpha Free、Seaglass Alpha Free、Iceman Free、DeepSeek V4.1 Flash Free、Flint 40B Free、Hy4 flash Free、MiMo-V2.6-Flash Free、Nemotron 3.5 Lightning Free、Nemotron 3.5 Super VL Free、SubQ Savant 1.4 Free、Jev 1.13 Free）；GLM-5.3 与 DeepSeek V4.1 Flash 60% off",
+   "condition": "需登录 Console、添加付款方式与 credits 并生成 API key（支持银行卡、Link、支付宝、UPI、微信支付）；按请求从预付费余额扣费，团队无席位费；自动充值为可选，需自行添加规则设定触发余额与充值金额（含 4.6% + $0.31 手续费），可用工作区与成员月度上限控制花费；免费层模型需在 OpenCode 内使用，其他客户端只能用付费模型或 Go；Tinsel Alpha Free 为 stealth 模型、仅部分地区可用、数据保留 30 天且不用于训练，SubQ Savant 1.4 Free 自带每日请求上限、请求会被保留并可能被提供方审阅；Tidepool Alpha Free、Iceman Free、Flint 40B Free 免费期收集的数据保留并可能用于改进模型；Seaglass Alpha Free 为 stealth 模型，免费期收集数据保留并用于改进模型；Nemotron 3.5 Lightning Free / Super VL Free 为 NVIDIA 试用端点，官方明写不得提交个人或机密数据；免费模型均为限时免费，可能随时变动或下线。",
+   "deadline": "按量长期有效；价目表今日只标 GLM-5.3 与 DeepSeek V4.1 Flash 60% off、Gemini 3.8/3.7/3.6 Flash 50% off（官方写 50% 折扣到 2026-12-31，Gemini 4 Carbon/Argon 已无折扣标注）；各免费模型为 limited-time",
+   "heat": 2,
+   "confidence": "high",
+   "source_url": "https://opencode.ai/zen",
+   "date": "2026-12-05"
   },
   {
    "name": "DeepAI Code：免费桌面端 AI 编程助手（12 款模型不限量 + 每日 250 Theos）",
@@ -603,6 +966,17 @@
     "2026-12-01"
    ],
    "date": "2026-12-03"
+  },
+  {
+   "name": "Gemini API 免费层",
+   "platform": "Google",
+   "benefit": "Gemini 3.8 Flash 等模型提供免费层，输入输出不计费；具体限速按模型在 AI Studio 里查",
+   "condition": "用 Google 账号在 Google AI Studio 建项目即可调用免费层；限速按项目与模型计算，超出会直接报错。",
+   "deadline": "官方未写截止日；免费层长期提供，官方调整模型与限速时更新",
+   "heat": 4,
+   "confidence": "high",
+   "source_url": "https://aistudio.google.com/",
+   "date": "2026-12-02"
   },
   {
    "name": "Dia 浏览器 14 天高级订阅",
@@ -1333,6 +1707,72 @@
    "date": "2026-11-27"
   },
   {
+   "name": "Cald.ai 免费档：含 100 分钟 AI 电话外呼",
+   "platform": "Cald.ai",
+   "benefit": "100 分钟 AI 电话外呼额度（免费起步档）",
+   "condition": "在 cald.ai 官网注册后使用免费档；100 分钟为起步额度，用完后需按量包（10,000 分钟/月）或企业方案付费；官方页未写免费额度的有效期与单次通话上限。",
+   "deadline": "官方未写截止日，为常设免费档",
+   "heat": 5,
+   "confidence": "high",
+   "source_url": "https://cald.ai",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "fal Seedance 2.5 免费周末（顺延至 11-24 23:59 PST）",
+   "platform": "",
+   "benefit": "5 条免费 Seedance 2.5 视频（每条 10 秒 480p）；用完后 $0.0214/1,000 video tokens，无订阅",
+   "condition": "需为最近 7 天内创建的 fal 账号并登录（登录得 2 条）；登录后 7 天内绑定支付方式完成账号核验，再得 3 条；每人共 5 条、不补发；每条 10 秒 480p；支持文生视频、图生视频与最多 5 张参考图的参考图生视频；免费额度只覆盖 Seedance 2.5 playground、fal sandbox 与 fal Agent，Workflows 与 API 按量计费。",
+   "deadline": "原「免费周末」时间窗（2026-11-21 09:00 PST 至 2026-11-24 23:59 PST）已过；现行页面未写整体截止日，按「账号创建后 7 天内登录 + 绑卡核验」发放",
+   "heat": 4,
+   "confidence": "high",
+   "source_url": "https://fal.ai/seedance-2.5",
+   "date": "2026-11-26"
+  },
+  {
+   "name": "Google AI Pro / Ultra 每月附赠 Google Cloud 额度，可在 AI Studio 领取",
+   "platform": "Google",
+   "benefit": "Google AI Pro / Ultra 订阅每月附赠一份 Google Cloud（Gemini API）额度，档位越高每月越多，可抵付费模型与超额用量；每笔 12 个月有效、可累积",
+   "condition": "需是 Google AI Pro 或 Google AI Ultra 主订阅人，并用与该订阅相同的 @gmail.com 账号登录 Google AI Studio；在左侧「Claim your free API credits」卡片走一次领取流程；需有 Google 开发者计划资料，没有则在领取时自动创建；Gemini API 走 Cloud 计费时至少要预付 5 美元并保持余额大于 0，推广额度才会抵扣；额度只发给主订阅人，家庭组其他成员领取会报错；官方公告未写地区限制。",
+   "deadline": "官方未给截止日；额度按订阅每月发放，每笔自发放起 12 个月有效、不用完可累积",
+   "heat": 5,
+   "confidence": "high",
+   "source_url": "https://aistudio.google.com/learn/claim-google-ai-plan-credits-in-ai-studio",
+   "date": "2026-11-25"
+  },
+  {
+   "name": "Zoom AI Launchpad：AI 初创最高领 15 万美元 Zoom AI Services 额度",
+   "platform": "Zoom",
+   "benefit": "三档 Zoom AI Services API credits：Launch $5,000、Scale $50,000、Propel $150,000，另含技术答疑、工程支持与联合营销",
+   "condition": "面向开发软件产品、且产品以语音/语言/对话式 AI 为核心的初创团队；通过官方入口提交申请，官方按产品、团队、技术路线、进展与使用 Zoom AI Services 的计划评审；申请滚动审核，官方明写只接受有限数量的初创；credits 只用于 Zoom AI Services，最长 12 个月；官方稿未写个人开发者、地区限制与单家上限。",
+   "deadline": "官方未给申请截止日，按滚动审核、名额有限；credits 自发放最长可用 12 个月（官方原文 Credits are available for up to 12 months.）",
+   "heat": 4,
+   "confidence": "high",
+   "source_url": "https://zoom.ai/ai-launchpad",
+   "date": "2026-11-25"
+  },
+  {
+   "name": "Jasper AI Pro 套餐 7 天免费试用",
+   "platform": "Jasper AI",
+   "benefit": "Pro 档 7 天免费试用（含 1 席位、Canvas、2 Brand Voice、5 Knowledge 资产、3 Audiences）",
+   "condition": "需注册账号并绑定支付方式（官方只支持信用卡/借记卡）；试用期 7 天；Pro 档月付 $69/席位、年付 $59/席位/月；不想继续需自行在试用结束前处理订阅；官方页未写地区限制与每账号试用次数。",
+   "deadline": "试用期 7 天（常设政策，无固定截止日）",
+   "heat": 4,
+   "confidence": "high",
+   "source_url": "https://www.jasper.ai/pricing",
+   "date": "2026-11-24"
+  },
+  {
+   "name": "EKHOS AI 免费档：每天 30 分钟本地转写",
+   "platform": "EKHOS AI",
+   "benefit": "每天 30 分钟免费转写（本地处理），Premium $12/月不限量",
+   "condition": "注册账号并点邮件验证链接后下载 EKHOS 客户端；免费档单用户单机、每天 1 次最长 30 分钟转写；超出需升级 Premium（月付 $12、年付 $108，折合 $9/月，不限量转写）；官方页未写地区限制。",
+   "deadline": "免费档按天发放，官方未写截止日期",
+   "heat": 4,
+   "confidence": "high",
+   "source_url": "https://ekhos.ai/pricing",
+   "date": "2026-11-24"
+  },
+  {
    "name": "Google AI Plus/Pro 黑五五折",
    "platform": "",
    "benefit": "Google AI Plus 年费 5 折 24.99 美元/年；Google AI Pro 年费 5 折 99.99 美元/年",
@@ -1375,6 +1815,28 @@
    "confidence": "high",
    "source_url": "https://www.appinn.com/parallels-desktop-27/",
    "date": "2026-11-23"
+  },
+  {
+   "name": "pkgscan.dev 免费档：每月 5 次多引擎扫描（含 AI agent 技能检测）",
+   "platform": "pkgscan.dev",
+   "benefit": "每月 5 次多引擎扫描（含 AI agent 技能的 prompt injection / MCP tool poisoning 检测），免费档 $0",
+   "condition": "注册免费账号即可用，每月 5 次扫描，配额按 UTC 自然月重置；免费档不含 API key 与团队席位；只做静态分析，官方自己写明「clean scan is evidence, not proof」，看不到运行时载荷与加密二阶段。",
+   "deadline": "官方未写截止日；每月 5 次配额按 UTC 自然月重置",
+   "heat": 3,
+   "confidence": "high",
+   "source_url": "https://pkgscan.dev",
+   "date": "2026-11-22"
+  },
+  {
+   "name": "Otter.ai Basic 免费档：每月 300 分钟转写",
+   "platform": "Otter.ai",
+   "benefit": "每月 300 分钟转写额度（Basic 档标 Free）",
+   "condition": "注册 Otter 账号即可使用 Basic 免费档；免费额度为每月 300 分钟转写；音视频文件导入为终身 3 次；Pro 及以上为付费档（$16.99/用户/月，年付 $8.49/用户/月）。",
+   "deadline": "官方未写截止日期（常设免费档）",
+   "heat": 4,
+   "confidence": "high",
+   "source_url": "https://otter.ai/pricing",
+   "date": "2026-11-22"
   },
   {
    "name": "扣子 Coze 个人免费版每日登录领 1,500 积分",

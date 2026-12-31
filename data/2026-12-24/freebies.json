@@ -1,0 +1,12 @@
+[
+ {
+  "name": "ElevenLabs Starter 首月 1 美元（次月 $6/月）",
+  "platform": "",
+  "benefit": "Starter 首月 1 美元、次月起 $6/月；Starter 档 3 万 credits/月；Free 档 1 万 credits/月长期免费",
+  "condition": "1 美元只是首月价，次月起按标价 $6/月续订（页面 FAQ 原文「Starter $6 (30,000 credits)」）；官方页 FAQ 今日写「First-month offers (Starter $1, Creator $11) can be used once.」，即首月优惠每人限用一次；年付折算等效月价为 $5（官方口径「annual price = monthly price × 10」，即付 10 个月用 12 个月）；Starter 档为 20 个 Studio 项目、3 万 credits/月；credits 按订阅当日起的计费周期重置，未用完最多 rollover 两个月（余额上限 3 倍月度额度），降级或取消会在周期末作废，rollover 不适用于 Free 档；接受 Credit Card、Apple Pay、Google Pay，可按月或按年订阅；官方页未写地区或账户资格限制",
+  "deadline": "2027-01-12（官方定价页横幅「First month for $1 … Ends January 12」，页面内嵌 deadline lastDay 2027-01-12）；次月起按标价 $6/月续订",
+  "heat": 5,
+  "confidence": "high",
+  "source_url": "https://elevenlabs.io/sign-up"
+ }
+]

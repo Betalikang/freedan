@@ -1,0 +1,22 @@
+[
+ {
+  "name": "Google Antigravity Apps：AI Pro / Ultra 个人账号最多 10 个免费在线应用托管（免绑卡）",
+  "platform": "Google",
+  "benefit": "Google AI Pro / Ultra 个人账号最多 10 个免费在线应用（免绑卡，含 Cloud Run、Firestore、Google 登录与 HTTPS 链接）",
+  "condition": "需为 Google AI Pro 或 Google AI Ultra 个人 Google 账号（Free、Google AI Plus、工作或学校账号不可用）；需用同一 Google 账号连接 Google Cloud：Antigravity Apps（在 Antigravity App / Web 聊天卡片点 Add 或 Sign in，CLI 运行 /plugin）；最多 10 个免费在线应用、免绑卡取决于账号与地区是否符合 Google Cloud Starter Tier 资格，若不符合仍可用已启用结算的自有标准 Google Cloud 项目部署；仅在 Remote Agents 可用（本地会话不可用）。",
+  "deadline": "官方文档未写截止日（Starter Tier 免费资格视账号与地区资格而定）",
+  "heat": 2,
+  "confidence": "high",
+  "source_url": "https://antigravity.google/docs/apps/"
+ },
+ {
+  "name": "Perplexity 付费订阅用户免费使用 DeepSeek V4.1 Flash 与 Amazon Ergo 1.0 编码（至 1-31）",
+  "platform": "Perplexity",
+  "benefit": "Perplexity Pro / Max / Enterprise 付费订阅用户在 Mac 应用、Windows 应用与 Perplexity CLI 中免费使用 DeepSeek V4.1 Flash 与 Amazon Ergo 1.0 编码（至 2027-01-31）",
+  "condition": "官方帖写明付费 Pro、Max、Enterprise 订阅用户可在 Mac 应用、Windows 应用模型选择器或 Perplexity CLI 用 /model 选择 DeepSeek V4.1 Flash 或 Amazon Ergo 1.0；在 Mac 应用、Windows 应用与 Perplexity CLI 免费使用至 1 月 31 日；免费适用于将二者选为 orchestrator model 时。",
+  "deadline": "2027-01-31（官方帖原文「through January 31st」）",
+  "heat": 4,
+  "confidence": "high",
+  "source_url": "https://www.perplexity.ai/"
+ }
+]

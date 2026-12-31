@@ -1,0 +1,22 @@
+[
+ {
+  "name": "Google Vids：任意 Google 账号每月免费生成 25 条 AI 视频（Gemini Omni 1.2 Flash，至 2027-01-31）",
+  "platform": "Google",
+  "benefit": "Google 账号每月可免费生成 25 条 AI 视频（由 4 条提高 6 倍，Gemini Omni 1.2 Flash，支持更长片段、精确编辑与 1080p 上采样）",
+  "condition": "拥有 Google 账号即可；登录 Google Vids（内置 Gemini Omni 1.2 Flash）使用；免费 AI 视频生成额度为每月 25 条（由 4 条提高 6 倍），优惠期至 2027-01-31。",
+  "deadline": "2027-01-31",
+  "heat": 2,
+  "confidence": "high",
+  "source_url": "https://docs.google.com/videos/create"
+ },
+ {
+  "name": "DeepAI Code：免费桌面端 AI 编程助手（14 款模型不限量 + 每日 250 Theos）",
+  "platform": "",
+  "benefit": "14 款模型不计费免费使用 + 免费账号每日最高 250 Theos 用于其余 22 款前沿模型（Claude Fable 5.2 约 20 Theos/次、Claude Opus 5.6 约 15、Claude Sonnet 5.6 约 10、GPT-6.3 Astra 约 40 Theos/次）",
+  "condition": "需下载桌面端并登录免费 DeepAI 账号（支持 Google / Apple / 邮箱），无需银行卡、API Key 或学生证明；免费版由广告支持，且每日 250 Theos 为常规单次参考值，Agent 读写项目文件与长任务消耗更快；官方 FAQ 注明免费模型与每日 Theos 因国家/地区而异（部分地区免费模型更少）；提示词与相关本地文件内容会传至云端模型，开启 Sync chats 时聊天记录同步至账号，请勿放入敏感或涉密代码仓库；可选 Pro 订阅（官网订阅弹窗标 from $7.50 per month、年付 Save 25%，官网写 DeepAI Pro 每日 265 Theos、比免费多 15，去广告并打开所有模型），Pro 超额按量计费、自动续费且不可退款；购买的 Theos 可解锁其他模型。",
+  "deadline": "长期有效（官方未给截止日）；每日 250 Theos 自上次发放起 24 小时刷新，未使用不结转",
+  "heat": 4,
+  "confidence": "high",
+  "source_url": "https://deepai.org/chat/ai-code"
+ }
+]

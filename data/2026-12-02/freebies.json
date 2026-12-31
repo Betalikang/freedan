@@ -1,0 +1,12 @@
+[
+ {
+  "name": "Gemini API 免费层",
+  "platform": "Google",
+  "benefit": "Gemini 3.8 Flash 等模型提供免费层，输入输出不计费；具体限速按模型在 AI Studio 里查",
+  "condition": "用 Google 账号在 Google AI Studio 建项目即可调用免费层；限速按项目与模型计算，超出会直接报错。",
+  "deadline": "官方未写截止日；免费层长期提供，官方调整模型与限速时更新",
+  "heat": 4,
+  "confidence": "high",
+  "source_url": "https://aistudio.google.com/"
+ }
+]

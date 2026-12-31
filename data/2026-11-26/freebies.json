@@ -1,0 +1,22 @@
+[
+ {
+  "name": "Cald.ai 免费档：含 100 分钟 AI 电话外呼",
+  "platform": "Cald.ai",
+  "benefit": "100 分钟 AI 电话外呼额度（免费起步档）",
+  "condition": "在 cald.ai 官网注册后使用免费档；100 分钟为起步额度，用完后需按量包（10,000 分钟/月）或企业方案付费；官方页未写免费额度的有效期与单次通话上限。",
+  "deadline": "官方未写截止日，为常设免费档",
+  "heat": 5,
+  "confidence": "high",
+  "source_url": "https://cald.ai"
+ },
+ {
+  "name": "fal Seedance 2.5 免费周末（顺延至 11-24 23:59 PST）",
+  "platform": "",
+  "benefit": "5 条免费 Seedance 2.5 视频（每条 10 秒 480p）；用完后 $0.0214/1,000 video tokens，无订阅",
+  "condition": "需为最近 7 天内创建的 fal 账号并登录（登录得 2 条）；登录后 7 天内绑定支付方式完成账号核验，再得 3 条；每人共 5 条、不补发；每条 10 秒 480p；支持文生视频、图生视频与最多 5 张参考图的参考图生视频；免费额度只覆盖 Seedance 2.5 playground、fal sandbox 与 fal Agent，Workflows 与 API 按量计费。",
+  "deadline": "原「免费周末」时间窗（2026-11-21 09:00 PST 至 2026-11-24 23:59 PST）已过；现行页面未写整体截止日，按「账号创建后 7 天内登录 + 绑卡核验」发放",
+  "heat": 4,
+  "confidence": "high",
+  "source_url": "https://fal.ai/seedance-2.5"
+ }
+]

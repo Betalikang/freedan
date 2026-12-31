@@ -1,0 +1,12 @@
+[
+ {
+  "name": "fal Seedance 2.5：付费订阅最多赠 1250 条视频",
+  "platform": "",
+  "benefit": "订阅后最多 1250 条免费 Seedance 2.5 视频",
+  "condition": "需付费订阅 fal。CREDIT_20、CREDIT_50、CREDIT_200、CREDIT_1000 四档分别赠 20、50、300、1250 条视频。后两档的页面规则包含起订时间字段（北京时间 2026 年 12 月 1 日 01:00），也列有未注明时间的规则，已有订阅的实际资格以账户显示为准。API 与 Workflows 照常计费。",
+  "deadline": "官方页未写截止日；本次为订阅赠送最多 1250 条免费视频的口径",
+  "heat": 5,
+  "confidence": "high",
+  "source_url": "https://fal.ai/seedance-2.5"
+ }
+]

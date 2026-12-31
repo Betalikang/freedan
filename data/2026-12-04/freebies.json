@@ -1,0 +1,229 @@
+[
+ {
+  "name": "DeepAI Code：免费桌面端 AI 编程助手（12 款模型不限量 + 每日 250 Theos）",
+  "platform": "DeepAI",
+  "benefit": "12模型不限量+日250额度",
+  "condition": "需学生验证",
+  "deadline": "长期有效（官方未给截止日）；每日 250 Theos 自上次发放起 24 小时刷…",
+  "heat": 5,
+  "confidence": "high",
+  "source_url": "https://saibodan.com/deals/deepai-code-free-agent",
+  "manual": false
+ },
+ {
+  "name": "Devin for Startups：获批送 1.5 万美元额度，充值再 1:1 配捐最高 5 万美元",
+  "platform": "Cognition Devin",
+  "benefit": "$15K 额度 + 最高 $50K 配捐",
+  "condition": "需创业者资格",
+  "deadline": "官方未写截止日期，按滚动申请处理",
+  "heat": 4,
+  "confidence": "high",
+  "source_url": "https://saibodan.com/deals/devin-startups-65k-credits",
+  "manual": false
+ },
+ {
+  "name": "Midalo 中转站",
+  "platform": "",
+  "benefit": "注册送 5 美元试用额度",
+  "condition": "通过指定链接注册，并在 QQ 群留下站内用户 ID 或用户名，由群管理手动发放",
+  "deadline": null,
+  "heat": 4,
+  "confidence": "high",
+  "source_url": "https://www.v2ex.com/t/1262259",
+  "manual": false
+ },
+ {
+  "name": "Zoom AI Launchpad：AI 初创最高领 15 万美元 Zoom AI Services 额度",
+  "platform": "Zoom",
+  "benefit": "最高 $150,000 credits（Scale 档）",
+  "condition": "需创业者资格",
+  "deadline": "官方未给申请截止日，按滚动审核、名额有限…",
+  "heat": 4,
+  "confidence": "high",
+  "source_url": "https://saibodan.com/deals/zoom-ai-launchpad-startup-credits",
+  "manual": false
+ },
+ {
+  "name": "Comfy Cloud 免费层 5 次真实 GPU 运行",
+  "platform": "Comfy Cloud",
+  "benefit": "免费跑 5 次 GPU（每次≤10 分钟）",
+  "condition": "全球可用",
+  "deadline": "官方未写截止日",
+  "heat": 3,
+  "confidence": "high",
+  "source_url": "https://saibodan.com/deals/comfy-cloud-free-runs",
+  "manual": false
+ },
+ {
+  "name": "Command Code GOAT 套餐（$10/月含 $100 额度）",
+  "platform": "Command Code",
+  "benefit": "Command Code：GOAT 每月 10 美元含最高 100 美元额度（约 75K 次请求、带 API），Go 1 美元档，Glyph Cluster / Flint 限时免费",
+  "condition": "全球可用",
+  "deadline": "官方定价页未写套餐促销截止日，也未写免费模型的结束日期",
+  "heat": 3,
+  "confidence": "high",
+  "source_url": "https://saibodan.com/deals/commandcode-goat-plan",
+  "manual": false
+ },
+ {
+  "name": "MiniMax M Plan 个人订阅（原 Token Plan）",
+  "platform": "MiniMax",
+  "benefit": "M Plan 承接个人订阅（Go/Explore/Build 三档），Token Plan 停止新售：全新推出的 M Plan 承接个人订阅，分 Go、Explore、Build、Scale 四档（Scale 额度为 Go 的 33 倍",
+  "condition": "需中国账号",
+  "deadline": "Token Plan 已停止售卖；M Plan 官方未写截止日",
+  "heat": 3,
+  "confidence": "high",
+  "source_url": "https://saibodan.com/deals/minimax-token-plan",
+  "manual": false
+ },
+ {
+  "name": "扣子（TRAE 轻量版）",
+  "platform": "",
+  "benefit": "每日登录可领取120积分（限时翻倍）",
+  "condition": "个人版用户（含免费版）每日登录，每账号每天限领1次",
+  "deadline": "2026-12-15 24:00",
+  "heat": 3,
+  "confidence": "high",
+  "source_url": "https://www.ithome.com/1/037/209.htm",
+  "manual": false
+ },
+ {
+  "name": "椒图AI",
+  "platform": "",
+  "benefit": "新用户注册送35张生图额度，每日签到再送15张",
+  "condition": "新用户注册并每日签到",
+  "deadline": null,
+  "heat": 3,
+  "confidence": "high",
+  "source_url": "https://www.appinn.com/jiaotuai-61258/",
+  "manual": false,
+  "repeat_of": [
+   "2026-12-03"
+  ]
+ },
+ {
+  "name": "Agnes AI 免费 API 访问（全模态模型，公平使用配额）",
+  "platform": "Agnes AI",
+  "benefit": "免费全模态API：Agnes AI 官方 FAQ 为开发者提供免费 API 访问：类 OpenAI 接口接入文本、图像、视频全模态模型，核心模型无限期免费、无时间限制",
+  "condition": "全球可用",
+  "deadline": "官方页未写截止日；免费访问长期开放但受公平使用配额限制，官方保留调整空间。",
+  "heat": 2,
+  "confidence": "high",
+  "source_url": "https://saibodan.com/deals/agnes-free-api-access",
+  "manual": false,
+  "repeat_of": [
+   "2026-11-23"
+  ]
+ },
+ {
+  "name": "OpenCode Go 低价订阅",
+  "platform": "OpenCode",
+  "benefit": "OpenCode Go：$10/月含 29 款模型配额（Hy4 flash 转付费，Beam Contributor / Iceman Contributor Free 限时免费）",
+  "condition": "全球可用",
+  "deadline": "Beam Contributor、Iceman Contributor Free…",
+  "heat": 2,
+  "confidence": "high",
+  "source_url": "https://saibodan.com/deals/opencode-go",
+  "manual": false,
+  "repeat_of": [
+   "2026-11-20",
+   "2026-12-03"
+  ]
+ },
+ {
+  "name": "OpenRouter 免费档：Flint Latest、Flint 1.1、Toolcall等 5 款",
+  "platform": "OpenRouter",
+  "benefit": "5 款模型 API 免费调用（输入输出均 $0），最高 1024K 上下文",
+  "condition": "注册 OpenRouter 即可，有每日请求次数限速",
+  "deadline": null,
+  "heat": 2,
+  "confidence": "high",
+  "source_url": "https://openrouter.ai/~recursive/flint-latest:free",
+  "repeat_of": [
+   "2026-12-03"
+  ]
+ },
+ {
+  "name": "OpenRouter 免费模型与免费档限速",
+  "platform": "OpenRouter",
+  "benefit": "当天 10 个 :free 免费模型（零价共 13 个，flint 已升到 v1.1），免费档 20 次/分、50 次/天，充值满 10 credits 升至 1,000 次/天",
+  "condition": "全球可用",
+  "deadline": "免费模型名单动态变化",
+  "heat": 2,
+  "confidence": "high",
+  "source_url": "https://saibodan.com/deals/openrouter-free",
+  "manual": false,
+  "repeat_of": [
+   "2026-11-18",
+   "2026-11-28",
+   "2026-12-03"
+  ]
+ },
+ {
+  "name": "OpenRouter：HeyGen Voice Turbo 限时免费",
+  "platform": "OpenRouter",
+  "benefit": "TTS 仍免费，未标截止：HeyGen 的低延迟语音合成模型 HeyGen Voice Turbo 在 OpenRouter 以 heygen/heygen-voice-1-tu",
+  "condition": "全球可用",
+  "deadline": "官方页未写截止日；原「Going away November 30, 2026」…",
+  "heat": 2,
+  "confidence": "high",
+  "source_url": "https://saibodan.com/deals/openrouter-heygen-voice-turbo-free",
+  "manual": false,
+  "repeat_of": [
+   "2026-12-03"
+  ]
+ },
+ {
+  "name": "豆包工作 AI 同事",
+  "platform": "",
+  "benefit": "开通赠送14天免费试用额度",
+  "condition": "飞书企业客户开通；需企业管理员开放权限并审批",
+  "deadline": null,
+  "heat": 2,
+  "confidence": "high",
+  "source_url": "https://www.ifanr.com/1698035?utm_source=rss&utm_medium=rss&utm_campaign",
+  "manual": false,
+  "repeat_of": [
+   "2026-12-03"
+  ]
+ },
+ {
+  "name": "青椒云 新用户注册送 60 元福利包，享免费试用、首充低至 6 折",
+  "platform": "青椒云",
+  "benefit": "注册送 60 元＋免费试用",
+  "condition": "需中国账号",
+  "deadline": "官方页未写截止日（常年新人礼）",
+  "heat": 2,
+  "confidence": "high",
+  "source_url": "https://saibodan.com/deals/qingjiao-new-user-60-credit",
+  "manual": false
+ },
+ {
+  "name": "Google Gemini 应用 Tasks 任务功能免费开放（欧洲经济区、瑞士、英国、尼日利亚除外）",
+  "platform": "Google",
+  "benefit": "Tasks 全球免费（4 地除外）",
+  "condition": "仅限美国",
+  "deadline": "官方未写截止日，按常态免费开放",
+  "heat": 1,
+  "confidence": "high",
+  "source_url": "https://saibodan.com/deals/gemini-tasks-free-six-countries",
+  "manual": false,
+  "repeat_of": [
+   "2026-11-18"
+  ]
+ },
+ {
+  "name": "LibTV 首页限时活动：MAGI-2 首发价与年卡优惠",
+  "platform": "LibTV",
+  "benefit": "SD2.5 Flash 每秒最低5分钱",
+  "condition": "需中国账号",
+  "deadline": "2026-12-07 23:59:59…",
+  "heat": 1,
+  "confidence": "high",
+  "source_url": "https://saibodan.com/deals/libtv-double11-zero-credit",
+  "manual": false,
+  "repeat_of": [
+   "2026-11-16"
+  ]
+ }
+]

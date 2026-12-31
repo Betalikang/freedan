@@ -1,0 +1,22 @@
+[
+ {
+  "name": "豆包工作 教师专属会员：全国教师认证免费领 6 个月（累计价值超 1000 元）",
+  "platform": "字节豆包",
+  "benefit": "教师专属会员 6 个月：每月 68 元标准套餐等价额度 + 每月价值超百元创作额度包（Seedance/Seedream），累计价值超 1000 元，含高峰期优先通道与定时任务不限量",
+  "condition": "面向全国教师：在官方活动页 www.doubao.com/education 登录豆包或飞书账号，填写姓名、身份证号、学校等信息并上传教师资质证明（教师资格证等）；审核通过后收到短信通知，需下载豆包电脑版并登录认证账号，在「工作台-教师工作台」领取；每个认证账号以及每个身份证号、教师资格证号在活动期内可领取一次 6 个月会员权益，任一条件命中即不可重复领取；当月通用、视频和图片额度按开通日起算、每满一个月刷新，用完后可按需付费加购。",
+  "deadline": "活动时间：2026.12.10 - 2027.1.31",
+  "heat": 4,
+  "confidence": "high",
+  "source_url": "https://www.doubao.com/education"
+ },
+ {
+  "name": "Upstage for Startups（Pilot）：获批送 1,000 美元 Solar API credits（90 天有效）",
+  "platform": "Upstage",
+  "benefit": "$1,000 Solar API credits（Solar Pro 4 / Solar Mini 4.5，获批起 90 天）+ 每月 office hours、上线曝光与社区权益",
+  "condition": "公司成立不超过 7 年、有在 Solar 上构建的产品和负责集成的开发者；提交申请（约 10 分钟），官方 2 个工作日内初次回复，按用例、90 天内上线计划、团队进展与容量滚动审核；首期 pilot cohort 名额少，满员后公布下一期；获批后 1,000 美元 credits 自获批日起 90 天内用于 Solar Pro 4 / Solar Mini 4.5，不含 Studio 或其他 Upstage 产品；credits 用完后自动转标准计费。",
+  "deadline": "官方未写申请截止日；首期 pilot 名额有限、滚动审核（满员后开下一期）；获批 credits 自获批日起 90 天有效",
+  "heat": 4,
+  "confidence": "high",
+  "source_url": "https://www.upstage.ai/startups"
+ }
+]

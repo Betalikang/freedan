@@ -1,0 +1,12 @@
+[
+ {
+  "name": "Freebuff 免费 AI：广告支持的编程 Agent、聊天与建站工具（无需订阅/绑卡/API Key）",
+  "platform": "Freebuff",
+  "benefit": "免费使用 AI 编程 Agent、Buffy 个人助理、聊天与建站工具（广告支持，官方称不限量，无需订阅、信用卡或 API Key）",
+  "condition": "在 freebuff.com 网页、桌面端（macOS 13+/Windows/Linux）、手机端（iPhone/Android）或终端（npm install -g freebuff）使用；需用 Google、GitHub 或邮箱登录同一账号；免费方案由广告支持（输入框上方 Ad 横幅与赞助卡片），不需要订阅、信用卡或 API Key；更大每日池与月度奖励需另购付费计划（Starter $8/月、Plus $25/月、Pro $60/月）。",
+  "deadline": "官方未写截止日；常设免费方案，官方主页称「Free and unlimited」",
+  "heat": 3,
+  "confidence": "high",
+  "source_url": "https://freebuff.com/"
+ }
+]

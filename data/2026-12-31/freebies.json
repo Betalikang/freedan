@@ -1,0 +1,12 @@
+[
+ {
+  "name": "七牛云 Conatus Free：每日 1 亿 Token 免费模型（10-24 至 2027-01-31）",
+  "platform": "七牛云",
+  "benefit": "实名用户每日 1 亿 Token；单笔充值大于 100 元且到账后每日 10 亿",
+  "condition": "需登录七牛云并完成实名认证，未认证不发放额度也不可调用，受风控限制的账号同样不行；无需额外申请活动资格；已认证每日 1 亿 Token，任意一笔大于 100 元且已到账的充值（历史充值同样计入，多笔不累计）后提升到每日 10 亿；额度按输入与输出 Token 计量、缓存输入也计入，同一账号下所有 API Key 共享，每日 00:00（北京时间）重置、未使用不结转；模型 ID qiniu/conatus-free，只消耗活动免费额度，额度不足直接拒绝，不扣余额、资源包、订阅或积分，也不自动切换模型；兼容 Completions 与 Messages 协议，可接 OpenAI SDK、Codex、Claude Code；活动结束后停止调用，不转为付费模型。",
+  "deadline": "2027-01-31 23:59（北京时间）",
+  "heat": 3,
+  "confidence": "high",
+  "source_url": "https://www.qiniu.com/ai/free-models/conatus-2026"
+ }
+]

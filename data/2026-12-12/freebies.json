@@ -1,0 +1,12 @@
+[
+ {
+  "name": "GitHub Copilot Fusion 模型费 7 折（付费套餐，至 12-31）",
+  "platform": "GitHub",
+  "benefit": "使用 Copilot Fusion 时模型费用省 30%（7 折），Fusion 不另收费",
+  "condition": "仅限付费 Copilot 套餐用户（官方原文 users on paid Copilot plans）；按 Copilot Fusion 实际调用模型的标准价计费后享 30% 折扣，Fusion 本体不另收费。",
+  "deadline": "2026-12-31（官方原文 Through December 31, 2026）",
+  "heat": 4,
+  "confidence": "high",
+  "source_url": "https://docs.github.com/copilot/concepts/models/copilot-fusion"
+ }
+]

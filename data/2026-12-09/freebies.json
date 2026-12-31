@@ -1,0 +1,12 @@
+[
+ {
+  "name": "LG AI Research：K-EXAONE API 免费开放（托管 API，申请 Key 即用）",
+  "platform": "LG AI Research",
+  "benefit": "K-EXAONE（原 K-EXAONE 2.5，750B）托管 API 免费调用，按每日速率限制",
+  "condition": "需在 EXAONE API Platform（docs.exaone.ai）注册并申请 API Key；官方限定用途为服务开发与研究，属托管 API、不开放模型权重；平台 Models 页标明的模型规格为纯文本、语言仅韩语/英语、上下文 1M、750B（激活 31B）；免费调用按每日速率限制，超限返回 429，自愿同意将数据用于模型训练与服务改进可提高每日额度；官方未写免费结束日期，也未写单账号每日具体次数。",
+  "deadline": "官方发布稿与平台文档均未写免费截止日，文档口径为「This service is currently available free of charge」",
+  "heat": 3,
+  "confidence": "high",
+  "source_url": "https://docs.exaone.ai"
+ }
+]

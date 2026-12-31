@@ -1,0 +1,199 @@
+[
+ {
+  "name": "Kimi for Science",
+  "platform": "",
+  "benefit": "最高 2 万美元 Kimi API 额度（约 70 亿 token）",
+  "condition": "研究者申请，入选后获得",
+  "deadline": "2026-12-08（首批）",
+  "heat": 4,
+  "confidence": "high",
+  "source_url": "https://www.oschina.net/news/503921/kimi-for-science-program",
+  "manual": false,
+  "repeat_of": [
+   "2026-11-28",
+   "2026-11-29",
+   "2026-11-30"
+  ]
+ },
+ {
+  "name": "华为云码道 个人版每日签到领积分（50/100/150）",
+  "platform": "华为云码道（CodeArts）",
+  "benefit": "每日签到＋新人 300／学生 4000／升级 10000 积分",
+  "condition": "需学生验证",
+  "deadline": "2026-12-31 23:59:59",
+  "heat": 4,
+  "confidence": "high",
+  "source_url": "https://saibodan.com/deals/huawei-codearts-daily-checkin",
+  "manual": false,
+  "repeat_of": [
+   "2026-11-28",
+   "2026-12-01"
+  ]
+ },
+ {
+  "name": "椒图AI",
+  "platform": "",
+  "benefit": "新用户最多白嫖 35 张生图，每日签到再送 15 张",
+  "condition": "新用户注册并每日签到",
+  "deadline": null,
+  "heat": 4,
+  "confidence": "high",
+  "source_url": "https://www.appinn.com/jiaotuai-61258/",
+  "manual": false
+ },
+ {
+  "name": "OpenAI GPT-6.2 Cyber（AWS 抵扣）",
+  "platform": "",
+  "benefit": "最高 2500 万美元 AWS 云服务抵扣额度",
+  "condition": "面向关键服务行业的网络安全应用",
+  "deadline": null,
+  "heat": 3,
+  "confidence": "medium",
+  "source_url": "https://www.cnbeta.com.tw/articles/tech/1588894.htm",
+  "manual": false
+ },
+ {
+  "name": "OpenRouter 免费档：Flint Latest、Flint 1.1、Toolcall等 5 款",
+  "platform": "OpenRouter",
+  "benefit": "5 款模型 API 免费调用（输入输出均 $0），最高 1024K 上下文",
+  "condition": "注册 OpenRouter 即可，有每日请求次数限速",
+  "deadline": null,
+  "heat": 3,
+  "confidence": "high",
+  "source_url": "https://openrouter.ai/~recursive/flint-latest:free"
+ },
+ {
+  "name": "OpenRouter：HeyGen Voice Turbo 限时免费",
+  "platform": "OpenRouter",
+  "benefit": "TTS 仍免费，未标截止：HeyGen 的低延迟语音合成模型 HeyGen Voice Turbo 在 OpenRouter 以 heygen/heygen-voice-1-tu",
+  "condition": "全球可用",
+  "deadline": "官方页未写截止日；原「Going away November 30, 2026」…",
+  "heat": 3,
+  "confidence": "high",
+  "source_url": "https://saibodan.com/deals/openrouter-heygen-voice-turbo-free",
+  "manual": false
+ },
+ {
+  "name": "PROXY001",
+  "platform": "",
+  "benefit": "新用户领 500MB 全球住宅 IP 免费试用",
+  "condition": "新用户",
+  "deadline": null,
+  "heat": 3,
+  "confidence": "high",
+  "source_url": "https://www.v2ex.com/t/1261881",
+  "manual": false
+ },
+ {
+  "name": "GitHub Copilot 免费档",
+  "platform": "GitHub",
+  "benefit": "Copilot 免费档每月 2,000 次补全，chat/agent 用量受限，仅能自动选模型（池内含 Haiku 4.5、Gemini 4 Hydrogen、GPT-5.6）",
+  "condition": "全球可用",
+  "deadline": "官方本页未写截止日",
+  "heat": 2,
+  "confidence": "high",
+  "source_url": "https://saibodan.com/deals/github-copilot-free",
+  "manual": false,
+  "repeat_of": [
+   "2026-11-29"
+  ]
+ },
+ {
+  "name": "OpenCode Go 低价订阅",
+  "platform": "OpenCode",
+  "benefit": "OpenCode Go：$10/月含 29 款模型配额（Hy4 flash 转付费，Beam Contributor / Iceman Contributor Free 限时免费）",
+  "condition": "全球可用",
+  "deadline": "Beam Contributor、Iceman Contributor Free…",
+  "heat": 2,
+  "confidence": "high",
+  "source_url": "https://saibodan.com/deals/opencode-go",
+  "manual": false,
+  "repeat_of": [
+   "2026-11-20"
+  ]
+ },
+ {
+  "name": "OpenRouter 免费模型与免费档限速",
+  "platform": "OpenRouter",
+  "benefit": "当天 10 个 :free 免费模型（零价共 13 个，flint 已升到 v1.1），免费档 20 次/分、50 次/天，充值满 10 credits 升至 1,000 次/天",
+  "condition": "全球可用",
+  "deadline": "免费模型名单动态变化",
+  "heat": 2,
+  "confidence": "high",
+  "source_url": "https://saibodan.com/deals/openrouter-free",
+  "manual": false,
+  "repeat_of": [
+   "2026-11-18",
+   "2026-11-28"
+  ]
+ },
+ {
+  "name": "豆包工作 AI 同事",
+  "platform": "",
+  "benefit": "开通赠送 14 天免费试用额度",
+  "condition": "飞书企业客户开通，需企业管理员审批",
+  "deadline": null,
+  "heat": 2,
+  "confidence": "high",
+  "source_url": "https://www.ifanr.com/1698035?utm_source=rss&utm_medium=rss&utm_campaign",
+  "manual": false,
+  "repeat_of": [
+   "2026-11-12",
+   "2026-11-13",
+   "2026-11-14"
+  ]
+ },
+ {
+  "name": "阿里云 千问办公 新注册积分与每日登录积分",
+  "platform": "阿里云权益中心",
+  "benefit": "千问办公：新注册 2,000 积分，每日登录送 100 积分",
+  "condition": "需中国账号",
+  "deadline": "官方权益页（aliyun.com/benefit）2026-12-03 仍在架「…",
+  "heat": 2,
+  "confidence": "high",
+  "source_url": "https://saibodan.com/deals/aliyun-qwenwork-free-credits",
+  "manual": false
+ },
+ {
+  "name": "ElevenLabs Creator 首月 5 折（$11/月）",
+  "platform": "ElevenLabs",
+  "benefit": "Creator 首月 $11（原 $22），含 12.1 万 credits 与专业声音克隆；Starter 首月 $1 档在售至 12-15（黑五年付首年 $99 的活动已于 12-01 结束）",
+  "condition": "全球可用",
+  "deadline": "首月 $11 促销官方页未写截止时间…",
+  "heat": 1,
+  "confidence": "high",
+  "source_url": "https://saibodan.com/deals/elevenlabs",
+  "manual": false,
+  "repeat_of": [
+   "2026-11-29"
+  ]
+ },
+ {
+  "name": "GitHub Advanced Security 自助试用（GitHub 企业账号 owner，免费 30 天）",
+  "platform": "GitHub",
+  "benefit": "30 天免费评估私有仓库代码与密钥安全",
+  "condition": "需海外支付",
+  "deadline": "试用 30 天，官方未给固定截止日；到期未购买则自动到期…",
+  "heat": 1,
+  "confidence": "high",
+  "source_url": "https://saibodan.com/deals/github-ghas-team-trial",
+  "manual": false,
+  "repeat_of": [
+   "2026-11-29"
+  ]
+ },
+ {
+  "name": "RelayRouter",
+  "platform": "",
+  "benefit": "新用户送人民币 3.5 元体验额度（约 0.5 美元站内额度）",
+  "condition": "注册 7 天内、此前未领过新人福利，每账号限一次，回复站内 ID",
+  "deadline": null,
+  "heat": 1,
+  "confidence": "high",
+  "source_url": "https://www.v2ex.com/t/1261937",
+  "manual": false,
+  "repeat_of": [
+   "2026-12-01"
+  ]
+ }
+]

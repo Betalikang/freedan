@@ -1,0 +1,12 @@
+[
+ {
+  "name": "Google Gemini Live 升级为可后台执行任务的智能体（Android/iOS 全球免费）",
+  "platform": "Google",
+  "benefit": "Gemini Live 免费升级为可执行任务的后台智能体：并行委派多任务、摄像头/屏幕共享联动 Gmail/Calendar/Drive/Docs/Sheets、挂断后继续执行并通知",
+  "condition": "在 Android 或 iOS 的 Gemini 应用中打开 Live 语音会话即可使用（点按 Live 图标）；免费，支持 70+ 语言和方言；功能可用性受设备兼容性与设置影响（官方脚注 Compatibility and availability vary. Some features require setup or subscription. 18+）；发送邮件、编辑共享文档或修改日历前会先征求用户许可，需授权连接的应用。",
+  "deadline": "官方未写截止日；2026-12-14 起在 Android 与 iOS 全球推送，免费提供",
+  "heat": 3,
+  "confidence": "high",
+  "source_url": "https://gemini.google/"
+ }
+]

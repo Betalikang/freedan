@@ -1,0 +1,12 @@
+[
+ {
+  "name": "Command Code GOAT 套餐（$10/月含 $100 额度）",
+  "platform": "Command Code",
+  "benefit": "GOAT 10 美元/月 + 处理费含最高 100 美元额度、约 256K 次请求、带 API 访问（按模型额度：DeepSeek V4.1 Flash $100、GLM-5.3 Flash $100、Ling 3.1 Flash $100、Tencent Hy3 $70，另列 40 个模型）；Go 1 美元/月 + 处理费含最高 10 美元额度（约 15 美元等效）、约 26K 次请求、$10 DeepSeek V4.1 Flash 与 $10 GLM-5.3 & GLM-5.3 Flash、共 24 个模型，API access only via Moat、不含云主机访问；Glyph Cluster、Crux Alpha、Flint 1.1、Beam 1.0 Contributor 各档免费（Crux Alpha 至 2026-12-22 00:00 UTC；SubQ Savant 1.4 已到期移除）；另有 Pro 20 美元/月（最高 110 美元额度）、Max 10× 100 美元/月（150 美元额度）、Max 20× 200 美元/月（300 美元额度）、MOAT 10 美元/月或 60 美元/年档",
+  "condition": "价格另加处理费，官方页未写处理费金额；按月订阅、可随时切换/升级或取消，Taste 学习数据仅存本机；API 访问官方现写「OpenAI and Anthropic compatible endpoints from GOAT up; on Go, only with Moat」，云主机访问（Cloud access）标注 all plans except Go（$0.10/hr）；Glyph Cluster 免费仅限 stealth preview 存续期间，Crux Alpha 免费至 2026-12-22 00:00 UTC，Flint 1.1 与 Beam 1.0 Contributor 免费仅限 free tier 存续期间；额度按模型分配；未注册、未实测",
+  "deadline": "官方定价页未写套餐促销截止日；Crux Alpha 免费至 2026-12-22 00:00 UTC；Glyph Cluster 免费仅限 stealth preview 存续期间，Flint 1.1、Beam 1.0 Contributor 免费仅限 free tier 存续期间（SubQ Savant 1.4 免费期已于 12-17 00:00 PST 到期并从页面移除，Muse Ember 1.1 亦不在页面）",
+  "heat": 5,
+  "confidence": "high",
+  "source_url": "https://commandcode.ai/"
+ }
+]

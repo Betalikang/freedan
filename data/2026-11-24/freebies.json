@@ -1,0 +1,22 @@
+[
+ {
+  "name": "Jasper AI Pro 套餐 7 天免费试用",
+  "platform": "Jasper AI",
+  "benefit": "Pro 档 7 天免费试用（含 1 席位、Canvas、2 Brand Voice、5 Knowledge 资产、3 Audiences）",
+  "condition": "需注册账号并绑定支付方式（官方只支持信用卡/借记卡）；试用期 7 天；Pro 档月付 $69/席位、年付 $59/席位/月；不想继续需自行在试用结束前处理订阅；官方页未写地区限制与每账号试用次数。",
+  "deadline": "试用期 7 天（常设政策，无固定截止日）",
+  "heat": 4,
+  "confidence": "high",
+  "source_url": "https://www.jasper.ai/pricing"
+ },
+ {
+  "name": "EKHOS AI 免费档：每天 30 分钟本地转写",
+  "platform": "EKHOS AI",
+  "benefit": "每天 30 分钟免费转写（本地处理），Premium $12/月不限量",
+  "condition": "注册账号并点邮件验证链接后下载 EKHOS 客户端；免费档单用户单机、每天 1 次最长 30 分钟转写；超出需升级 Premium（月付 $12、年付 $108，折合 $9/月，不限量转写）；官方页未写地区限制。",
+  "deadline": "免费档按天发放，官方未写截止日期",
+  "heat": 4,
+  "confidence": "high",
+  "source_url": "https://ekhos.ai/pricing"
+ }
+]

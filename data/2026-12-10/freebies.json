@@ -1,0 +1,22 @@
+[
+ {
+  "name": "Midjourney 老订阅用户回归送 25 张 V9 免费图",
+  "platform": "Midjourney",
+  "benefit": "25 张 V9 模型免费图（一次性发放给已流失的付费老用户）",
+  "condition": "需曾经订阅过 Midjourney 且当前没有有效付费订阅，用原账号直接登录 midjourney.com 即可拿到这 25 张免费图；官方帖未写是否需要绑卡、未写额度有效期与地区限制。",
+  "deadline": "官方帖未写截止日（2026-12-09 随 V9 上线发放）",
+  "heat": 4,
+  "confidence": "high",
+  "source_url": "https://www.midjourney.com/"
+ },
+ {
+  "name": "Google AI Ultra 订阅在 7 款编码 Agent 内试用 Gemini 4（独立月度额度，至 2027-01-09）",
+  "platform": "Google",
+  "benefit": "Google AI Ultra 订阅附带的独立月度 Gemini 4 额度，可在 7 款第三方编码 Agent 内使用 Neon / Carbon / Hydrogen / 3.5 Flash-Lite 四款模型，且不占用 Antigravity、Gemini 应用与 AI Studio 的用量上限",
+  "condition": "仅限个人 Google AI Ultra 订阅者与家庭计划管理员，需用与订阅绑定的 @gmail.com 个人账号；试点期内家庭组成员、Google AI Pro/Plus、Workspace/Education/Ultra for Business 账号不参与。在编码 Agent 的模型提供商设置里选 Google AI Ultra plan，经系统浏览器用同一 Google 账号授权连接，返回应用后选 Gemini 4 模型。连接只授予推理权限，不涉及 Gmail、Drive、Chat、Gemini 应用对话、Cloud Billing 或 Gemini API key。仅限同时支持 Google AI Ultra 与 Gemini API 的国家和地区；官方称连接本身不额外收费，但应用自己的托管或功能可能另行收费。",
+  "deadline": "2027-01-09（官方原文「through January 9, 2027」）",
+  "heat": 4,
+  "confidence": "high",
+  "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+ }
+]

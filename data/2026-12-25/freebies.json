@@ -1,0 +1,12 @@
+[
+ {
+  "name": "腾讯混元大模型 腾讯云 TokenHub 新用户免费 100 万 tokens（语言模型与多模态理解模型，1 年有效）",
+  "platform": "腾讯混元大模型",
+  "benefit": "语言模型与多模态理解模型各 100 万 Tokens 免费体验额度，有效期 1 年；生视频 YT-Video-HumanActor 50 积分；混元生3D 免费包中 Hy3D 3.6、3.6 flash、Texture 3.6、Texture 3.6 flash、UV 3.0、UV 4.0、Polygen Image 3.0、Polygen Mesh 3.0、Polygen Image 3.0 flash、Polygen Mesh 3.0 flash 为 500 积分，其余 Hy3D 3.1/3.0/Express/Component/Format/Motion/Retopology/Rigging/Texture/UV/Polygen Image/Polygen Mesh 为 100 积分，均 1 年有效",
+  "condition": "需注册并登录腾讯云账号；开通大模型服务平台 TokenHub 后，在模型广场右上角「新用户福利免费体验」勾选模型领取，或在开通管理页点「领取免费资源」，支持免费体验的模型首次调用时自动领取；每个主账号仅一次免费体验额度，同一主账号领取多个模型时按各模型分别计算；免费额度在主账号维度生效、同一账号下所有模型共享，调用时优先消耗免费额度，用尽后未开启后付费则服务停止，额度不可转让、不可叠加、不可兑换现金；领取后需在有效期内使用，过期未用自动失效。",
+  "deadline": "本期活动时间截至 2026-12-31（TokenHub 新人免费体验包文档，2026-12-07 更新）；单项额度有效期 1 年，自领取（或首次调用自动领取）起算，到期未用自动失效",
+  "heat": 3,
+  "confidence": "high",
+  "source_url": "https://cloud.tencent.com/product/hunyuan"
+ }
+]
