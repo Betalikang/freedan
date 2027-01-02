@@ -1,9 +1,31 @@
 {
  "site": "AI 羊毛日报",
- "generated_at": "2026-12-31T13:06:06",
- "days": 49,
- "total": 220,
+ "generated_at": "2027-01-02T14:56:21",
+ "days": 51,
+ "total": 222,
  "freebies": [
+  {
+   "name": "Anthropic Claude for Open Source：开源贡献者免费 6 个月 Claude Ultra",
+   "platform": "Anthropic",
+   "benefit": "免费 6 个月 Claude Ultra（最高档个人订阅）；期满后付费用户按原方案原价续订，免费账号回到免费档",
+   "condition": "需符合官方列出的任一资格：维护的包有 500 个以上依赖仓库、100 个以上依赖包或 20 万以上月下载量；或是 CPython、Rust、Node.js TSC、Apache PMC、Kubernetes、Linux 内核、Django、Rails 等基金会/语言项目的在册提交者或维护者；或近 12 个月在他人仓库合并 100 个以上 PR；或自有仓库近 12 个月有 20 个以上外部贡献者合并 PR；或维护的仓库 OpenSSF 关键性评分 0.4 以上。在官方页点 Apply now 提交申请；不完全符合上述条件也可申请并说明项目情况。",
+   "deadline": "官方未写申请截止日；6 个月免费自获批起算，期满前会邮件通知，未取消付费方案则按原方案与原价恢复",
+   "heat": 3,
+   "confidence": "high",
+   "source_url": "https://claude.com/contact-sales/claude-for-oss",
+   "date": "2027-01-02"
+  },
+  {
+   "name": "ChatGPT Plus / Business Standard 假日限免 Skydive（每周 60 分钟）",
+   "platform": "OpenAI",
+   "benefit": "每周最多 60 分钟 Skydive 免费试用（Default 速度），可语音或打字让它操作电脑上的应用",
+   "condition": "安装最新版 ChatGPT 桌面端（Mac 需 macOS 26 及以上）；使用符合条件的 ChatGPT Plus 账号（欧洲经济区、英国、瑞士以外）或 Business Standard 席位登录；在侧边栏底部选择 Skydive 打开；无需报名，功能逐批推送。",
+   "deadline": "2027-01-02（太平洋时间 10:00 截止）",
+   "heat": 3,
+   "confidence": "high",
+   "source_url": "https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows",
+   "date": "2027-01-01"
+  },
   {
    "name": "七牛云 Conatus Free：每日 1 亿 Token 免费模型（10-24 至 2027-01-31）",
    "platform": "七牛云",

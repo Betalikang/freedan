@@ -1,8 +1,56 @@
 {
  "source": "https://saibodan.com",
- "imported_at": "2026-12-31 13:04:32",
+ "imported_at": "2027-01-02 14:53:36",
  "count": 40,
  "episodes": [
+  {
+   "picks": [
+    {
+     "name": "Anthropic Claude for Open Source：开源贡献者免费 6 个月 Claude Ultra",
+     "url": "/deals/claude-open-source-ultra-6mo"
+    }
+   ],
+   "deals": [
+    {
+     "name": "1. Anthropic Claude for Open Source：开源贡献者免费 6 个月 Claude Ultra",
+     "fields": {
+      "上屏文案": "Anthropic 的 Claude for Open Source 计划，官方列了五类资格，任一符合就能在官方页申请：维护的包有 500+ 依赖仓库（或 100+ 依赖包、月下载 20 万+）；CPython / Rust team / Node.js TSC / Apache PMC / CNCF / Kubernetes / Linux 内核 / Django / Rails 等基金会与语言项目的在册提交者或维护者；近 12 个月在他人仓库合并过 100+ PR；自有仓库近 12 个月有 20+ 位外部贡献者合并过 PR；维护的仓库 OpenSSF 关键性评分 0.4 以上。获批后免费用 6 个月 Claude Ultra 最高档个人订阅；官方未写申请截止日，长期有效、随时可申。",
+      "value": "免费 6 个月 Claude Ultra（最高档个人订阅）；期满后付费用户按原方案原价续订，免费账号回到免费档",
+      "condition": "需符合官方列出的任一资格：维护的包有 500 个以上依赖仓库、100 个以上依赖包或 20 万以上月下载量；或是 CPython、Rust、Node.js TSC、Apache PMC、Kubernetes、Linux 内核、Django、Rails 等基金会/语言项目的在册提交者或维护者；或近 12 个月在他人仓库合并 100 个以上 PR；或自有仓库近 12 个月有 20 个以上外部贡献者合并 PR；或维护的仓库 OpenSSF 关键性评分 0.4 以上。在官方页点 Apply now 提交申请；不完全符合上述条件也可申请并说明项目情况。",
+      "deadline": "官方未写申请截止日；6 个月免费自获批起算，期满前会邮件通知，未取消付费方案则按原方案与原价恢复",
+      "source_url": "https://claude.com/contact-sales/claude-for-oss"
+     }
+    }
+   ],
+   "headline": "Anthropic 开源贡献者可免费领 6 个月 Claude Ultra，五类资格任一符合即可申请【赛博鸡蛋】",
+   "summary": "1月2日 · 本期可用 230 条 · 内容为该期存档，以当期核验为准",
+   "date": "2027-01-02",
+   "url": "https://saibodan.com/episodes/deals-2027-01-02"
+  },
+  {
+   "picks": [
+    {
+     "name": "ChatGPT Plus / Business Standard 假日限免 Skydive（每周 60 分钟）",
+     "url": "/deals/openai-skydive-holiday-trial"
+    }
+   ],
+   "deals": [
+    {
+     "name": "1. ChatGPT Plus / Business Standard 假日限免 Skydive（每周 60 分钟）",
+     "fields": {
+      "上屏文案": "OpenAI 假日促销把桌面智能体 Skydive 开放给 ChatGPT Plus 与 ChatGPT Business 的 Standard 席位免费试用：每周最多 60 分钟、Default 速度，可用语音或打字下指令，让它带着你一步步做，或直接替你把电脑上应用里的任务做完；按官方口径不额外收费，但这 60 分钟与 ChatGPT Work、Codex 共用套餐内额度——计时从你打字或 Skydive 开始监听起算，后台监听即使不说话也计入，免费窗口到太平洋时间 2027-01-02 10:00（北京时间 1 月 3 日 02:00）结束。",
+      "value": "每周最多 60 分钟 Skydive 免费试用（Default 速度），可语音或打字让它操作电脑上的应用",
+      "condition": "安装最新版 ChatGPT 桌面端（Mac 需 macOS 26 及以上）；使用符合条件的 ChatGPT Plus 账号（欧洲经济区、英国、瑞士以外）或 Business Standard 席位登录；在侧边栏底部选择 Skydive 打开；无需报名，功能逐批推送。",
+      "deadline": "2027-01-02（太平洋时间 10:00 截止）",
+      "source_url": "https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows"
+     }
+    }
+   ],
+   "headline": "ChatGPT Plus 与 Business 标准席位可免费试 Skydive 桌面智能体，1 月 3 日 02:00（北京）截止【赛博鸡蛋】",
+   "summary": "1月1日 · 本期可用 226 条 · 内容为该期存档，以当期核验为准",
+   "date": "2027-01-01",
+   "url": "https://saibodan.com/episodes/deals-2027-01-01"
+  },
   {
    "picks": [
     {
@@ -862,7 +910,7 @@
   {
    "picks": [
     {
-     "name": "可灵 AI 黄金会员新客 3 折试用：7 天 ¥5.99，试用后首月 ¥46",
+     "name": "可灵 AI 黄金会员新客首月 6.5 折：首月 ¥43（原价 ¥66），后续 ¥58/月",
      "url": "/deals/kling-membership-new-user-3off-trial"
     },
     {
@@ -1124,82 +1172,6 @@
    "summary": "11月24日 · 本期可用 166 条 · 内容为该期存档，以当期核验为准",
    "date": "2026-11-24",
    "url": "https://saibodan.com/episodes/deals-2026-11-24"
-  },
-  {
-   "picks": [
-    {
-     "name": "OpenAI Responses API background 模式：2 小时窗口省 30%、8 小时省 40%",
-     "url": "/deals/openai-background-mode-discount"
-    },
-    {
-     "name": "腾讯 WorkBuddy Code（CodeBuddy）体验版：每月 500 积分免费",
-     "url": "/deals/codebuddy-free-tier"
-    }
-   ],
-   "deals": [
-    {
-     "name": "1. OpenAI Responses API background 模式：2 小时窗口省 30%、8 小时省 40%",
-     "fields": {
-      "上屏文案": "OpenAI 的 Responses API background 模式：合格请求把 completion_window 设成 2 小时，模型 token 单价较 Standard 低 30%；设成 8 小时低 40%。适用 GPT-6.2 Astra、GPT-6.2 Sol、GPT-6.1 Terra、GPT-6 Luna，按量计费需付费；不设窗口的默认档没有折扣。长期有效、随时可用。",
-      "value": "2 小时窗口较 Standard 省 30%，8 小时窗口省 40%（模型 token 单价）",
-      "condition": "仅适用于 eligible background requests；需在 Responses API 的 background 模式里把 background_options.completion_window 设为 2h 或 8h；模型限 GPT-6.2 Astra、GPT-6.2 Sol、GPT-6.1 Terra、GPT-6 Luna。",
-      "deadline": "官方页未写截止日期，为现行计价档位",
-      "source_url": "https://developers.openai.com/api/docs/guides/background"
-     }
-    },
-    {
-     "name": "2. 腾讯 CodeBuddy 体验版：每月 500 积分免费",
-     "fields": {
-      "上屏文案": "腾讯 CodeBuddy 体验版免费档：每月 500 基础积分、每月 5,000 次代码补全、5 个项目与 3 名项目成员；用 Buddy AI 账号登录就能用。页面标「限免」的无限次补全、99 个自动任务、5 人协作属放宽项，随时可能回落到基础额度。长期有效、随时可领。",
-      "value": "每月 500 积分 + 每月 5,000 次代码补全（当前限免无限次）",
-      "condition": "用 Buddy AI 账号登录 CodeBuddy 即可使用体验版；体验版每月 500 基础积分，开通付费会员后不再另行发放；代码补全 5,000 次/月、自动任务 3 个、项目成员 3 人为该档基础额度，页面上标「限免」的无限次补全、99 个自动任务、5 人协作属限时放宽，随时可能回落到基础值。",
-      "deadline": "官方未写截止日期（常设免费档）；页面标「限免」的放宽项未写截止日",
-      "source_url": "http://www.codebuddy.cn/docs/ide/Account/pricing"
-     }
-    }
-   ],
-   "headline": "OpenAI background 模式 2 小时省 30%、8 小时省 40%；腾讯 CodeBuddy 体验版每月 500 积分免费【赛博鸡蛋】",
-   "summary": "11月23日 · 本期可用 163 条 · 内容为该期存档，以当期核验为准",
-   "date": "2026-11-23",
-   "url": "https://saibodan.com/episodes/deals-2026-11-23"
-  },
-  {
-   "picks": [
-    {
-     "name": "pkgscan.dev 免费档：每月 5 次多引擎扫描（含 AI agent 技能检测）",
-     "url": "/deals/pkgscan-free-5-scans-month"
-    },
-    {
-     "name": "Otter.ai Basic 免费档：每月 300 分钟转写",
-     "url": "/deals/otter-ai-free-basic"
-    }
-   ],
-   "deals": [
-    {
-     "name": "1. pkgscan.dev 免费档：每月 5 次多引擎扫描（含 AI agent 技能检测）",
-     "fields": {
-      "上屏文案": "pkgscan.dev 免费档每月 5 次多引擎扫描：装 AI 技能、MCP 服务或 npm/PyPI/Cargo 包之前，先查 prompt injection、数据外泄、提权与 MCP tool poisoning，配额按 UTC 自然月重置；长期有效、随时可领。",
-      "value": "每月 5 次多引擎扫描（含 AI agent 技能的 prompt injection / MCP tool poisoning 检测），免费档 $0",
-      "condition": "注册免费账号即可用，每月 5 次扫描，配额按 UTC 自然月重置；免费档不含 API key 与团队席位；只做静态分析，官方自己写明「clean scan is evidence, not proof」，看不到运行时载荷与加密二阶段。",
-      "deadline": "官方未写截止日；每月 5 次配额按 UTC 自然月重置",
-      "source_url": "https://pkgscan.dev"
-     }
-    },
-    {
-     "name": "2. Otter.ai Basic 免费档：每月 300 分钟转写",
-     "fields": {
-      "上屏文案": "Otter.ai Basic 免费档每月 300 分钟转写，含实时转写、说话人识别、会议内与跨会议 AI Chat，另送 3 次终身音视频文件导入；注册账号即可用、不用绑卡，长期有效、随时可领。",
-      "value": "每月 300 分钟转写额度（Basic 档标 Free）",
-      "condition": "注册 Otter 账号即可使用 Basic 免费档；免费额度为每月 300 分钟转写；音视频文件导入为终身 3 次；Pro 及以上为付费档（$16.99/用户/月，年付 $8.49/用户/月）。",
-      "deadline": "官方未写截止日期（常设免费档）",
-      "source_url": "https://otter.ai/pricing"
-     }
-    }
-   ],
-   "headline": "pkgscan.dev 免费档每月 5 次多引擎扫描；Otter 免费档每月 300 分钟转写【赛博鸡蛋】",
-   "summary": "11月22日 · 本期可用 158 条 · 内容为该期存档，以当期核验为准",
-   "date": "2026-11-22",
-   "url": "https://saibodan.com/episodes/deals-2026-11-22"
   }
  ]
 }
